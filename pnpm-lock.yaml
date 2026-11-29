@@ -35,7 +35,7 @@ overrides:
   object.values: npm:@nolyfill/object.values@^1
   reactiveweb: 1.9.1
   rollup-plugin-dts: ^6.5.1
-  '@codemirror/view': 6.39.12
+  '@codemirror/view': 6.44.2
   decorator-transforms: ^2.4.0
   ember-primitives: ^0.64.3
   kolay: github:universal-ember/kolay#dist
@@ -97,7 +97,7 @@ importers:
     dependencies:
       '@codemirror/language':
         specifier: ^6.12.1
-        version: 6.12.1
+        version: 6.13.1
       '@ember/test-waiters':
         specifier: ^4.1.0
         version: 4.1.2
@@ -235,8 +235,8 @@ importers:
         specifier: ^8.1.3
         version: 8.1.3(@babel/core@8.1.3)
       '@codemirror/view':
-        specifier: 6.39.12
-        version: 6.39.12
+        specifier: 6.44.2
+        version: 6.44.2
       '@ember/app-tsconfig':
         specifier: ^2.1.0
         version: 2.1.0
@@ -467,13 +467,13 @@ importers:
         version: 0.64.3(c4f33b1b0f81b0649e56a49195c142b3)
       ember-repl:
         specifier: latest
-        version: 8.2.3(26667bc5b8607e984d08c755f0e79602)
+        version: 8.3.0(61c528ef59bfc2fcb7a37b78c7f49367)
       ember-resources:
         specifier: ^7.1.0
         version: 7.1.0(190d56ff42700ee4904692bc1772a8e5)
       kolay:
         specifier: github:universal-ember/kolay#dist
-        version: https://codeload.github.com/universal-ember/kolay/tar.gz/7ed158039563f4a74d5f3e718f356fac7a1d81b4(439649d885e526ea798d83d69b629dd2)
+        version: https://codeload.github.com/universal-ember/kolay/tar.gz/bb38703496e264ad90bea2c1ee0a96c3ab453220(f8b992baa27900957dd6e48e4fca8ffe)
       limber-ui:
         specifier: workspace:*
         version: link:../../packages/limber-ui
@@ -1220,7 +1220,7 @@ importers:
         version: 6.1.2
       '@codemirror/language':
         specifier: ^6.12.1
-        version: 6.12.1
+        version: 6.13.1
       '@codemirror/language-data':
         specifier: ^6.5.2
         version: 6.5.2
@@ -1234,8 +1234,8 @@ importers:
         specifier: ^6.5.4
         version: 6.5.4
       '@codemirror/view':
-        specifier: 6.39.12
-        version: 6.39.12
+        specifier: 6.44.2
+        version: 6.44.2
       '@lezer/common':
         specifier: ^1.5.0
         version: 1.5.0
@@ -1250,7 +1250,7 @@ importers:
         version: 1.6.3
       '@replit/codemirror-lang-svelte':
         specifier: ^6.0.0
-        version: 6.0.0(9467715ca32889163bd7161ba7fdb3d1)
+        version: 6.0.0(d93fd8bf1f9b020583aeb0cc772c12e2)
       '@shikijs/rehype':
         specifier: ^3.22.0
         version: 3.23.0
@@ -1335,7 +1335,7 @@ importers:
     devDependencies:
       '@nullvoxpopuli/eslint-configs':
         specifier: ^7.1.0
-        version: 7.1.0(e9152beeff524fcc7f549d862ae26677)
+        version: 7.1.0(67a11f1a1617667d79d98b2d79bd35db)
       '@tsconfig/ember':
         specifier: ^3.0.7
         version: 3.0.12
@@ -1353,7 +1353,7 @@ importers:
         version: 1.8.2
       decorator-transforms:
         specifier: ^2.4.0
-        version: 2.4.0(@babel/core@8.1.3)
+        version: 2.4.0(@babel/core@8.1.4)
       eslint:
         specifier: ^10.0.0
         version: 10.12.0(jiti@2.7.0)
@@ -1387,13 +1387,13 @@ importers:
     devDependencies:
       '@babel/plugin-proposal-decorators':
         specifier: ^8.0.2
-        version: 8.0.2(@babel/core@8.1.3)
+        version: 8.0.2(@babel/core@8.1.4)
       '@babel/standalone':
         specifier: ^8.0.5
         version: 8.0.5
       '@nullvoxpopuli/eslint-configs':
         specifier: ^7.1.0
-        version: 7.1.0(fcffe513fafa2f97d5a9ccb2160951f4)
+        version: 7.1.0(75aeddce9607a3301a721aa03a652832)
       '@testing-library/dom':
         specifier: ^10.4.1
         version: 10.4.1
@@ -1471,7 +1471,7 @@ importers:
         version: 4.0.18(9c6244b9b2be284d519d81c511c042b1)
       vue:
         specifier: ^3.5.17
-        version: 3.5.27(typescript@7.1.0-dev.20260825.1)
+        version: 3.5.27(typescript@5.9.3)
       webdriverio:
         specifier: ^9.17.0
         version: 9.23.3
@@ -1480,10 +1480,10 @@ importers:
     dependencies:
       '@codemirror/language':
         specifier: ^6.12.1
-        version: 6.12.1
+        version: 6.13.1
       '@codemirror/view':
-        specifier: 6.39.12
-        version: 6.39.12
+        specifier: 6.44.2
+        version: 6.44.2
       '@lezer/generator':
         specifier: ^1.8.0
         version: 1.8.0
@@ -1584,7 +1584,7 @@ importers:
         version: 1.6.3
       '@replit/codemirror-lang-svelte':
         specifier: ^6.0.0
-        version: 6.0.0(9467715ca32889163bd7161ba7fdb3d1)
+        version: 6.0.0(e6deb2ac3c066251e2f202da7672b063)
       codemirror-lang-glimmer:
         specifier: workspace:*
         version: link:../../glimmer/codemirror
@@ -1603,13 +1603,13 @@ importers:
         version: 1.0.2
       '@codemirror/language':
         specifier: ^6.12.1
-        version: 6.12.1
+        version: 6.13.1
       '@codemirror/state':
         specifier: ^6.5.4
         version: 6.5.4
       '@codemirror/view':
-        specifier: 6.39.12
-        version: 6.39.12
+        specifier: 6.44.2
+        version: 6.44.2
       '@lezer/generator':
         specifier: ^1.8.0
         version: 1.8.0
@@ -1648,7 +1648,7 @@ importers:
         version: 8.1.3
       '@codemirror/language':
         specifier: ^6.12.1
-        version: 6.12.1
+        version: 6.13.1
       '@codemirror/state':
         specifier: ^6.5.4
         version: 6.5.4
@@ -1656,8 +1656,8 @@ importers:
         specifier: ^6.1.3
         version: 6.1.3
       '@codemirror/view':
-        specifier: 6.39.12
-        version: 6.39.12
+        specifier: 6.44.2
+        version: 6.44.2
       '@glimdown/codemirror-dev-preview':
         specifier: workspace:*
         version: link:../../../dev-preview
@@ -1730,7 +1730,7 @@ importers:
         version: 6.2.4
       '@codemirror/language':
         specifier: ^6.12.1
-        version: 6.12.1
+        version: 6.13.1
       '@lezer/highlight':
         specifier: ^1.2.3
         version: 1.2.3
@@ -1751,8 +1751,8 @@ importers:
         specifier: ^1.0.2
         version: 1.0.2
       '@codemirror/view':
-        specifier: 6.39.12
-        version: 6.39.12
+        specifier: 6.44.2
+        version: 6.44.2
       '@glimdown/lezer-infra':
         specifier: workspace:*
         version: link:../../-infra
@@ -1797,7 +1797,7 @@ importers:
         version: 8.1.3
       '@codemirror/language':
         specifier: ^6.12.1
-        version: 6.12.1
+        version: 6.13.1
       '@codemirror/state':
         specifier: ^6.5.4
         version: 6.5.4
@@ -1805,8 +1805,8 @@ importers:
         specifier: ^6.1.3
         version: 6.1.3
       '@codemirror/view':
-        specifier: 6.39.12
-        version: 6.39.12
+        specifier: 6.44.2
+        version: 6.44.2
       '@glimdown/codemirror-dev-preview':
         specifier: workspace:*
         version: link:../../../dev-preview
@@ -1884,8 +1884,8 @@ importers:
         specifier: ^6.5.4
         version: 6.5.4
       '@codemirror/view':
-        specifier: 6.39.12
-        version: 6.39.12
+        specifier: 6.44.2
+        version: 6.44.2
       '@glimdown/lezer-glimmer-expression':
         specifier: workspace:*
         version: link:../../glimmer-s-expression/lezer
@@ -1916,7 +1916,7 @@ importers:
         version: 1.0.2
       '@codemirror/language':
         specifier: ^6.12.1
-        version: 6.12.1
+        version: 6.13.1
       '@lezer/common':
         specifier: ^1.5.0
         version: 1.5.0
@@ -1958,7 +1958,7 @@ importers:
         version: 8.1.3
       '@codemirror/language':
         specifier: ^6.12.1
-        version: 6.12.1
+        version: 6.13.1
       '@codemirror/state':
         specifier: ^6.5.4
         version: 6.5.4
@@ -1966,8 +1966,8 @@ importers:
         specifier: ^6.1.3
         version: 6.1.3
       '@codemirror/view':
-        specifier: 6.39.12
-        version: 6.39.12
+        specifier: 6.44.2
+        version: 6.44.2
       '@glimdown/codemirror-dev-preview':
         specifier: workspace:*
         version: link:../../../dev-preview
@@ -2010,7 +2010,7 @@ importers:
         version: 1.0.2
       '@codemirror/language':
         specifier: ^6.12.1
-        version: 6.12.1
+        version: 6.13.1
       '@lezer/generator':
         specifier: ^1.8.0
         version: 1.8.0
@@ -2101,6 +2101,10 @@ packages:
     resolution: {integrity: sha512-kcHuFAOr6mQDd9acrkBd138f+HzIjFmhPAP3yMKL+M3/ncMEYjd3JKvdK7G+b1FR9tc0uhzo9PqgXMtLIL/qzg==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
+  '@babel/core@8.1.4':
+    resolution: {integrity: sha512-ArS53Qo2b5FsmuotQ0zwEwcf636K09P8zuze1UTasKmonS1zWcw+VCWvNfjeayYy0wU45ZKp5xYqtW8C0T1+PA==}
+    engines: {node: ^22.18.0 || >=24.11.0}
+
   '@babel/eslint-parser@8.1.2':
     resolution: {integrity: sha512-oyB1a5JmJz/Hrw7Qy6c47uAemiD3irqyVyPwGsdzdw7XpdCtKCkmEJqtHnqRSrxiptVJoccrAxU+iDMs9zgeIg==}
     engines: {node: ^22.18.0 || >=24.11.0}
@@ -2122,6 +2126,10 @@ packages:
 
   '@babel/generator@8.1.3':
     resolution: {integrity: sha512-lfUz17Qtr+EinAoqyK1+4J5F0GtgsZjXktM5o+QXWM8KRUOauR/WuwBHWGU/aaSp4FI99M7rj6kg851XYWDvmQ==}
+    engines: {node: ^22.18.0 || >=24.11.0}
+
+  '@babel/generator@8.1.4':
+    resolution: {integrity: sha512-pK5fBMR2lWVPILB71LQkXNGCDhiR+ctNtN6xlNK04+rGaHhJiLZ5VGTDjpqqiNKzXNzn91wH/L1XcbBHXyTQ6g==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
   '@babel/helper-annotate-as-pure@7.29.7':
@@ -2278,6 +2286,10 @@ packages:
 
   '@babel/helpers@8.1.3':
     resolution: {integrity: sha512-s5s0hMqsgSVikMuK7XHFDlIJvZp5CdAFpJcgNF5b/6oRvVCS8n779zsJVQuwtUUu75/nCYceKvi+K2FDKcogXg==}
+    engines: {node: ^22.18.0 || >=24.11.0}
+
+  '@babel/helpers@8.1.4':
+    resolution: {integrity: sha512-amJuSGP90GKWdn3rOWkSJ6EHrJyhBuSHWIIhF4K8TuLS+nqQoYepWI0Y66NxEPlN6SzlQC4i8tbMjYj4LeFEeA==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
   '@babel/parser@7.29.7':
@@ -2441,6 +2453,10 @@ packages:
     resolution: {integrity: sha512-Mil7E37zLel1sjGwcgAF0wn8tbTJp3LLVMb0fqgDxWJJm52NXBv3MJaqmNOp76qzInY/0uDH3rSZfl3BqCjHiw==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
+  '@babel/traverse@8.1.4':
+    resolution: {integrity: sha512-HMv5dlDElg36crW+z+GPQ8RRGFfD85sfaQoBnE7+iXix4H+m8a+mEkQkjWvJBTeVrHajRwUk5caX40GLb+OmTg==}
+    engines: {node: ^22.18.0 || >=24.11.0}
+
   '@babel/types@7.29.7':
     resolution: {integrity: sha512-4zBIxpPzowiZpusoFkyGVwakdRJUyuH5PxQ/PrqghfdFWWasvnCdPfQXHrenDai+gyLARulZjZowCOj6fjT4pA==}
     engines: {node: '>=6.9.0'}
@@ -2551,8 +2567,8 @@ packages:
   '@codemirror/language-data@6.5.2':
     resolution: {integrity: sha512-CPkWBKrNS8stYbEU5kwBwTf3JB1kghlbh4FSAwzGW2TEscdeHHH4FGysREW86Mqnj3Qn09s0/6Ea/TutmoTobg==}
 
-  '@codemirror/language@6.12.1':
-    resolution: {integrity: sha512-Fa6xkSiuGKc8XC8Cn96T+TQHYj4ZZ7RdFmXA3i9xe/3hLHfwPZdM+dqfX0Cp0zQklBKhVD8Yzc8LS45rkqcwpQ==}
+  '@codemirror/language@6.13.1':
+    resolution: {integrity: sha512-zfvU2r3TyylQLMj/te+5CnQ0rSqZi8B1oTCBbQkagcLW4Xc6imab6qN+pEJhsuNOLaJqiRyBXp9UhWA1DhVvDw==}
 
   '@codemirror/legacy-modes@6.5.2':
     resolution: {integrity: sha512-/jJbwSTazlQEDOQw2FJ8LEEKVS72pU0lx6oM54kGpL8t/NJ2Jda3CZ4pcltiKTdqYSRk3ug1B3pil1gsjA6+8Q==}
@@ -2566,11 +2582,17 @@ packages:
   '@codemirror/state@6.5.4':
     resolution: {integrity: sha512-8y7xqG/hpB53l25CIoit9/ngxdfoG+fx+V3SHBrinnhOtLvKHRyAJJuHzkWrR4YXXLX8eXBsejgAAxHUOdW1yw==}
 
+  '@codemirror/state@6.7.6':
+    resolution: {integrity: sha512-kAz+AncRtKuIknedxT1bq4XwXv4UowhbkHU1myPrtVb/jZtImWuV5BXzv5vK6i3kYACsdiZiQKFQQ5Mq7elW8w==}
+
+  '@codemirror/streamparser@6.0.0':
+    resolution: {integrity: sha512-JTFPF6xrfjt0mnfGPgzcLiMwYmvIyNaoizp8BYzv8FE8KrT6GBGDZ190rtt+O7Wke3gG/MFHyiY9YGNeimof4w==}
+
   '@codemirror/theme-one-dark@6.1.3':
     resolution: {integrity: sha512-NzBdIvEJmx6fjeremiGp3t/okrLPYT0d9orIc7AFun8oZcRk58aejkqhv6spnz4MLAevrKNPMQYXEWMg4s+sKA==}
 
-  '@codemirror/view@6.39.12':
-    resolution: {integrity: sha512-f+/VsHVn/kOA9lltk/GFzuYwVVAKmOnNjxbrhkk3tPHntFqjWeI2TbIXx006YkBkqC10wZ4NsnWXCQiFPeAISQ==}
+  '@codemirror/view@6.44.2':
+    resolution: {integrity: sha512-7yxTh7+iCbxIV9QCJAVlkYjWV/TCHD0zmLIaIR3NOb47YpCWwVUuFUnHwkRC3z+8cXNgeJzrCy4QtlR3fVt5kg==}
 
   '@colors/colors@1.5.0':
     resolution: {integrity: sha512-ooWCrlZP11i8GImSjTHYHLkvFDP48nS4+204nGb1RiX/WXYHmJA2III9/e2DWVabCESdW7hBAEzHRqUn9OUVvQ==}
@@ -2892,6 +2914,12 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  '@eslint-community/eslint-utils@4.10.1':
+    resolution: {integrity: sha512-cuadcxVFE8sDK6iWJbs8Sn0av2Nrh2QSGQhVlBW9AaAHqHwjWsZHT8LJ4hFGPh7ASBV2deFdM7H/DPjulmh8rg==}
+    engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
+    peerDependencies:
+      eslint: ^6.0.0 || ^7.0.0 || >=8.0.0
+
   '@eslint-community/eslint-utils@4.9.1':
     resolution: {integrity: sha512-phrYmNiYppR7znFEdqgfWHXR6NCkZEK7hwWDHZUjit/2/U0r6XvkDl0SYnoM51Hq7FhCGdLDT6zxCCOY1hexsQ==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
@@ -2902,8 +2930,16 @@ packages:
     resolution: {integrity: sha512-EriSTlt5OC9/7SXkRSCAhfSxxoSUgBm33OH+IkwbdpgoqsSsUg7y3uh+IICI/Qg4BBWr3U2i39RpmycbxMq4ew==}
     engines: {node: ^12.0.0 || ^14.0.0 || >=16.0.0}
 
+  '@eslint-community/regexpp@4.12.4':
+    resolution: {integrity: sha512-1qH3WeISXHFS8P3QI0lntHlMrlfTh1OarxlRbPNDEkSCqoyXC3apBE7MDyRKOL8HpuW48aQtff30wvEFww/4ww==}
+    engines: {node: ^12.0.0 || ^14.0.0 || >=16.0.0}
+
   '@eslint/config-array@0.23.5':
     resolution: {integrity: sha512-Y3kKLvC1dvTOT+oGlqNQ1XLqK6D1HU2YXPc52NmAlJZbMMWDzGYXMiPRJ8TYD39muD/OTjlZmNJ4ib7dvSrMBA==}
+    engines: {node: ^20.19.0 || ^22.13.0 || >=24}
+
+  '@eslint/config-array@0.23.7':
+    resolution: {integrity: sha512-Ix1tmZjA7/OmE7ROAfORe83hVnqlDzLpZVHFjHQt5mvLm1U03qMexpaxKqFIL362QV32SoPaZqmKQr3tdqFY2w==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
   '@eslint/config-helpers@0.7.0':
@@ -2975,6 +3011,9 @@ packages:
   '@glimdown/lezer-glimmer-expression@2.0.3':
     resolution: {integrity: sha512-E7yiSfaL4qkbW+zfbVMGZ9G81MCzst0R02wPK5u2Vt1wWxrpo+mZkCA2fFJuKwvjdcPFt4X04KSRmBQdnL/qVw==}
 
+  '@glimdown/lezer-glimmer-expression@2.0.4':
+    resolution: {integrity: sha512-wqYa/YPM1U2LLZMOkBMvt90utr+voV9TdP+oCkC/VoOvdQE671sNw3iszr60v2qyqz7bmDu2wGD9bjK58ykG0g==}
+
   '@glimmer/component@2.2.1':
     resolution: {integrity: sha512-EfbDXxqz/50uM0DqiqFi1cwZifN8M2Zqe1vEpLirImZTaAVGul3WJDgE8fhItF+SQ63Lnbru/gFO4Kb+I90zZg==}
     engines: {node: '>= 18'}
@@ -3015,8 +3054,20 @@ packages:
     resolution: {integrity: sha512-5DyQ4+1JEUzejeK1JGICcideyfUbGixgS9jNgex5nqkW+cY7WZhxBigmieN5Qnw9ZosSNVC9KQKyb+GUaGyKUA==}
     engines: {node: '>=18.18.0'}
 
+  '@humanfs/core@0.19.2':
+    resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
+    engines: {node: '>=18.18.0'}
+
   '@humanfs/node@0.16.7':
     resolution: {integrity: sha512-/zUx+yOsIrG4Y43Eh2peDeKCxlRt/gET6aHfaKpuq267qXdYDFViVHfMaLyygZOnl0kGWxFIgsBy8QFuTLUXEQ==}
+    engines: {node: '>=18.18.0'}
+
+  '@humanfs/node@0.16.8':
+    resolution: {integrity: sha512-gE1eQNZ3R++kTzFUpdGlpmy8kDZD/MLyHqDwqjkVQI0JMdI1D51sy1H958PNXYkM2rAac7e5/CnIKZrHtPh3BQ==}
+    engines: {node: '>=18.18.0'}
+
+  '@humanfs/types@0.15.0':
+    resolution: {integrity: sha512-ZZ1w0aoQkwuUuC7Yf+7sdeaNfqQiiLcSRbfI08oAxqLtpXQr9AIVX7Ay7HLDuiLYAaFPu8oBYNq/QIi9URHJ3Q==}
     engines: {node: '>=18.18.0'}
 
   '@humanwhocodes/module-importer@1.0.1':
@@ -3063,6 +3114,9 @@ packages:
     resolution: {integrity: sha512-O8jcjabXaleOG9DQ0+ARXWZBTfnP4WNAqzuiJK7ll44AmxGKv/J2M4TPjxjY3znBCfvBXFzucm1twdyFybFqEA==}
     engines: {node: '>=12'}
 
+  '@isaacs/nonrecursive-glob-match@1.1.0':
+    resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
+
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
 
@@ -3100,6 +3154,9 @@ packages:
   '@lezer/common@1.5.0':
     resolution: {integrity: sha512-PNGcolp9hr4PJdXR4ix7XtixDrClScvtSCYW3rQG106oVMOOI+jFb+0+J3mbeL/53g1Zd6s0kJzaw6Ri68GmAA==}
 
+  '@lezer/common@1.5.7':
+    resolution: {integrity: sha512-3+3PN+M/3xSjrlQz8/wBPOl+JYGJ+G37ZszHfnhphFwj41qPUPxsz4WEic3ZyVpL23rX1qefaGqz0lA7jGUqwg==}
+
   '@lezer/cpp@1.1.5':
     resolution: {integrity: sha512-DIhSXmYtJKLehrjzDFN+2cPt547ySQ41nA8yqcDf/GxMc+YM736xqltFkvADL2M0VebU5I+3+4ks2Vv+Kyq3Aw==}
 
@@ -3116,6 +3173,9 @@ packages:
   '@lezer/highlight@1.2.3':
     resolution: {integrity: sha512-qXdH7UqTvGfdVBINrgKhDsVTJTxactNNxLk7+UMwZhU13lMHaOBlJe9Vqp907ya56Y3+ed2tlqzys7jDkTmW0g==}
 
+  '@lezer/highlight@1.2.5':
+    resolution: {integrity: sha512-O1GMVKgtf5YspFaRzpmqkVgMtIk2HG9uMAbH6wdAIdNh3TVzCsch/+cRi+6l2//UGDKe6NB9BW3cvuR5ezMQ0w==}
+
   '@lezer/html@1.3.13':
     resolution: {integrity: sha512-oI7n6NJml729m7pjm9lvLvmXbdoMoi2f+1pwSDJkl9d68zGr7a9Btz8NdHTGQZtW2DA25ybeuv/SyDb9D5tseg==}
 
@@ -3127,6 +3187,9 @@ packages:
 
   '@lezer/json@1.0.3':
     resolution: {integrity: sha512-BP9KzdF9Y35PDpv04r0VeSTKDeox5vVr3efE7eBbx3r4s3oNLfunchejZhjArmeieBH+nVOpgIiBJpEAv8ilqQ==}
+
+  '@lezer/lr@1.4.13':
+    resolution: {integrity: sha512-Ez6qF9rXdnR/7hTcA6kHq1uTcPV+17hyUFjiHBVYNi0a81TgbkC0SwiNvxcuUMkvX7phuhTHo+QAXh9L2kjGdg==}
 
   '@lezer/lr@1.4.8':
     resolution: {integrity: sha512-bPWa0Pgx69ylNlMlPvBPryqeLYQjyJjqPx+Aupm5zydLIF3NE+6MMLT8Yi23Bd9cif9VS00aUebn+6fDIGBcDA==}
@@ -3172,6 +3235,9 @@ packages:
 
   '@marijn/find-cluster-break@1.0.2':
     resolution: {integrity: sha512-l0h88YhZFyKdXIFNfSWpyjStDjGHwZ/U7iobcK1cQQD8sejsONdQtTVU+1wVN1PBw40PiiHB1vA5S7VTfQiP9g==}
+
+  '@marijn/find-cluster-break@1.0.4':
+    resolution: {integrity: sha512-Wy0V7+SGUjnF9/TkiM1hKVDPj7jKXduPNboMVtHTA8dySMURWqfg/JZ9E2Sq8JgSJmkl7k7Qe9FLeMSrSraWmQ==}
 
   '@marijn/testtool@0.1.3':
     resolution: {integrity: sha512-Rdi3amfFyTZoUXxMc95k9x9Ult+DtQSuOHsZwN5wtIKQ5JdXQaErgtWgGjW0Fpg4Rj0YrUCpWOj0VqsumAt5JA==}
@@ -3557,7 +3623,7 @@ packages:
       '@codemirror/lang-javascript': ^6.1.1
       '@codemirror/language': ^6.0.0
       '@codemirror/state': ^6.0.0
-      '@codemirror/view': 6.39.12
+      '@codemirror/view': 6.44.2
       '@lezer/common': ^1.0.0
       '@lezer/highlight': ^1.0.0
       '@lezer/javascript': ^1.2.0
@@ -4117,6 +4183,9 @@ packages:
 
   '@types/esrecurse@4.3.1':
     resolution: {integrity: sha512-xJBAbDifo5hpffDBuHl0Y8ywswbiAp/Wi7Y/GtAgSlZyIABppyurxVueOPE8LUQOxdlgi6Zqce7uoEpqNTeiUw==}
+
+  '@types/estree@1.0.11':
+    resolution: {integrity: sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==}
 
   '@types/estree@1.0.8':
     resolution: {integrity: sha512-dWHzHa2WqEXI/O1E9OjrocMTKJl2mSrEolh1Iomrv6U+JuNwaHXsXx9bLu5gG7BUWFIN0skIQJQ/L1rIex4X6w==}
@@ -4980,6 +5049,10 @@ packages:
     resolution: {integrity: sha512-ScQ4IuvIEF1TMlP7Zt+vjJ//9zlPb2SDcxWxM3bk8s6t6GGdJ7KO1dCcTidOPJKePW30LE/2cT7wCyPho9/Wxg==}
     engines: {node: 20 || >=22}
 
+  brace-expansion@5.1.0:
+    resolution: {integrity: sha512-aa11Dv491GKnYqxaul3aRJ0szew7yMJMfZPnqD44NjGrZXoj62l41OEDDpdpC4eE2P88vBFfLuSyRhpG91NUvg==}
+    engines: {node: 20 || >=22}
+
   braces@3.0.3:
     resolution: {integrity: sha512-yQbXgO/OSZVD2IsiLlro+7Hf6Q18EJrKSEsdoMzKePKXct3gvD8oLcOQdIzGupr5Fj+EDe8gO/lxc1BzfMpxvA==}
     engines: {node: '>=8'}
@@ -5121,6 +5194,7 @@ packages:
 
   charm@1.0.2:
     resolution: {integrity: sha512-wqW3VdPnlSWT4eRiYX+hcs+C6ViBPUWk1qTCd+37qw9kEm/a5n2qcyQDMBWvSYKN/ctqZzeXNQaeBjOetJJUkw==}
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
   cheerio-select@2.1.0:
     resolution: {integrity: sha512-9v9kG0LvzrlcungtnJtpGNxY+fzECQKhK4EGJX2vByejiMX84MFNQw4UxPJl3bFbTMw+Dfs37XaIkCwTZfLh4g==}
@@ -5176,15 +5250,31 @@ packages:
     resolution: {integrity: sha512-QPle4W828hgA5GKsLlB9q0K/tf9FOt+qVSZqgE07XGxxtCoZLBhTvotQGQayIVSXPdJeDmBVPacZ0MthaZCXVw==}
     peerDependencies:
       '@codemirror/state': ^6.3.3
-      '@codemirror/view': 6.39.12
+      '@codemirror/view': 6.44.2
+
+  codemirror-lang-glimdown@2.0.5:
+    resolution: {integrity: sha512-+85Sopy2iRAPt0sUcEWtDPztFsNWkYvoOhm1mzaqvnRh3muoHBHrlSqc/DCqIl4+yM1tFJ+CiTIEI1ntjnLBxw==}
+    peerDependencies:
+      '@codemirror/state': ^6.3.3
+      '@codemirror/view': 6.44.2
 
   codemirror-lang-glimmer-js@2.0.4:
     resolution: {integrity: sha512-43IzgHUNFMHxZOkWSk2qeAr0sP3pfAm/LfIQk5lj/gvc08CH3K3omV/4uRTFc/qsdl7d4kTXbfU6PqjT4i70qA==}
     peerDependencies:
-      '@codemirror/view': 6.39.12
+      '@codemirror/view': 6.44.2
+
+  codemirror-lang-glimmer-js@2.0.5:
+    resolution: {integrity: sha512-CmD/0jYXSuCKKavvP43bWDzIYa/WOgfcAjjvKT7aadj3Gqt3R/iE00ZkmPCx1D+IXQpoXVbLtd5++d7e24TbyQ==}
+    peerDependencies:
+      '@codemirror/view': 6.44.2
 
   codemirror-lang-glimmer@2.0.4:
     resolution: {integrity: sha512-HaS43Zwrh9MsK6OBR6Y1XnZ5jelRwtjdZnqk1LDtqW0lVxEtnhG8PQSpnd7GjHhA/Sdp7Xiq7TW2LeeyVNcMrA==}
+    peerDependencies:
+      '@lezer/common': ^1.1.2
+
+  codemirror-lang-glimmer@2.0.5:
+    resolution: {integrity: sha512-cktcfPtCit2Ubv4qlfVrpvUIBv9ZZwP+//lNt372IzQANj7njLsTmbPYT3nKooWFSOj36MZAM3e9cYpW+KDlkA==}
     peerDependencies:
       '@lezer/common': ^1.1.2
 
@@ -5503,6 +5593,10 @@ packages:
 
   cross-spawn@7.0.6:
     resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+    engines: {node: '>= 8'}
+
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   crosspath@2.0.0:
@@ -6007,16 +6101,13 @@ packages:
       '@ember/test-helpers': '>=3.0.3'
       qunit: ^2.13.0
 
-  ember-repl@8.2.3:
-    resolution: {integrity: sha512-sHvrleqx3rBrU1+AjAmxB1ShKPAJGcGAIJhAMdNa2amDbuJ7f7Z7ej5E2QuWD0GJt/OVg3nWU90bafvgLK3A9w==}
+  ember-repl@8.3.0:
+    resolution: {integrity: sha512-Ped/0Bue7jYpTtwZpYd+8d/xBst1H+YRO/a6q2esDmj3nXHZsq1DamnzxDnvOI9GnQnkeEmZr924XZlh3224yw==}
     peerDependencies:
       '@glint/template': 1.8.0
     peerDependenciesMeta:
       '@glint/template':
         optional: true
-
-  ember-resolver@13.2.0:
-    resolution: {integrity: sha512-A+BffoSKC0ngiczbgaz/IOY66ovZVRRHHIDDi+d7so5i0By8xuB4nXgZZ6Dv3u/3WwoUyixgUvb0xTUO+MtupA==}
 
   ember-resources@7.1.0:
     resolution: {integrity: sha512-3Pt/bhXeG6ACHgsDi03R00BH29Tso4j08yFNnQB/h/SZr06zjByQdatlB1YmCI0ebRDU1Z0wZA6c3EtiSQKkkA==}
@@ -6064,6 +6155,10 @@ packages:
 
   empathic@2.0.1:
     resolution: {integrity: sha512-YGRs8knHhKHVShLkFET/rWAU8kmHbOV5LwN938RHI0pljAJ1Gf6SzXsSmRaEzcXTtOOmVqJ5+WtQPL5uigY50Q==}
+    engines: {node: '>=14'}
+
+  empathic@2.1.0:
+    resolution: {integrity: sha512-AnfC1ATldl49/cvZdLPDjBfrRNwbDO05aibiOtzQu3qtlbJtomNLhF30HEtn/7iBz50dlMECqATo3fG0LrdEgw==}
     engines: {node: '>=14'}
 
   encodeurl@2.0.0:
@@ -6324,6 +6419,16 @@ packages:
 
   eslint@10.12.0:
     resolution: {integrity: sha512-npHjrHb2o4ehH3mE+YuxABR+0gyb0aVWCIolgJDArwCiHEIsonBm3ZKjel5b0U5+a+MbEvIyRCGCzD3eKKK2NA==}
+    engines: {node: ^20.19.0 || ^22.13.0 || >=24}
+    hasBin: true
+    peerDependencies:
+      jiti: '*'
+    peerDependenciesMeta:
+      jiti:
+        optional: true
+
+  eslint@10.16.0:
+    resolution: {integrity: sha512-Xu3PRLG/wCaZWZ20gkExUcNqL2mWWsXTR+Lln3Sof4Y9WuA678fH9hrlQ8B6UNwbTnsKdDdBYOd2jxtycXVTGQ==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
     hasBin: true
     peerDependencies:
@@ -7225,9 +7330,9 @@ packages:
     resolution: {integrity: sha512-dcS1ul+9tmeD95T+x28/ehLgd9mENa3LsvDTtzm3vyBEO7RPptvAD+t44WVXaUjTBRcrpFeFlC8WCruUR456hw==}
     engines: {node: '>=0.10.0'}
 
-  kolay@https://codeload.github.com/universal-ember/kolay/tar.gz/7ed158039563f4a74d5f3e718f356fac7a1d81b4:
-    resolution: {gitHosted: true, tarball: https://codeload.github.com/universal-ember/kolay/tar.gz/7ed158039563f4a74d5f3e718f356fac7a1d81b4}
-    version: 5.4.0
+  kolay@https://codeload.github.com/universal-ember/kolay/tar.gz/bb38703496e264ad90bea2c1ee0a96c3ab453220:
+    resolution: {gitHosted: true, tarball: https://codeload.github.com/universal-ember/kolay/tar.gz/bb38703496e264ad90bea2c1ee0a96c3ab453220}
+    version: 6.0.1
     engines: {node: '>= 18'}
 
   kolorist@1.8.0:
@@ -7264,6 +7369,9 @@ packages:
 
   lezer-glimmer@2.0.3:
     resolution: {integrity: sha512-f8iv3pfuQmhUxa6csy6YX8aLBtaqh0ImfER1k7jjT4/QCRi5ZnFQTLaZOkUbwuPy0BGrmSoCvXGChODFgQsaCw==}
+
+  lezer-glimmer@2.0.4:
+    resolution: {integrity: sha512-H7BCQzbSitCw1KFwyND9tNbwkkRYG9hdKjc8eU+uKv7bJNQuI+Mm1H7XqBFsxJKHB8MG9tiOtq6hiID6YxVmTQ==}
 
   lie@3.3.0:
     resolution: {integrity: sha512-UaiMJzeWRlEujzAuw5LokY1L5ecNQYZKfmyZ9L7wDHb/p5etKaxXhohBcrw0EYby+G/NA52vRSN4N39dxHAIwQ==}
@@ -7697,6 +7805,10 @@ packages:
   minimatch@10.2.6:
     resolution: {integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==}
     engines: {node: 18 || 20 || >=22}
+
+  minimatch@11.0.9:
+    resolution: {integrity: sha512-KCFkfyjqerNlSstjlhIGNXIKZGA/6O4V4RlhZ+Dsr621SPPw0mzlypE9D9ZOoPiVefHID+j7/XuMMlqfD/F60Q==}
+    engines: {node: 20 || >=22}
 
   minimatch@3.1.2:
     resolution: {integrity: sha512-J7p63hRiAjw1NDEww1W7i37+ByIrOWO5XQQAzZ3VOcL0PNybwpfmV/N05zFAzwQ9USyEcX6t3UO+K5aqBQOIHw==}
@@ -8292,6 +8404,11 @@ packages:
     engines: {node: '>=10.13.0'}
     hasBin: true
 
+  prettier@3.10.1:
+    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+    engines: {node: '>=14'}
+    hasBin: true
+
   prettier@3.9.6:
     resolution: {integrity: sha512-OpN0zzVdiaiAhxpuuj5efpIS4sY9j7bY6uR5mnj5yPzGkdkjNKSJeUThPb60Jw29QuAZgA4o+/iB49kFiaBX6g==}
     engines: {node: '>=14'}
@@ -8539,6 +8656,9 @@ packages:
 
   repl-sdk@2.0.0:
     resolution: {integrity: sha512-yq7u7pQYTBKqaGd327/D1cXRTi0pvi4ZllzBv1yrK7MCUr8kHXmS1OKPC/KdOiIQ/2O7Jg+xX6r7q3pi8mv6Hg==}
+
+  repl-sdk@3.0.0:
+    resolution: {integrity: sha512-1RHklVMPg12aHSaAYCAntZ/7vbs5XR/4cVAT79jnZbrAGjFw9kU2pp0TszTARu2Y+o/pA8JCd/cbfHuJuSSgBA==}
 
   request-light@0.7.0:
     resolution: {integrity: sha512-lMbBMrDoxgsyO+yB3sDcrDuX85yYt7sS8BfQd11jtbW/z5ZWgLZRcEGLsLoYw7I0WSUGQBs8CC8ScIxkTX1+6Q==}
@@ -9034,6 +9154,9 @@ packages:
 
   style-mod@4.1.3:
     resolution: {integrity: sha512-i/n8VsZydrugj3Iuzll8+x/00GH2vnYsk1eomD8QiRrSAeW6ItbCQDtfXCeJHd0iwiNagqjQkvpvREEPtW3IoQ==}
+
+  style-mod@4.1.5:
+    resolution: {integrity: sha512-WQ2llCZa9sZSkJA+aOwpg5DkfbAXFKGh//t3MRTBeruFiSBC+GXUmbBzrw3bXyboCWAbtCW9InDfBsXrRD/rAg==}
 
   styled_string@0.0.1:
     resolution: {integrity: sha512-DU2KZiB6VbPkO2tGSqQ9n96ZstUPjW7X4sGO6V2m1myIQluX0p1Ol8BrA/l6/EesqhMqXOIXs3cJNOy1UuU2BA==}
@@ -10143,9 +10266,45 @@ snapshots:
       obug: 3.0.0
       verkit: 0.5.0
 
+  '@babel/core@8.1.4':
+    dependencies:
+      '@babel/code-frame': 8.0.6
+      '@babel/generator': 8.1.4
+      '@babel/helper-compilation-targets': 8.0.7
+      '@babel/helpers': 8.1.4
+      '@babel/parser': 8.1.3
+      '@babel/template': 8.1.2
+      '@babel/traverse': 8.1.4
+      '@babel/types': 8.1.3
+      '@types/convert-source-map': 2.0.3
+      '@types/gensync': 1.0.5
+      convert-source-map: 2.0.0
+      empathic: 2.1.0
+      gensync: 1.0.0-beta.2
+      import-meta-resolve: 4.2.0
+      json5: 2.2.3
+      obug: 3.0.0
+      verkit: 0.5.0
+
+  '@babel/eslint-parser@8.1.2(38589cc2f03364bcdbb82fb8f1c10a8c)':
+    dependencies:
+      '@babel/core': 8.1.4
+      eslint: 10.16.0(jiti@2.7.0)
+      eslint-scope: 9.1.2
+      eslint-visitor-keys: 5.0.1
+      verkit: 0.5.0
+
   '@babel/eslint-parser@8.1.2(3c7ef41a18efb83015b3950112764cbf)':
     dependencies:
       '@babel/core': 8.1.3
+      eslint: 10.12.0(jiti@2.7.0)
+      eslint-scope: 9.1.2
+      eslint-visitor-keys: 5.0.1
+      verkit: 0.5.0
+
+  '@babel/eslint-parser@8.1.2(fc84cb3d03d0b0ff7a9c696158afca97)':
+    dependencies:
+      '@babel/core': 8.1.4
       eslint: 10.12.0(jiti@2.7.0)
       eslint-scope: 9.1.2
       eslint-visitor-keys: 5.0.1
@@ -10177,6 +10336,15 @@ snapshots:
       jsesc: 3.1.0
 
   '@babel/generator@8.1.3':
+    dependencies:
+      '@babel/parser': 8.1.3
+      '@babel/types': 8.1.3
+      '@jridgewell/gen-mapping': 0.4.0-beta.0
+      '@jridgewell/trace-mapping': 0.3.31
+      '@types/jsesc': 2.5.1
+      jsesc: 3.1.0
+
+  '@babel/generator@8.1.4':
     dependencies:
       '@babel/parser': 8.1.3
       '@babel/types': 8.1.3
@@ -10233,13 +10401,13 @@ snapshots:
       '@babel/traverse': 8.1.3
       verkit: 0.5.0
 
-  '@babel/helper-create-class-features-plugin@8.0.5(@babel/core@8.1.3)':
+  '@babel/helper-create-class-features-plugin@8.0.5(@babel/core@8.1.4)':
     dependencies:
-      '@babel/core': 8.1.3
+      '@babel/core': 8.1.4
       '@babel/helper-annotate-as-pure': 8.0.0
       '@babel/helper-member-expression-to-functions': 8.0.5
       '@babel/helper-optimise-call-expression': 8.0.0
-      '@babel/helper-replace-supers': 8.0.1(@babel/core@8.1.3)
+      '@babel/helper-replace-supers': 8.0.1(@babel/core@8.1.4)
       '@babel/helper-skip-transparent-expression-wrappers': 8.0.0
       '@babel/traverse': 8.0.5
       verkit: 0.3.2
@@ -10304,6 +10472,10 @@ snapshots:
     dependencies:
       '@babel/core': 8.1.3
 
+  '@babel/helper-plugin-utils@8.0.1(@babel/core@8.1.4)':
+    dependencies:
+      '@babel/core': 8.1.4
+
   '@babel/helper-replace-supers@7.29.7(@babel/core@7.29.0)':
     dependencies:
       '@babel/core': 7.29.0
@@ -10316,6 +10488,13 @@ snapshots:
   '@babel/helper-replace-supers@8.0.1(@babel/core@8.1.3)':
     dependencies:
       '@babel/core': 8.1.3
+      '@babel/helper-member-expression-to-functions': 8.0.5
+      '@babel/helper-optimise-call-expression': 8.0.0
+      '@babel/traverse': 8.1.3
+
+  '@babel/helper-replace-supers@8.0.1(@babel/core@8.1.4)':
+    dependencies:
+      '@babel/core': 8.1.4
       '@babel/helper-member-expression-to-functions': 8.0.5
       '@babel/helper-optimise-call-expression': 8.0.0
       '@babel/traverse': 8.1.3
@@ -10363,6 +10542,11 @@ snapshots:
       '@babel/template': 8.1.2
       '@babel/types': 8.1.3
 
+  '@babel/helpers@8.1.4':
+    dependencies:
+      '@babel/template': 8.1.2
+      '@babel/types': 8.1.3
+
   '@babel/parser@7.29.7':
     dependencies:
       '@babel/types': 7.29.7
@@ -10388,22 +10572,22 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@babel/plugin-proposal-decorators@8.0.2(@babel/core@8.1.3)':
+  '@babel/plugin-proposal-decorators@8.0.2(@babel/core@8.1.4)':
     dependencies:
-      '@babel/core': 8.1.3
-      '@babel/helper-create-class-features-plugin': 8.0.5(@babel/core@8.1.3)
-      '@babel/helper-plugin-utils': 8.0.1(@babel/core@8.1.3)
-      '@babel/plugin-syntax-decorators': 8.0.1(@babel/core@8.1.3)
+      '@babel/core': 8.1.4
+      '@babel/helper-create-class-features-plugin': 8.0.5(@babel/core@8.1.4)
+      '@babel/helper-plugin-utils': 8.0.1(@babel/core@8.1.4)
+      '@babel/plugin-syntax-decorators': 8.0.1(@babel/core@8.1.4)
 
   '@babel/plugin-syntax-decorators@7.29.7(@babel/core@7.29.0)':
     dependencies:
       '@babel/core': 7.29.0
       '@babel/helper-plugin-utils': 7.29.7
 
-  '@babel/plugin-syntax-decorators@8.0.1(@babel/core@8.1.3)':
+  '@babel/plugin-syntax-decorators@8.0.1(@babel/core@8.1.4)':
     dependencies:
-      '@babel/core': 8.1.3
-      '@babel/helper-plugin-utils': 8.0.1(@babel/core@8.1.3)
+      '@babel/core': 8.1.4
+      '@babel/helper-plugin-utils': 8.0.1(@babel/core@8.1.4)
 
   '@babel/plugin-syntax-jsx@8.0.1(@babel/core@8.1.3)':
     dependencies:
@@ -10567,6 +10751,16 @@ snapshots:
       '@babel/types': 8.1.3
       obug: 3.0.0
 
+  '@babel/traverse@8.1.4':
+    dependencies:
+      '@babel/code-frame': 8.0.6
+      '@babel/generator': 8.1.4
+      '@babel/helper-globals': 8.0.6
+      '@babel/parser': 8.1.3
+      '@babel/template': 8.1.2
+      '@babel/types': 8.1.3
+      obug: 3.0.0
+
   '@babel/types@7.29.7':
     dependencies:
       '@babel/helper-string-parser': 7.29.7
@@ -10609,9 +10803,9 @@ snapshots:
 
   '@codemirror/autocomplete@6.20.0':
     dependencies:
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@codemirror/state': 6.5.4
-      '@codemirror/view': 6.39.12
+      '@codemirror/view': 6.44.2
       '@lezer/common': 1.5.0
 
   '@codemirror/buildhelper@1.0.2':
@@ -10627,29 +10821,29 @@ snapshots:
 
   '@codemirror/commands@6.10.1':
     dependencies:
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@codemirror/state': 6.5.4
-      '@codemirror/view': 6.39.12
+      '@codemirror/view': 6.44.2
       '@lezer/common': 1.5.0
 
   '@codemirror/lang-angular@0.1.4':
     dependencies:
       '@codemirror/lang-html': 6.4.11
       '@codemirror/lang-javascript': 6.2.4
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@lezer/common': 1.5.0
       '@lezer/highlight': 1.2.3
-      '@lezer/lr': 1.4.8
+      '@lezer/lr': 1.4.13
 
   '@codemirror/lang-cpp@6.0.3':
     dependencies:
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@lezer/cpp': 1.1.5
 
   '@codemirror/lang-css@6.3.1':
     dependencies:
       '@codemirror/autocomplete': 6.20.0
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@codemirror/state': 6.5.4
       '@lezer/common': 1.5.0
       '@lezer/css': 1.3.0
@@ -10657,7 +10851,7 @@ snapshots:
   '@codemirror/lang-go@6.0.1':
     dependencies:
       '@codemirror/autocomplete': 6.20.0
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@codemirror/state': 6.5.4
       '@lezer/common': 1.5.0
       '@lezer/go': 1.0.1
@@ -10667,74 +10861,74 @@ snapshots:
       '@codemirror/autocomplete': 6.20.0
       '@codemirror/lang-css': 6.3.1
       '@codemirror/lang-javascript': 6.2.4
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@codemirror/state': 6.5.4
-      '@codemirror/view': 6.39.12
+      '@codemirror/view': 6.44.2
       '@lezer/common': 1.5.0
       '@lezer/css': 1.3.0
       '@lezer/html': 1.3.13
 
   '@codemirror/lang-java@6.0.2':
     dependencies:
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@lezer/java': 1.1.3
 
   '@codemirror/lang-javascript@6.2.4':
     dependencies:
       '@codemirror/autocomplete': 6.20.0
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@codemirror/lint': 6.9.3
       '@codemirror/state': 6.5.4
-      '@codemirror/view': 6.39.12
+      '@codemirror/view': 6.44.2
       '@lezer/common': 1.5.0
       '@lezer/javascript': 1.5.4
 
   '@codemirror/lang-jinja@6.0.0':
     dependencies:
       '@codemirror/lang-html': 6.4.11
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@lezer/common': 1.5.0
       '@lezer/highlight': 1.2.3
-      '@lezer/lr': 1.4.8
+      '@lezer/lr': 1.4.13
 
   '@codemirror/lang-json@6.0.2':
     dependencies:
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@lezer/json': 1.0.3
 
   '@codemirror/lang-less@6.0.2':
     dependencies:
       '@codemirror/lang-css': 6.3.1
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@lezer/common': 1.5.0
       '@lezer/highlight': 1.2.3
-      '@lezer/lr': 1.4.8
+      '@lezer/lr': 1.4.13
 
   '@codemirror/lang-liquid@6.3.1':
     dependencies:
       '@codemirror/autocomplete': 6.20.0
       '@codemirror/lang-html': 6.4.11
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@codemirror/state': 6.5.4
-      '@codemirror/view': 6.39.12
+      '@codemirror/view': 6.44.2
       '@lezer/common': 1.5.0
       '@lezer/highlight': 1.2.3
-      '@lezer/lr': 1.4.8
+      '@lezer/lr': 1.4.13
 
   '@codemirror/lang-markdown@6.5.0':
     dependencies:
       '@codemirror/autocomplete': 6.20.0
       '@codemirror/lang-html': 6.4.11
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@codemirror/state': 6.5.4
-      '@codemirror/view': 6.39.12
+      '@codemirror/view': 6.44.2
       '@lezer/common': 1.5.0
       '@lezer/markdown': 1.6.3
 
   '@codemirror/lang-php@6.0.2':
     dependencies:
       '@codemirror/lang-html': 6.4.11
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@codemirror/state': 6.5.4
       '@lezer/common': 1.5.0
       '@lezer/php': 1.0.5
@@ -10742,20 +10936,20 @@ snapshots:
   '@codemirror/lang-python@6.2.1':
     dependencies:
       '@codemirror/autocomplete': 6.20.0
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@codemirror/state': 6.5.4
       '@lezer/common': 1.5.0
       '@lezer/python': 1.1.18
 
   '@codemirror/lang-rust@6.0.2':
     dependencies:
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@lezer/rust': 1.0.2
 
   '@codemirror/lang-sass@6.0.2':
     dependencies:
       '@codemirror/lang-css': 6.3.1
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@codemirror/state': 6.5.4
       '@lezer/common': 1.5.0
       '@lezer/sass': 1.1.0
@@ -10763,41 +10957,41 @@ snapshots:
   '@codemirror/lang-sql@6.10.0':
     dependencies:
       '@codemirror/autocomplete': 6.20.0
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@codemirror/state': 6.5.4
       '@lezer/common': 1.5.0
       '@lezer/highlight': 1.2.3
-      '@lezer/lr': 1.4.8
+      '@lezer/lr': 1.4.13
 
   '@codemirror/lang-vue@0.1.3':
     dependencies:
       '@codemirror/lang-html': 6.4.11
       '@codemirror/lang-javascript': 6.2.4
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@lezer/common': 1.5.0
       '@lezer/highlight': 1.2.3
       '@lezer/lr': 1.4.8
 
   '@codemirror/lang-wast@6.0.2':
     dependencies:
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@lezer/common': 1.5.0
       '@lezer/highlight': 1.2.3
-      '@lezer/lr': 1.4.8
+      '@lezer/lr': 1.4.13
 
   '@codemirror/lang-xml@6.1.0':
     dependencies:
       '@codemirror/autocomplete': 6.20.0
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@codemirror/state': 6.5.4
-      '@codemirror/view': 6.39.12
+      '@codemirror/view': 6.44.2
       '@lezer/common': 1.5.0
       '@lezer/xml': 1.0.6
 
   '@codemirror/lang-yaml@6.1.2':
     dependencies:
       '@codemirror/autocomplete': 6.20.0
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@codemirror/state': 6.5.4
       '@lezer/common': 1.5.0
       '@lezer/highlight': 1.2.3
@@ -10827,48 +11021,55 @@ snapshots:
       '@codemirror/lang-wast': 6.0.2
       '@codemirror/lang-xml': 6.1.0
       '@codemirror/lang-yaml': 6.1.2
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@codemirror/legacy-modes': 6.5.2
 
-  '@codemirror/language@6.12.1':
+  '@codemirror/language@6.13.1':
     dependencies:
-      '@codemirror/state': 6.5.4
-      '@codemirror/view': 6.39.12
-      '@lezer/common': 1.5.0
+      '@codemirror/state': 6.7.6
+      '@codemirror/streamparser': 6.0.0
+      '@codemirror/view': 6.44.2
+      '@lezer/common': 1.5.7
       '@lezer/highlight': 1.2.3
-      '@lezer/lr': 1.4.8
-      style-mod: 4.1.3
+      '@lezer/lr': 1.4.13
+      style-mod: 4.1.5
 
   '@codemirror/legacy-modes@6.5.2':
     dependencies:
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
 
   '@codemirror/lint@6.9.3':
     dependencies:
       '@codemirror/state': 6.5.4
-      '@codemirror/view': 6.39.12
+      '@codemirror/view': 6.44.2
       crelt: 1.0.6
 
   '@codemirror/search@6.6.0':
     dependencies:
       '@codemirror/state': 6.5.4
-      '@codemirror/view': 6.39.12
+      '@codemirror/view': 6.44.2
       crelt: 1.0.6
 
   '@codemirror/state@6.5.4':
     dependencies:
       '@marijn/find-cluster-break': 1.0.2
 
+  '@codemirror/state@6.7.6':
+    dependencies:
+      '@marijn/find-cluster-break': 1.0.4
+
+  '@codemirror/streamparser@6.0.0': {}
+
   '@codemirror/theme-one-dark@6.1.3':
     dependencies:
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@codemirror/state': 6.5.4
-      '@codemirror/view': 6.39.12
+      '@codemirror/view': 6.44.2
       '@lezer/highlight': 1.2.3
 
-  '@codemirror/view@6.39.12':
+  '@codemirror/view@6.44.2':
     dependencies:
-      '@codemirror/state': 6.5.4
+      '@codemirror/state': 6.7.6
       crelt: 1.0.6
       style-mod: 4.1.3
       w3c-keyname: 2.2.8
@@ -11286,18 +11487,38 @@ snapshots:
   '@esbuild/win32-x64@0.27.2':
     optional: true
 
+  '@eslint-community/eslint-utils@4.10.1(eslint@10.16.0(jiti@2.7.0))':
+    dependencies:
+      eslint: 10.16.0(jiti@2.7.0)
+      eslint-visitor-keys: 3.4.3
+
   '@eslint-community/eslint-utils@4.9.1(eslint@10.12.0(jiti@2.7.0))':
     dependencies:
       eslint: 10.12.0(jiti@2.7.0)
       eslint-visitor-keys: 3.4.3
 
+  '@eslint-community/eslint-utils@4.9.1(eslint@10.16.0(jiti@2.7.0))':
+    dependencies:
+      eslint: 10.16.0(jiti@2.7.0)
+      eslint-visitor-keys: 3.4.3
+
   '@eslint-community/regexpp@4.12.2': {}
+
+  '@eslint-community/regexpp@4.12.4': {}
 
   '@eslint/config-array@0.23.5':
     dependencies:
       '@eslint/object-schema': 3.0.5
       debug: 4.4.3(supports-color@8.1.1)
       minimatch: 10.2.6
+    transitivePeerDependencies:
+      - supports-color
+
+  '@eslint/config-array@0.23.7':
+    dependencies:
+      '@eslint/object-schema': 3.0.5
+      debug: 4.4.3(supports-color@8.1.1)
+      minimatch: 11.0.9
     transitivePeerDependencies:
       - supports-color
 
@@ -11312,6 +11533,10 @@ snapshots:
   '@eslint/js@10.0.1(eslint@10.12.0(jiti@2.7.0))':
     optionalDependencies:
       eslint: 10.12.0(jiti@2.7.0)
+
+  '@eslint/js@10.0.1(eslint@10.16.0(jiti@2.7.0))':
+    optionalDependencies:
+      eslint: 10.16.0(jiti@2.7.0)
 
   '@eslint/object-schema@3.0.5': {}
 
@@ -11371,8 +11596,13 @@ snapshots:
 
   '@glimdown/lezer-glimmer-expression@2.0.3':
     dependencies:
-      '@lezer/highlight': 1.2.3
-      '@lezer/lr': 1.4.8
+      '@lezer/highlight': 1.2.5
+      '@lezer/lr': 1.4.13
+
+  '@glimdown/lezer-glimmer-expression@2.0.4':
+    dependencies:
+      '@lezer/highlight': 1.2.5
+      '@lezer/lr': 1.4.13
 
   '@glimmer/component@2.2.1':
     dependencies:
@@ -11432,10 +11662,22 @@ snapshots:
 
   '@humanfs/core@0.19.1': {}
 
+  '@humanfs/core@0.19.2':
+    dependencies:
+      '@humanfs/types': 0.15.0
+
   '@humanfs/node@0.16.7':
     dependencies:
       '@humanfs/core': 0.19.1
       '@humanwhocodes/retry': 0.4.3
+
+  '@humanfs/node@0.16.8':
+    dependencies:
+      '@humanfs/core': 0.19.2
+      '@humanfs/types': 0.15.0
+      '@humanwhocodes/retry': 0.4.3
+
+  '@humanfs/types@0.15.0': {}
 
   '@humanwhocodes/module-importer@1.0.1': {}
 
@@ -11490,6 +11732,8 @@ snapshots:
       wrap-ansi: 8.1.0
       wrap-ansi-cjs: wrap-ansi@7.0.0
 
+  '@isaacs/nonrecursive-glob-match@1.1.0': {}
+
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
       '@jridgewell/sourcemap-codec': 1.5.5
@@ -11531,17 +11775,19 @@ snapshots:
 
   '@lezer/common@1.5.0': {}
 
+  '@lezer/common@1.5.7': {}
+
   '@lezer/cpp@1.1.5':
     dependencies:
       '@lezer/common': 1.5.0
       '@lezer/highlight': 1.2.3
-      '@lezer/lr': 1.4.8
+      '@lezer/lr': 1.4.13
 
   '@lezer/css@1.3.0':
     dependencies:
       '@lezer/common': 1.5.0
       '@lezer/highlight': 1.2.3
-      '@lezer/lr': 1.4.8
+      '@lezer/lr': 1.4.13
 
   '@lezer/generator@1.8.0':
     dependencies:
@@ -11552,11 +11798,15 @@ snapshots:
     dependencies:
       '@lezer/common': 1.5.0
       '@lezer/highlight': 1.2.3
-      '@lezer/lr': 1.4.8
+      '@lezer/lr': 1.4.13
 
   '@lezer/highlight@1.2.3':
     dependencies:
       '@lezer/common': 1.5.0
+
+  '@lezer/highlight@1.2.5':
+    dependencies:
+      '@lezer/common': 1.5.7
 
   '@lezer/html@1.3.13':
     dependencies:
@@ -11568,7 +11818,7 @@ snapshots:
     dependencies:
       '@lezer/common': 1.5.0
       '@lezer/highlight': 1.2.3
-      '@lezer/lr': 1.4.8
+      '@lezer/lr': 1.4.13
 
   '@lezer/javascript@1.5.4':
     dependencies:
@@ -11580,7 +11830,11 @@ snapshots:
     dependencies:
       '@lezer/common': 1.5.0
       '@lezer/highlight': 1.2.3
-      '@lezer/lr': 1.4.8
+      '@lezer/lr': 1.4.13
+
+  '@lezer/lr@1.4.13':
+    dependencies:
+      '@lezer/common': 1.5.7
 
   '@lezer/lr@1.4.8':
     dependencies:
@@ -11595,31 +11849,31 @@ snapshots:
     dependencies:
       '@lezer/common': 1.5.0
       '@lezer/highlight': 1.2.3
-      '@lezer/lr': 1.4.8
+      '@lezer/lr': 1.4.13
 
   '@lezer/python@1.1.18':
     dependencies:
       '@lezer/common': 1.5.0
       '@lezer/highlight': 1.2.3
-      '@lezer/lr': 1.4.8
+      '@lezer/lr': 1.4.13
 
   '@lezer/rust@1.0.2':
     dependencies:
       '@lezer/common': 1.5.0
       '@lezer/highlight': 1.2.3
-      '@lezer/lr': 1.4.8
+      '@lezer/lr': 1.4.13
 
   '@lezer/sass@1.1.0':
     dependencies:
       '@lezer/common': 1.5.0
       '@lezer/highlight': 1.2.3
-      '@lezer/lr': 1.4.8
+      '@lezer/lr': 1.4.13
 
   '@lezer/xml@1.0.6':
     dependencies:
       '@lezer/common': 1.5.0
       '@lezer/highlight': 1.2.3
-      '@lezer/lr': 1.4.8
+      '@lezer/lr': 1.4.13
 
   '@lezer/yaml@1.0.4':
     dependencies:
@@ -11658,6 +11912,8 @@ snapshots:
       - '@typescript/typescript6'
 
   '@marijn/find-cluster-break@1.0.2': {}
+
+  '@marijn/find-cluster-break@1.0.4': {}
 
   '@marijn/testtool@0.1.3':
     dependencies:
@@ -11852,6 +12108,61 @@ snapshots:
       - utf-8-validate
       - vite
 
+  '@nullvoxpopuli/eslint-configs@7.1.0(67a11f1a1617667d79d98b2d79bd35db)':
+    dependencies:
+      '@babel/core': 8.1.4
+      '@eslint/js': 10.0.1(eslint@10.12.0(jiti@2.7.0))
+      '@typescript-eslint/parser': 8.71.1(4abd687f04a96dba2e6e7f4a52924ee5)
+      cosmiconfig: 9.0.2(typescript@5.9.3)
+      ember-eslint: 1.0.0(458755b30343248709b310bd32199198)
+      eslint: 10.12.0(jiti@2.7.0)
+      eslint-import-resolver-typescript: 4.4.4(3de021c88f2b9758a70e658e8406dcd3)
+      eslint-plugin-decorator-position: 6.1.1(3c962c9ae6852db9004de5a6252d0451)
+      eslint-plugin-ember: 13.6.1(ea2b3e4f13f481ad2dfaaa76305ebcf7)
+      eslint-plugin-import: 2.32.0(1527966a595a983c8a59fdabc26f85b0)
+      eslint-plugin-json: 4.0.1
+      eslint-plugin-n: 18.4.1(4abd687f04a96dba2e6e7f4a52924ee5)
+      eslint-plugin-simple-import-sort: 13.0.0(eslint@10.12.0(jiti@2.7.0))
+      globals: 17.13.0
+      prettier-plugin-ember-template-tag: 2.1.8(prettier@3.9.6)
+    optionalDependencies:
+      '@babel/eslint-parser': 8.1.2(fc84cb3d03d0b0ff7a9c696158afca97)
+      prettier: 3.9.6
+    transitivePeerDependencies:
+      - eslint-import-resolver-webpack
+      - eslint-plugin-import-x
+      - supports-color
+      - ts-declaration-location
+      - typescript
+
+  '@nullvoxpopuli/eslint-configs@7.1.0(75aeddce9607a3301a721aa03a652832)':
+    dependencies:
+      '@babel/core': 8.1.4
+      '@eslint/js': 10.0.1(eslint@10.16.0(jiti@2.7.0))
+      '@typescript-eslint/parser': 8.71.1(a0b76d2e5705e3e18d2bb03a1570f5f0)
+      cosmiconfig: 9.0.2(typescript@5.9.3)
+      ember-eslint: 1.0.0(85d142655073d2b2cead479a475f7272)
+      eslint: 10.16.0(jiti@2.7.0)
+      eslint-import-resolver-typescript: 4.4.4(ed7a82546c748e0417c1565ba77c4b58)
+      eslint-plugin-decorator-position: 6.1.1(8d0a12d004cfe2e626c842a0def7f302)
+      eslint-plugin-ember: 13.6.1(6565770152b87819abfa26230c8b86e1)
+      eslint-plugin-import: 2.32.0(a8cfd13805812acf7fe6f1dff4d7a6c4)
+      eslint-plugin-json: 4.0.1
+      eslint-plugin-n: 18.4.1(a0b76d2e5705e3e18d2bb03a1570f5f0)
+      eslint-plugin-simple-import-sort: 13.0.0(eslint@10.16.0(jiti@2.7.0))
+      globals: 17.13.0
+      prettier-plugin-ember-template-tag: 2.1.8(prettier@3.10.1)
+    optionalDependencies:
+      '@babel/eslint-parser': 8.1.2(38589cc2f03364bcdbb82fb8f1c10a8c)
+      '@babel/plugin-proposal-decorators': 8.0.2(@babel/core@8.1.4)
+      prettier: 3.10.1
+    transitivePeerDependencies:
+      - eslint-import-resolver-webpack
+      - eslint-plugin-import-x
+      - supports-color
+      - ts-declaration-location
+      - typescript
+
   '@nullvoxpopuli/eslint-configs@7.1.0(e9152beeff524fcc7f549d862ae26677)':
     dependencies:
       '@babel/core': 8.1.3
@@ -11871,34 +12182,6 @@ snapshots:
       prettier-plugin-ember-template-tag: 2.1.8(prettier@3.9.6)
     optionalDependencies:
       '@babel/eslint-parser': 8.1.2(3c7ef41a18efb83015b3950112764cbf)
-      prettier: 3.9.6
-    transitivePeerDependencies:
-      - eslint-import-resolver-webpack
-      - eslint-plugin-import-x
-      - supports-color
-      - ts-declaration-location
-      - typescript
-
-  '@nullvoxpopuli/eslint-configs@7.1.0(fcffe513fafa2f97d5a9ccb2160951f4)':
-    dependencies:
-      '@babel/core': 8.1.3
-      '@eslint/js': 10.0.1(eslint@10.12.0(jiti@2.7.0))
-      '@typescript-eslint/parser': 8.71.1(efc543501d048e087729afa3d51cd59b)
-      cosmiconfig: 9.0.2(typescript@7.1.0-dev.20260825.1)
-      ember-eslint: 1.0.0(380cfc6b0dbba1731cc1046a3b8122b6)
-      eslint: 10.12.0(jiti@2.7.0)
-      eslint-import-resolver-typescript: 4.4.4(3de021c88f2b9758a70e658e8406dcd3)
-      eslint-plugin-decorator-position: 6.1.1(bdb92ebb260a283267159fbe4640fad3)
-      eslint-plugin-ember: 13.6.1(5a9c85fd76e5088214b0f60c9c602ef2)
-      eslint-plugin-import: 2.32.0(17dcf66660e9316af86e72b6dba978ea)
-      eslint-plugin-json: 4.0.1
-      eslint-plugin-n: 18.4.1(efc543501d048e087729afa3d51cd59b)
-      eslint-plugin-simple-import-sort: 13.0.0(eslint@10.12.0(jiti@2.7.0))
-      globals: 17.13.0
-      prettier-plugin-ember-template-tag: 2.1.8(prettier@3.9.6)
-    optionalDependencies:
-      '@babel/eslint-parser': 8.1.2(3c7ef41a18efb83015b3950112764cbf)
-      '@babel/plugin-proposal-decorators': 8.0.2(@babel/core@8.1.3)
       prettier: 3.9.6
     transitivePeerDependencies:
       - eslint-import-resolver-webpack
@@ -12094,19 +12377,47 @@ snapshots:
       - react-native-b4a
       - supports-color
 
-  '@replit/codemirror-lang-svelte@6.0.0(9467715ca32889163bd7161ba7fdb3d1)':
+  '@replit/codemirror-lang-svelte@6.0.0(d93fd8bf1f9b020583aeb0cc772c12e2)':
     dependencies:
       '@codemirror/autocomplete': 6.20.0
       '@codemirror/lang-css': 6.3.1
       '@codemirror/lang-html': 6.4.11
       '@codemirror/lang-javascript': 6.2.4
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@codemirror/state': 6.5.4
-      '@codemirror/view': 6.39.12
+      '@codemirror/view': 6.44.2
+      '@lezer/common': 1.5.0
+      '@lezer/highlight': 1.2.3
+      '@lezer/javascript': 1.5.4
+      '@lezer/lr': 1.4.13
+
+  '@replit/codemirror-lang-svelte@6.0.0(e6deb2ac3c066251e2f202da7672b063)':
+    dependencies:
+      '@codemirror/autocomplete': 6.20.0
+      '@codemirror/lang-css': 6.3.1
+      '@codemirror/lang-html': 6.4.11
+      '@codemirror/lang-javascript': 6.2.4
+      '@codemirror/language': 6.13.1
+      '@codemirror/state': 6.5.4
+      '@codemirror/view': 6.44.2
       '@lezer/common': 1.5.0
       '@lezer/highlight': 1.2.3
       '@lezer/javascript': 1.5.4
       '@lezer/lr': 1.4.8
+
+  '@replit/codemirror-lang-svelte@6.0.0(fef184e87ffab317f749ad063022d467)':
+    dependencies:
+      '@codemirror/autocomplete': 6.20.0
+      '@codemirror/lang-css': 6.3.1
+      '@codemirror/lang-html': 6.4.11
+      '@codemirror/lang-javascript': 6.2.4
+      '@codemirror/language': 6.13.1
+      '@codemirror/state': 6.7.6
+      '@codemirror/view': 6.44.2
+      '@lezer/common': 1.5.7
+      '@lezer/highlight': 1.2.5
+      '@lezer/javascript': 1.5.4
+      '@lezer/lr': 1.4.13
 
   '@rolldown/binding-android-arm64@1.0.0-rc.15':
     optional: true
@@ -12597,6 +12908,8 @@ snapshots:
 
   '@types/esrecurse@4.3.1': {}
 
+  '@types/estree@1.0.11': {}
+
   '@types/estree@1.0.8': {}
 
   '@types/fs-extra@8.1.5':
@@ -12707,19 +13020,19 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/eslint-plugin@8.71.1(f31096f43af9a83573ad8e2afeca7fab)':
+  '@typescript-eslint/eslint-plugin@8.71.1(b84189dbce12b67ecdef3826f9094db9)':
     dependencies:
       '@eslint-community/regexpp': 4.12.2
-      '@typescript-eslint/parser': 8.71.1(efc543501d048e087729afa3d51cd59b)
+      '@typescript-eslint/parser': 8.71.1(a0b76d2e5705e3e18d2bb03a1570f5f0)
       '@typescript-eslint/scope-manager': 8.71.1
-      '@typescript-eslint/type-utils': 8.71.1(efc543501d048e087729afa3d51cd59b)
-      '@typescript-eslint/utils': 8.71.1(efc543501d048e087729afa3d51cd59b)
+      '@typescript-eslint/type-utils': 8.71.1(a0b76d2e5705e3e18d2bb03a1570f5f0)
+      '@typescript-eslint/utils': 8.71.1(a0b76d2e5705e3e18d2bb03a1570f5f0)
       '@typescript-eslint/visitor-keys': 8.71.1
-      eslint: 10.12.0(jiti@2.7.0)
+      eslint: 10.16.0(jiti@2.7.0)
       ignore: 7.0.5
       natural-compare: 1.4.0
-      ts-api-utils: 2.5.0(typescript@7.1.0-dev.20260825.1)
-      typescript: 7.1.0-dev.20260825.1
+      ts-api-utils: 2.5.0(typescript@5.9.3)
+      typescript: 5.9.3
     transitivePeerDependencies:
       - supports-color
 
@@ -12735,15 +13048,15 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/parser@8.71.1(efc543501d048e087729afa3d51cd59b)':
+  '@typescript-eslint/parser@8.71.1(a0b76d2e5705e3e18d2bb03a1570f5f0)':
     dependencies:
       '@typescript-eslint/scope-manager': 8.71.1
       '@typescript-eslint/types': 8.71.1
-      '@typescript-eslint/typescript-estree': 8.71.1(typescript@7.1.0-dev.20260825.1)
+      '@typescript-eslint/typescript-estree': 8.71.1(typescript@5.9.3)
       '@typescript-eslint/visitor-keys': 8.71.1
       debug: 4.4.3(supports-color@8.1.1)
-      eslint: 10.12.0(jiti@2.7.0)
-      typescript: 7.1.0-dev.20260825.1
+      eslint: 10.16.0(jiti@2.7.0)
+      typescript: 5.9.3
     transitivePeerDependencies:
       - supports-color
 
@@ -12756,15 +13069,6 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/project-service@8.71.1(typescript@7.1.0-dev.20260825.1)':
-    dependencies:
-      '@typescript-eslint/tsconfig-utils': 8.71.1(typescript@7.1.0-dev.20260825.1)
-      '@typescript-eslint/types': 8.71.1
-      debug: 4.4.3(supports-color@8.1.1)
-      typescript: 7.1.0-dev.20260825.1
-    transitivePeerDependencies:
-      - supports-color
-
   '@typescript-eslint/scope-manager@8.71.1':
     dependencies:
       '@typescript-eslint/types': 8.71.1
@@ -12773,10 +13077,6 @@ snapshots:
   '@typescript-eslint/tsconfig-utils@8.71.1(typescript@5.9.3)':
     dependencies:
       typescript: 5.9.3
-
-  '@typescript-eslint/tsconfig-utils@8.71.1(typescript@7.1.0-dev.20260825.1)':
-    dependencies:
-      typescript: 7.1.0-dev.20260825.1
 
   '@typescript-eslint/type-utils@8.71.1(4abd687f04a96dba2e6e7f4a52924ee5)':
     dependencies:
@@ -12790,15 +13090,15 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/type-utils@8.71.1(efc543501d048e087729afa3d51cd59b)':
+  '@typescript-eslint/type-utils@8.71.1(a0b76d2e5705e3e18d2bb03a1570f5f0)':
     dependencies:
       '@typescript-eslint/types': 8.71.1
-      '@typescript-eslint/typescript-estree': 8.71.1(typescript@7.1.0-dev.20260825.1)
-      '@typescript-eslint/utils': 8.71.1(efc543501d048e087729afa3d51cd59b)
+      '@typescript-eslint/typescript-estree': 8.71.1(typescript@5.9.3)
+      '@typescript-eslint/utils': 8.71.1(a0b76d2e5705e3e18d2bb03a1570f5f0)
       debug: 4.4.3(supports-color@8.1.1)
-      eslint: 10.12.0(jiti@2.7.0)
-      ts-api-utils: 2.5.0(typescript@7.1.0-dev.20260825.1)
-      typescript: 7.1.0-dev.20260825.1
+      eslint: 10.16.0(jiti@2.7.0)
+      ts-api-utils: 2.5.0(typescript@5.9.3)
+      typescript: 5.9.3
     transitivePeerDependencies:
       - supports-color
 
@@ -12819,21 +13119,6 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/typescript-estree@8.71.1(typescript@7.1.0-dev.20260825.1)':
-    dependencies:
-      '@typescript-eslint/project-service': 8.71.1(typescript@7.1.0-dev.20260825.1)
-      '@typescript-eslint/tsconfig-utils': 8.71.1(typescript@7.1.0-dev.20260825.1)
-      '@typescript-eslint/types': 8.71.1
-      '@typescript-eslint/visitor-keys': 8.71.1
-      debug: 4.4.3(supports-color@8.1.1)
-      minimatch: 10.2.6
-      semver: 7.8.5
-      tinyglobby: 0.2.15
-      ts-api-utils: 2.5.0(typescript@7.1.0-dev.20260825.1)
-      typescript: 7.1.0-dev.20260825.1
-    transitivePeerDependencies:
-      - supports-color
-
   '@typescript-eslint/utils@8.71.1(4abd687f04a96dba2e6e7f4a52924ee5)':
     dependencies:
       '@eslint-community/eslint-utils': 4.9.1(eslint@10.12.0(jiti@2.7.0))
@@ -12845,14 +13130,14 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/utils@8.71.1(efc543501d048e087729afa3d51cd59b)':
+  '@typescript-eslint/utils@8.71.1(a0b76d2e5705e3e18d2bb03a1570f5f0)':
     dependencies:
-      '@eslint-community/eslint-utils': 4.9.1(eslint@10.12.0(jiti@2.7.0))
+      '@eslint-community/eslint-utils': 4.9.1(eslint@10.16.0(jiti@2.7.0))
       '@typescript-eslint/scope-manager': 8.71.1
       '@typescript-eslint/types': 8.71.1
-      '@typescript-eslint/typescript-estree': 8.71.1(typescript@7.1.0-dev.20260825.1)
-      eslint: 10.12.0(jiti@2.7.0)
-      typescript: 7.1.0-dev.20260825.1
+      '@typescript-eslint/typescript-estree': 8.71.1(typescript@5.9.3)
+      eslint: 10.16.0(jiti@2.7.0)
+      typescript: 5.9.3
     transitivePeerDependencies:
       - supports-color
 
@@ -13223,11 +13508,11 @@ snapshots:
       '@vue/shared': 3.5.27
       csstype: 3.2.3
 
-  '@vue/server-renderer@3.5.27(482eac653f4282ed2bd8a829c9c9e350)':
+  '@vue/server-renderer@3.5.27(vue@3.5.27(typescript@5.9.3))':
     dependencies:
       '@vue/compiler-ssr': 3.5.27
       '@vue/shared': 3.5.27
-      vue: 3.5.27(typescript@7.1.0-dev.20260825.1)
+      vue: 3.5.27(typescript@5.9.3)
 
   '@vue/shared@3.5.27': {}
 
@@ -13631,6 +13916,10 @@ snapshots:
     dependencies:
       balanced-match: 4.0.4
 
+  brace-expansion@5.1.0:
+    dependencies:
+      balanced-match: 4.0.4
+
   braces@3.0.3:
     dependencies:
       fill-range: 7.1.1
@@ -13899,7 +14188,7 @@ snapshots:
 
   clsx@2.1.1: {}
 
-  codemirror-lang-glimdown@2.0.4(ec1f15af7e31282ca33da9719a65df5a):
+  codemirror-lang-glimdown@2.0.4(842510b0461b3425ffc3a65d42156b7b):
     dependencies:
       '@codemirror/lang-html': 6.4.11
       '@codemirror/lang-javascript': 6.2.4
@@ -13907,56 +14196,111 @@ snapshots:
       '@codemirror/lang-vue': 0.1.3
       '@codemirror/lang-yaml': 6.1.2
       '@codemirror/language-data': 6.5.2
-      '@codemirror/state': 6.5.4
-      '@codemirror/view': 6.39.12
-      '@lezer/common': 1.5.0
-      '@lezer/highlight': 1.2.3
+      '@codemirror/state': 6.7.6
+      '@codemirror/view': 6.44.2
+      '@lezer/common': 1.5.7
+      '@lezer/highlight': 1.2.5
       '@lezer/html': 1.3.13
       '@lezer/javascript': 1.5.4
-      '@lezer/lr': 1.4.8
+      '@lezer/lr': 1.4.13
       '@lezer/markdown': 1.6.3
-      '@replit/codemirror-lang-svelte': 6.0.0(9467715ca32889163bd7161ba7fdb3d1)
-      codemirror-lang-glimmer: 2.0.4(@lezer/common@1.5.0)
-      codemirror-lang-glimmer-js: 2.0.4(a82e47558070302726807efd21dd0cda)
+      '@replit/codemirror-lang-svelte': 6.0.0(fef184e87ffab317f749ad063022d467)
+      codemirror-lang-glimmer: 2.0.4(@lezer/common@1.5.7)
+      codemirror-lang-glimmer-js: 2.0.4(dae5c92823490dae579a5c70f8904e86)
       codemirror-lang-mermaid: 0.5.0
     transitivePeerDependencies:
       - '@codemirror/autocomplete'
       - '@codemirror/lang-css'
       - '@codemirror/language'
 
-  codemirror-lang-glimmer-js@2.0.4(a82e47558070302726807efd21dd0cda):
+  codemirror-lang-glimdown@2.0.5(842510b0461b3425ffc3a65d42156b7b):
+    dependencies:
+      '@codemirror/lang-html': 6.4.11
+      '@codemirror/lang-javascript': 6.2.4
+      '@codemirror/lang-markdown': 6.5.0
+      '@codemirror/lang-vue': 0.1.3
+      '@codemirror/lang-yaml': 6.1.2
+      '@codemirror/language-data': 6.5.2
+      '@codemirror/state': 6.7.6
+      '@codemirror/view': 6.44.2
+      '@lezer/common': 1.5.7
+      '@lezer/highlight': 1.2.5
+      '@lezer/html': 1.3.13
+      '@lezer/javascript': 1.5.4
+      '@lezer/lr': 1.4.13
+      '@lezer/markdown': 1.6.3
+      '@replit/codemirror-lang-svelte': 6.0.0(fef184e87ffab317f749ad063022d467)
+      codemirror-lang-glimmer: 2.0.5(@lezer/common@1.5.7)
+      codemirror-lang-glimmer-js: 2.0.5(dae5c92823490dae579a5c70f8904e86)
+      codemirror-lang-mermaid: 0.5.0
+    transitivePeerDependencies:
+      - '@codemirror/autocomplete'
+      - '@codemirror/lang-css'
+      - '@codemirror/language'
+
+  codemirror-lang-glimmer-js@2.0.4(dae5c92823490dae579a5c70f8904e86):
     dependencies:
       '@codemirror/lang-css': 6.3.1
       '@codemirror/lang-html': 6.4.11
       '@codemirror/lang-javascript': 6.2.4
-      '@codemirror/language': 6.12.1
-      '@codemirror/view': 6.39.12
-      '@lezer/highlight': 1.2.3
+      '@codemirror/language': 6.13.1
+      '@codemirror/view': 6.44.2
+      '@lezer/highlight': 1.2.5
       '@lezer/javascript': 1.5.4
-      '@lezer/lr': 1.4.8
-      codemirror-lang-glimmer: 2.0.4(@lezer/common@1.5.0)
+      '@lezer/lr': 1.4.13
+      codemirror-lang-glimmer: 2.0.4(@lezer/common@1.5.7)
     transitivePeerDependencies:
       - '@lezer/common'
 
-  codemirror-lang-glimmer@2.0.4(@lezer/common@1.5.0):
+  codemirror-lang-glimmer-js@2.0.5(dae5c92823490dae579a5c70f8904e86):
+    dependencies:
+      '@codemirror/lang-css': 6.3.1
+      '@codemirror/lang-html': 6.4.11
+      '@codemirror/lang-javascript': 6.2.4
+      '@codemirror/language': 6.13.1
+      '@codemirror/view': 6.44.2
+      '@lezer/highlight': 1.2.5
+      '@lezer/javascript': 1.5.4
+      '@lezer/lr': 1.4.13
+      codemirror-lang-glimmer: 2.0.5(@lezer/common@1.5.7)
+    transitivePeerDependencies:
+      - '@lezer/common'
+
+  codemirror-lang-glimmer@2.0.4(@lezer/common@1.5.7):
     dependencies:
       '@codemirror/autocomplete': 6.20.0
       '@codemirror/lang-css': 6.3.1
       '@codemirror/lang-html': 6.4.11
       '@codemirror/lang-javascript': 6.2.4
-      '@codemirror/state': 6.5.4
-      '@codemirror/view': 6.39.12
+      '@codemirror/state': 6.7.6
+      '@codemirror/view': 6.44.2
       '@glimdown/lezer-glimmer-expression': 2.0.3
-      '@lezer/common': 1.5.0
-      '@lezer/highlight': 1.2.3
+      '@lezer/common': 1.5.7
+      '@lezer/highlight': 1.2.5
       '@lezer/html': 1.3.13
       '@lezer/javascript': 1.5.4
-      '@lezer/lr': 1.4.8
+      '@lezer/lr': 1.4.13
       lezer-glimmer: 2.0.3
+
+  codemirror-lang-glimmer@2.0.5(@lezer/common@1.5.7):
+    dependencies:
+      '@codemirror/autocomplete': 6.20.0
+      '@codemirror/lang-css': 6.3.1
+      '@codemirror/lang-html': 6.4.11
+      '@codemirror/lang-javascript': 6.2.4
+      '@codemirror/state': 6.7.6
+      '@codemirror/view': 6.44.2
+      '@glimdown/lezer-glimmer-expression': 2.0.4
+      '@lezer/common': 1.5.7
+      '@lezer/highlight': 1.2.5
+      '@lezer/html': 1.3.13
+      '@lezer/javascript': 1.5.4
+      '@lezer/lr': 1.4.13
+      lezer-glimmer: 2.0.4
 
   codemirror-lang-mermaid@0.5.0:
     dependencies:
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@lezer/highlight': 1.2.3
       '@lezer/lr': 1.4.8
 
@@ -13965,7 +14309,7 @@ snapshots:
       '@codemirror/autocomplete': 6.20.0
       '@codemirror/lint': 6.9.3
       '@codemirror/state': 6.5.4
-      '@codemirror/view': 6.39.12
+      '@codemirror/view': 6.44.2
       '@open-rpc/client-js': 1.8.1(encoding@0.1.13)
       marked: 16.4.2
       vscode-languageserver-protocol: 3.18.2
@@ -13978,11 +14322,11 @@ snapshots:
     dependencies:
       '@codemirror/autocomplete': 6.20.0
       '@codemirror/commands': 6.10.1
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@codemirror/lint': 6.9.3
       '@codemirror/search': 6.6.0
       '@codemirror/state': 6.5.4
-      '@codemirror/view': 6.39.12
+      '@codemirror/view': 6.44.2
 
   color-convert@1.9.3:
     dependencies:
@@ -14121,15 +14465,6 @@ snapshots:
     optionalDependencies:
       typescript: 5.9.3
 
-  cosmiconfig@9.0.2(typescript@7.1.0-dev.20260825.1):
-    dependencies:
-      env-paths: 2.2.1
-      import-fresh: 3.3.1
-      js-yaml: 4.1.1
-      parse-json: 5.2.0
-    optionalDependencies:
-      typescript: 7.1.0-dev.20260825.1
-
   crc-32@1.2.2: {}
 
   crc32-stream@6.0.0:
@@ -14140,6 +14475,12 @@ snapshots:
   crelt@1.0.6: {}
 
   cross-spawn@7.0.6:
+    dependencies:
+      path-key: 3.1.1
+      shebang-command: 2.0.0
+      which: 2.0.2
+
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -14401,6 +14742,11 @@ snapshots:
       '@babel/core': 8.1.3
       babel-import-util: 3.0.1
 
+  decorator-transforms@2.4.0(@babel/core@8.1.4):
+    dependencies:
+      '@babel/core': 8.1.4
+      babel-import-util: 3.0.1
+
   deep-extend@0.6.0: {}
 
   deep-is@0.1.4: {}
@@ -14623,10 +14969,10 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
-  ember-eslint-parser@0.14.9(c49d4bef1a5f0a048c92ed4bc1651408):
+  ember-eslint-parser@0.14.9(198dc75cbfcf1a78970ba1133f3f76ee):
     dependencies:
       '@glimmer/syntax': 0.95.0
-      '@typescript-eslint/tsconfig-utils': 8.71.1(typescript@7.1.0-dev.20260825.1)
+      '@typescript-eslint/tsconfig-utils': 8.71.1(typescript@5.9.3)
       content-tag: 4.2.0
       ember-estree: 0.6.11
       eslint-scope: 9.1.2
@@ -14634,21 +14980,37 @@ snapshots:
       mathml-tag-names: 4.0.0
       svg-tags: 1.0.0
     optionalDependencies:
-      '@babel/eslint-parser': 8.1.2(3c7ef41a18efb83015b3950112764cbf)
-      '@typescript-eslint/parser': 8.71.1(efc543501d048e087729afa3d51cd59b)
+      '@babel/eslint-parser': 8.1.2(fc84cb3d03d0b0ff7a9c696158afca97)
+      '@typescript-eslint/parser': 8.71.1(4abd687f04a96dba2e6e7f4a52924ee5)
     transitivePeerDependencies:
       - typescript
 
-  ember-eslint@1.0.0(380cfc6b0dbba1731cc1046a3b8122b6):
+  ember-eslint-parser@0.14.9(95d35689a46145b0e240390ff9f15dff):
     dependencies:
-      '@babel/eslint-parser': 8.1.2(3c7ef41a18efb83015b3950112764cbf)
+      '@glimmer/syntax': 0.95.0
+      '@typescript-eslint/tsconfig-utils': 8.71.1(typescript@5.9.3)
+      content-tag: 4.2.0
+      ember-estree: 0.6.11
+      eslint-scope: 9.1.2
+      html-tags: 5.1.0
+      mathml-tag-names: 4.0.0
+      svg-tags: 1.0.0
+    optionalDependencies:
+      '@babel/eslint-parser': 8.1.2(38589cc2f03364bcdbb82fb8f1c10a8c)
+      '@typescript-eslint/parser': 8.71.1(a0b76d2e5705e3e18d2bb03a1570f5f0)
+    transitivePeerDependencies:
+      - typescript
+
+  ember-eslint@1.0.0(458755b30343248709b310bd32199198):
+    dependencies:
+      '@babel/eslint-parser': 8.1.2(fc84cb3d03d0b0ff7a9c696158afca97)
       '@eslint/js': 10.0.1(eslint@10.12.0(jiti@2.7.0))
       eslint-config-prettier: 10.1.8(eslint@10.12.0(jiti@2.7.0))
-      eslint-plugin-ember: 13.6.1(5a9c85fd76e5088214b0f60c9c602ef2)
-      eslint-plugin-n: 18.4.1(efc543501d048e087729afa3d51cd59b)
+      eslint-plugin-ember: 13.6.1(ea2b3e4f13f481ad2dfaaa76305ebcf7)
+      eslint-plugin-n: 18.4.1(4abd687f04a96dba2e6e7f4a52924ee5)
       eslint-plugin-qunit: 8.2.6(eslint@10.12.0(jiti@2.7.0))
       globals: 17.13.0
-      typescript-eslint: 8.71.1(efc543501d048e087729afa3d51cd59b)
+      typescript-eslint: 8.71.1(4abd687f04a96dba2e6e7f4a52924ee5)
     transitivePeerDependencies:
       - '@babel/core'
       - '@typescript-eslint/parser'
@@ -14667,6 +15029,24 @@ snapshots:
       eslint-plugin-qunit: 8.2.6(eslint@10.12.0(jiti@2.7.0))
       globals: 17.13.0
       typescript-eslint: 8.71.1(4abd687f04a96dba2e6e7f4a52924ee5)
+    transitivePeerDependencies:
+      - '@babel/core'
+      - '@typescript-eslint/parser'
+      - eslint
+      - supports-color
+      - ts-declaration-location
+      - typescript
+
+  ember-eslint@1.0.0(85d142655073d2b2cead479a475f7272):
+    dependencies:
+      '@babel/eslint-parser': 8.1.2(38589cc2f03364bcdbb82fb8f1c10a8c)
+      '@eslint/js': 10.0.1(eslint@10.16.0(jiti@2.7.0))
+      eslint-config-prettier: 10.1.8(eslint@10.16.0(jiti@2.7.0))
+      eslint-plugin-ember: 13.6.1(6565770152b87819abfa26230c8b86e1)
+      eslint-plugin-n: 18.4.1(a0b76d2e5705e3e18d2bb03a1570f5f0)
+      eslint-plugin-qunit: 8.2.6(eslint@10.16.0(jiti@2.7.0))
+      globals: 17.13.0
+      typescript-eslint: 8.71.1(a0b76d2e5705e3e18d2bb03a1570f5f0)
     transitivePeerDependencies:
       - '@babel/core'
       - '@typescript-eslint/parser'
@@ -14792,7 +15172,7 @@ snapshots:
       - '@glint/template'
       - supports-color
 
-  ember-repl@8.2.3(26667bc5b8607e984d08c755f0e79602):
+  ember-repl@8.3.0(61c528ef59bfc2fcb7a37b78c7f49367):
     dependencies:
       '@ember/test-helpers': 5.5.0(@babel/core@8.1.3)
       '@ember/test-waiters': 4.1.2
@@ -14800,14 +15180,13 @@ snapshots:
       content-tag: 4.2.0
       decorator-transforms: 2.4.0(@babel/core@8.1.3)
       ember-primitives: 0.64.3(c4f33b1b0f81b0649e56a49195c142b3)
-      ember-resolver: 13.2.0
       ember-resources: 7.1.0(190d56ff42700ee4904692bc1772a8e5)
-      repl-sdk: 2.0.0(93d4969b5698d0d4464d33ccc0660007)
+      mermaid: 11.16.1
+      repl-sdk: 3.0.0(d4c22942bb03d7b6e598f1d279aeb80e)
     optionalDependencies:
       '@glint/template': 1.8.0
     transitivePeerDependencies:
       - '@babel/core'
-      - '@codemirror/lang-css'
       - '@glimmer/component'
       - '@lezer/javascript'
       - '@lezer/lr'
@@ -14816,8 +15195,6 @@ snapshots:
       - encoding
       - supports-color
       - utf-8-validate
-
-  ember-resolver@13.2.0: {}
 
   ember-resources@7.1.0(190d56ff42700ee4904692bc1772a8e5):
     dependencies:
@@ -14879,6 +15256,8 @@ snapshots:
   emojilib@2.4.0: {}
 
   empathic@2.0.1: {}
+
+  empathic@2.1.0: {}
 
   encodeurl@2.0.0: {}
 
@@ -15012,9 +15391,18 @@ snapshots:
       eslint: 10.12.0(jiti@2.7.0)
       semver: 7.8.5
 
+  eslint-compat-utils@0.5.1(eslint@10.16.0(jiti@2.7.0)):
+    dependencies:
+      eslint: 10.16.0(jiti@2.7.0)
+      semver: 7.8.5
+
   eslint-config-prettier@10.1.8(eslint@10.12.0(jiti@2.7.0)):
     dependencies:
       eslint: 10.12.0(jiti@2.7.0)
+
+  eslint-config-prettier@10.1.8(eslint@10.16.0(jiti@2.7.0)):
+    dependencies:
+      eslint: 10.16.0(jiti@2.7.0)
 
   eslint-import-context@0.1.9(unrs-resolver@1.11.1):
     dependencies:
@@ -15046,14 +15434,29 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-module-utils@2.12.1(9c76a1ac9088ad8dc7215ba031d9c6c5):
+  eslint-import-resolver-typescript@4.4.4(ed7a82546c748e0417c1565ba77c4b58):
+    dependencies:
+      debug: 4.4.3(supports-color@8.1.1)
+      eslint: 10.16.0(jiti@2.7.0)
+      eslint-import-context: 0.1.9(unrs-resolver@1.11.1)
+      get-tsconfig: 4.13.0
+      is-bun-module: 2.0.0
+      stable-hash-x: 0.2.0
+      tinyglobby: 0.2.15
+      unrs-resolver: 1.11.1
+    optionalDependencies:
+      eslint-plugin-import: 2.32.0(a8cfd13805812acf7fe6f1dff4d7a6c4)
+    transitivePeerDependencies:
+      - supports-color
+
+  eslint-module-utils@2.12.1(2cd66ad7e131a20cab389571b9c44fc1):
     dependencies:
       debug: 3.2.7
     optionalDependencies:
-      '@typescript-eslint/parser': 8.71.1(efc543501d048e087729afa3d51cd59b)
-      eslint: 10.12.0(jiti@2.7.0)
+      '@typescript-eslint/parser': 8.71.1(a0b76d2e5705e3e18d2bb03a1570f5f0)
+      eslint: 10.16.0(jiti@2.7.0)
       eslint-import-resolver-node: 0.3.9
-      eslint-import-resolver-typescript: 4.4.4(3de021c88f2b9758a70e658e8406dcd3)
+      eslint-import-resolver-typescript: 4.4.4(ed7a82546c748e0417c1565ba77c4b58)
     transitivePeerDependencies:
       - supports-color
 
@@ -15065,6 +15468,32 @@ snapshots:
       eslint: 10.12.0(jiti@2.7.0)
       eslint-import-resolver-node: 0.3.9
       eslint-import-resolver-typescript: 4.4.4(3de021c88f2b9758a70e658e8406dcd3)
+    transitivePeerDependencies:
+      - supports-color
+
+  eslint-plugin-decorator-position@6.1.1(3c962c9ae6852db9004de5a6252d0451):
+    dependencies:
+      '@babel/core': 7.29.0
+      '@babel/plugin-proposal-decorators': 7.29.7(@babel/core@7.29.0)
+      '@ember-data/rfc395-data': 0.0.4
+      ember-rfc176-data: 0.3.18
+      eslint: 10.12.0(jiti@2.7.0)
+      snake-case: 3.0.4
+    optionalDependencies:
+      '@babel/eslint-parser': 8.1.2(fc84cb3d03d0b0ff7a9c696158afca97)
+    transitivePeerDependencies:
+      - supports-color
+
+  eslint-plugin-decorator-position@6.1.1(8d0a12d004cfe2e626c842a0def7f302):
+    dependencies:
+      '@babel/core': 7.29.0
+      '@babel/plugin-proposal-decorators': 7.29.7(@babel/core@7.29.0)
+      '@ember-data/rfc395-data': 0.0.4
+      ember-rfc176-data: 0.3.18
+      eslint: 10.16.0(jiti@2.7.0)
+      snake-case: 3.0.4
+    optionalDependencies:
+      '@babel/eslint-parser': 8.1.2(38589cc2f03364bcdbb82fb8f1c10a8c)
     transitivePeerDependencies:
       - supports-color
 
@@ -15081,17 +15510,17 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-ember@13.6.1(5a9c85fd76e5088214b0f60c9c602ef2):
+  eslint-plugin-ember@13.6.1(6565770152b87819abfa26230c8b86e1):
     dependencies:
       '@ember-data/rfc395-data': 0.0.4
       aria-query: 5.3.2
       axobject-query: 4.1.0
       css-tree: 3.1.0
       editorconfig: 3.0.2
-      ember-eslint-parser: 0.14.9(c49d4bef1a5f0a048c92ed4bc1651408)
+      ember-eslint-parser: 0.14.9(95d35689a46145b0e240390ff9f15dff)
       ember-rfc176-data: 0.3.18
-      eslint: 10.12.0(jiti@2.7.0)
-      eslint-utils: 3.0.0(eslint@10.12.0(jiti@2.7.0))
+      eslint: 10.16.0(jiti@2.7.0)
+      eslint-utils: 3.0.0(eslint@10.16.0(jiti@2.7.0))
       estraverse: 5.3.0
       html-tags: 3.3.1
       language-tags: 1.0.9
@@ -15102,7 +15531,7 @@ snapshots:
       snake-case: 3.0.4
       svg-tags: 1.0.0
     optionalDependencies:
-      '@typescript-eslint/parser': 8.71.1(efc543501d048e087729afa3d51cd59b)
+      '@typescript-eslint/parser': 8.71.1(a0b76d2e5705e3e18d2bb03a1570f5f0)
     transitivePeerDependencies:
       - '@babel/eslint-parser'
       - typescript
@@ -15133,12 +15562,45 @@ snapshots:
       - '@babel/eslint-parser'
       - typescript
 
+  eslint-plugin-ember@13.6.1(ea2b3e4f13f481ad2dfaaa76305ebcf7):
+    dependencies:
+      '@ember-data/rfc395-data': 0.0.4
+      aria-query: 5.3.2
+      axobject-query: 4.1.0
+      css-tree: 3.1.0
+      editorconfig: 3.0.2
+      ember-eslint-parser: 0.14.9(198dc75cbfcf1a78970ba1133f3f76ee)
+      ember-rfc176-data: 0.3.18
+      eslint: 10.12.0(jiti@2.7.0)
+      eslint-utils: 3.0.0(eslint@10.12.0(jiti@2.7.0))
+      estraverse: 5.3.0
+      html-tags: 3.3.1
+      language-tags: 1.0.9
+      lodash.camelcase: 4.3.0
+      lodash.kebabcase: 4.1.1
+      mathml-tag-names: 4.0.0
+      requireindex: 1.2.0
+      snake-case: 3.0.4
+      svg-tags: 1.0.0
+    optionalDependencies:
+      '@typescript-eslint/parser': 8.71.1(4abd687f04a96dba2e6e7f4a52924ee5)
+    transitivePeerDependencies:
+      - '@babel/eslint-parser'
+      - typescript
+
   eslint-plugin-es-x@7.8.0(eslint@10.12.0(jiti@2.7.0)):
     dependencies:
       '@eslint-community/eslint-utils': 4.9.1(eslint@10.12.0(jiti@2.7.0))
       '@eslint-community/regexpp': 4.12.2
       eslint: 10.12.0(jiti@2.7.0)
       eslint-compat-utils: 0.5.1(eslint@10.12.0(jiti@2.7.0))
+
+  eslint-plugin-es-x@7.8.0(eslint@10.16.0(jiti@2.7.0)):
+    dependencies:
+      '@eslint-community/eslint-utils': 4.9.1(eslint@10.16.0(jiti@2.7.0))
+      '@eslint-community/regexpp': 4.12.2
+      eslint: 10.16.0(jiti@2.7.0)
+      eslint-compat-utils: 0.5.1(eslint@10.16.0(jiti@2.7.0))
 
   eslint-plugin-import@2.32.0(1527966a595a983c8a59fdabc26f85b0):
     dependencies:
@@ -15169,7 +15631,7 @@ snapshots:
       - eslint-import-resolver-webpack
       - supports-color
 
-  eslint-plugin-import@2.32.0(17dcf66660e9316af86e72b6dba978ea):
+  eslint-plugin-import@2.32.0(a8cfd13805812acf7fe6f1dff4d7a6c4):
     dependencies:
       '@rtsao/scc': 1.1.0
       array-includes: '@nolyfill/array-includes@1.0.44'
@@ -15178,9 +15640,9 @@ snapshots:
       array.prototype.flatmap: '@nolyfill/array.prototype.flatmap@1.0.44'
       debug: 3.2.7
       doctrine: 2.1.0
-      eslint: 10.12.0(jiti@2.7.0)
+      eslint: 10.16.0(jiti@2.7.0)
       eslint-import-resolver-node: 0.3.9
-      eslint-module-utils: 2.12.1(9c76a1ac9088ad8dc7215ba031d9c6c5)
+      eslint-module-utils: 2.12.1(2cd66ad7e131a20cab389571b9c44fc1)
       hasown: '@nolyfill/hasown@1.0.44'
       is-core-module: '@nolyfill/is-core-module@1.0.39'
       is-glob: 4.0.3
@@ -15192,7 +15654,7 @@ snapshots:
       string.prototype.trimend: '@nolyfill/string.prototype.trimend@1.0.44'
       tsconfig-paths: 3.15.0
     optionalDependencies:
-      '@typescript-eslint/parser': 8.71.1(efc543501d048e087729afa3d51cd59b)
+      '@typescript-eslint/parser': 8.71.1(a0b76d2e5705e3e18d2bb03a1570f5f0)
     transitivePeerDependencies:
       - eslint-import-resolver-typescript
       - eslint-import-resolver-webpack
@@ -15218,12 +15680,12 @@ snapshots:
     optionalDependencies:
       typescript: 5.9.3
 
-  eslint-plugin-n@18.4.1(efc543501d048e087729afa3d51cd59b):
+  eslint-plugin-n@18.4.1(a0b76d2e5705e3e18d2bb03a1570f5f0):
     dependencies:
-      '@eslint-community/eslint-utils': 4.9.1(eslint@10.12.0(jiti@2.7.0))
+      '@eslint-community/eslint-utils': 4.9.1(eslint@10.16.0(jiti@2.7.0))
       enhanced-resolve: 5.18.4
-      eslint: 10.12.0(jiti@2.7.0)
-      eslint-plugin-es-x: 7.8.0(eslint@10.12.0(jiti@2.7.0))
+      eslint: 10.16.0(jiti@2.7.0)
+      eslint-plugin-es-x: 7.8.0(eslint@10.16.0(jiti@2.7.0))
       get-tsconfig: 4.13.0
       globals: 15.15.0
       globrex: 0.1.2
@@ -15231,7 +15693,7 @@ snapshots:
       js-yaml: 5.4.2
       semver: 7.8.5
     optionalDependencies:
-      typescript: 7.1.0-dev.20260825.1
+      typescript: 5.9.3
 
   eslint-plugin-qunit@8.2.6(eslint@10.12.0(jiti@2.7.0)):
     dependencies:
@@ -15239,9 +15701,19 @@ snapshots:
       eslint: 10.12.0(jiti@2.7.0)
       requireindex: 1.2.0
 
+  eslint-plugin-qunit@8.2.6(eslint@10.16.0(jiti@2.7.0)):
+    dependencies:
+      '@eslint-community/eslint-utils': 4.9.1(eslint@10.16.0(jiti@2.7.0))
+      eslint: 10.16.0(jiti@2.7.0)
+      requireindex: 1.2.0
+
   eslint-plugin-simple-import-sort@13.0.0(eslint@10.12.0(jiti@2.7.0)):
     dependencies:
       eslint: 10.12.0(jiti@2.7.0)
+
+  eslint-plugin-simple-import-sort@13.0.0(eslint@10.16.0(jiti@2.7.0)):
+    dependencies:
+      eslint: 10.16.0(jiti@2.7.0)
 
   eslint-scope@9.1.2:
     dependencies:
@@ -15253,6 +15725,11 @@ snapshots:
   eslint-utils@3.0.0(eslint@10.12.0(jiti@2.7.0)):
     dependencies:
       eslint: 10.12.0(jiti@2.7.0)
+      eslint-visitor-keys: 2.1.0
+
+  eslint-utils@3.0.0(eslint@10.16.0(jiti@2.7.0)):
+    dependencies:
+      eslint: 10.16.0(jiti@2.7.0)
       eslint-visitor-keys: 2.1.0
 
   eslint-visitor-keys@2.1.0: {}
@@ -15291,6 +15768,43 @@ snapshots:
       is-glob: 4.0.3
       json-stable-stringify-without-jsonify: 1.0.1
       minimatch: 10.2.6
+      natural-compare: 1.4.0
+      optionator: 0.9.4
+    optionalDependencies:
+      jiti: 2.7.0
+    transitivePeerDependencies:
+      - supports-color
+
+  eslint@10.16.0(jiti@2.7.0):
+    dependencies:
+      '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0(jiti@2.7.0))
+      '@eslint-community/regexpp': 4.12.4
+      '@eslint/config-array': 0.23.7
+      '@eslint/config-helpers': 0.7.0
+      '@eslint/core': 1.2.1
+      '@eslint/plugin-kit': 0.7.3
+      '@humanfs/node': 0.16.8
+      '@humanwhocodes/module-importer': 1.0.1
+      '@humanwhocodes/retry': 0.4.3
+      '@types/estree': 1.0.11
+      ajv: 6.15.0
+      cross-spawn: 7.1.2
+      debug: 4.4.3(supports-color@8.1.1)
+      escape-string-regexp: 4.0.0
+      eslint-scope: 9.1.2
+      eslint-visitor-keys: 5.0.1
+      espree: 11.2.0
+      esquery: 1.7.0
+      esutils: 2.0.3
+      fast-deep-equal: 3.1.3
+      file-entry-cache: 11.1.5
+      find-up: 5.0.0
+      glob-parent: 6.0.2
+      ignore: 5.3.2
+      imurmurhash: 0.1.4
+      is-glob: 4.0.3
+      json-stable-stringify-without-jsonify: 1.0.1
+      minimatch: 11.0.9
       natural-compare: 1.4.0
       optionator: 0.9.4
     optionalDependencies:
@@ -16307,7 +16821,7 @@ snapshots:
 
   kind-of@6.0.3: {}
 
-  kolay@https://codeload.github.com/universal-ember/kolay/tar.gz/7ed158039563f4a74d5f3e718f356fac7a1d81b4(439649d885e526ea798d83d69b629dd2):
+  kolay@https://codeload.github.com/universal-ember/kolay/tar.gz/bb38703496e264ad90bea2c1ee0a96c3ab453220(f8b992baa27900957dd6e48e4fca8ffe):
     dependencies:
       '@11ty/gray-matter': 3.0.0
       '@ember/test-waiters': 4.1.2
@@ -16319,7 +16833,7 @@ snapshots:
       decorator-transforms: 2.4.0(@babel/core@8.1.3)
       ember-modifier: 4.3.0(@babel/core@8.1.3)
       ember-primitives: 0.64.3(c4f33b1b0f81b0649e56a49195c142b3)
-      ember-repl: 8.2.3(26667bc5b8607e984d08c755f0e79602)
+      ember-repl: 8.3.0(61c528ef59bfc2fcb7a37b78c7f49367)
       ember-resources: 7.1.0(190d56ff42700ee4904692bc1772a8e5)
       globby: 16.2.3
       json5: 2.2.3
@@ -16332,7 +16846,7 @@ snapshots:
       remark-gfm: 4.0.1
       remark-parse: 11.0.0
       remark-rehype: 11.1.2
-      repl-sdk: 2.0.0(93d4969b5698d0d4464d33ccc0660007)
+      repl-sdk: 2.0.0(55afa2853534c0cafee71fc569e7de56)
       resolve.exports: 2.0.3
       send: 1.2.1
       tracked-built-ins: 4.1.2(@babel/core@8.1.3)
@@ -16391,11 +16905,18 @@ snapshots:
   lezer-glimmer@2.0.3:
     dependencies:
       '@glimdown/lezer-glimmer-expression': 2.0.3
-      '@lezer/common': 1.5.0
-      '@lezer/highlight': 1.2.3
+      '@lezer/common': 1.5.7
+      '@lezer/highlight': 1.2.5
       '@lezer/html': 1.3.13
       '@lezer/javascript': 1.5.4
-      '@lezer/lr': 1.4.8
+      '@lezer/lr': 1.4.13
+
+  lezer-glimmer@2.0.4:
+    dependencies:
+      '@glimdown/lezer-glimmer-expression': 2.0.4
+      '@lezer/common': 1.5.7
+      '@lezer/highlight': 1.2.5
+      '@lezer/lr': 1.4.13
 
   lie@3.3.0:
     dependencies:
@@ -17005,6 +17526,11 @@ snapshots:
     dependencies:
       brace-expansion: 5.0.9
 
+  minimatch@11.0.9:
+    dependencies:
+      '@isaacs/nonrecursive-glob-match': 1.1.0
+      brace-expansion: 5.1.0
+
   minimatch@3.1.2:
     dependencies:
       brace-expansion: 1.1.12
@@ -17552,6 +18078,14 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
+  prettier-plugin-ember-template-tag@2.1.8(prettier@3.10.1):
+    dependencies:
+      '@babel/traverse': 7.29.8
+      content-tag: 4.2.0
+      prettier: 3.10.1
+    transitivePeerDependencies:
+      - supports-color
+
   prettier-plugin-ember-template-tag@2.1.8(prettier@3.9.6):
     dependencies:
       '@babel/traverse': 7.29.8
@@ -17565,6 +18099,8 @@ snapshots:
       prettier: 3.9.6
 
   prettier@2.8.8: {}
+
+  prettier@3.10.1: {}
 
   prettier@3.9.6: {}
 
@@ -17896,7 +18432,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  repl-sdk@2.0.0(93d4969b5698d0d4464d33ccc0660007):
+  repl-sdk@2.0.0(55afa2853534c0cafee71fc569e7de56):
     dependencies:
       '@codemirror/autocomplete': 6.20.0
       '@codemirror/commands': 6.10.1
@@ -17905,22 +18441,22 @@ snapshots:
       '@codemirror/lang-markdown': 6.5.0
       '@codemirror/lang-vue': 0.1.3
       '@codemirror/lang-yaml': 6.1.2
-      '@codemirror/language': 6.12.1
+      '@codemirror/language': 6.13.1
       '@codemirror/language-data': 6.5.2
       '@codemirror/lint': 6.9.3
       '@codemirror/search': 6.6.0
-      '@codemirror/state': 6.5.4
-      '@codemirror/view': 6.39.12
-      '@lezer/common': 1.5.0
-      '@lezer/highlight': 1.2.3
+      '@codemirror/state': 6.7.6
+      '@codemirror/view': 6.44.2
+      '@lezer/common': 1.5.7
+      '@lezer/highlight': 1.2.5
       '@lezer/html': 1.3.13
       '@lezer/markdown': 1.6.3
-      '@replit/codemirror-lang-svelte': 6.0.0(9467715ca32889163bd7161ba7fdb3d1)
+      '@replit/codemirror-lang-svelte': 6.0.0(fef184e87ffab317f749ad063022d467)
       '@shikijs/rehype': 3.23.0
       codemirror: 6.0.2
-      codemirror-lang-glimdown: 2.0.4(ec1f15af7e31282ca33da9719a65df5a)
-      codemirror-lang-glimmer: 2.0.4(@lezer/common@1.5.0)
-      codemirror-lang-glimmer-js: 2.0.4(a82e47558070302726807efd21dd0cda)
+      codemirror-lang-glimdown: 2.0.4(842510b0461b3425ffc3a65d42156b7b)
+      codemirror-lang-glimmer: 2.0.4(@lezer/common@1.5.7)
+      codemirror-lang-glimmer-js: 2.0.4(dae5c92823490dae579a5c70f8904e86)
       codemirror-lang-mermaid: 0.5.0
       codemirror-languageserver: 1.18.1(encoding@0.1.13)
       comlink: 4.4.2
@@ -17945,6 +18481,63 @@ snapshots:
       vfile: 6.0.3
     transitivePeerDependencies:
       - '@codemirror/lang-css'
+      - '@lezer/javascript'
+      - '@lezer/lr'
+      - bufferutil
+      - encoding
+      - supports-color
+      - utf-8-validate
+
+  repl-sdk@3.0.0(d4c22942bb03d7b6e598f1d279aeb80e):
+    dependencies:
+      '@codemirror/autocomplete': 6.20.0
+      '@codemirror/commands': 6.10.1
+      '@codemirror/lang-css': 6.3.1
+      '@codemirror/lang-html': 6.4.11
+      '@codemirror/lang-javascript': 6.2.4
+      '@codemirror/lang-json': 6.0.2
+      '@codemirror/lang-markdown': 6.5.0
+      '@codemirror/lang-vue': 0.1.3
+      '@codemirror/lang-yaml': 6.1.2
+      '@codemirror/language': 6.13.1
+      '@codemirror/language-data': 6.5.2
+      '@codemirror/lint': 6.9.3
+      '@codemirror/search': 6.6.0
+      '@codemirror/state': 6.7.6
+      '@codemirror/view': 6.44.2
+      '@lezer/common': 1.5.7
+      '@lezer/highlight': 1.2.5
+      '@lezer/html': 1.3.13
+      '@lezer/markdown': 1.6.3
+      '@replit/codemirror-lang-svelte': 6.0.0(fef184e87ffab317f749ad063022d467)
+      '@shikijs/rehype': 3.23.0
+      codemirror: 6.0.2
+      codemirror-lang-glimdown: 2.0.5(842510b0461b3425ffc3a65d42156b7b)
+      codemirror-lang-glimmer: 2.0.5(@lezer/common@1.5.7)
+      codemirror-lang-glimmer-js: 2.0.5(dae5c92823490dae579a5c70f8904e86)
+      codemirror-lang-mermaid: 0.5.0
+      codemirror-languageserver: 1.18.1(encoding@0.1.13)
+      comlink: 4.4.2
+      compare-versions: 6.1.1
+      es-module-shims: 2.8.0
+      github-slugger: 2.0.0
+      mdast: 3.0.0
+      mdast-util-to-string: 4.0.0
+      mime: 4.1.0
+      package-name-regex: 5.0.0
+      rehype-autolink-headings: 7.1.0
+      rehype-raw: 7.0.0
+      rehype-slug: 6.0.0
+      rehype-stringify: 10.0.1
+      remark-gfm: 4.0.1
+      remark-parse: 11.0.0
+      remark-rehype: 11.1.2
+      resolve.exports: 2.0.3
+      resolve.imports: 2.0.3
+      unified: 11.0.5
+      unist-util-visit: 5.1.0
+      vfile: 6.0.3
+    transitivePeerDependencies:
       - '@lezer/javascript'
       - '@lezer/lr'
       - bufferutil
@@ -18511,6 +19104,8 @@ snapshots:
 
   style-mod@4.1.3: {}
 
+  style-mod@4.1.5: {}
+
   styled_string@0.0.1: {}
 
   stylis@4.4.0: {}
@@ -18892,10 +19487,6 @@ snapshots:
     dependencies:
       typescript: 5.9.3
 
-  ts-api-utils@2.5.0(typescript@7.1.0-dev.20260825.1):
-    dependencies:
-      typescript: 7.1.0-dev.20260825.1
-
   ts-clone-node@3.0.0(typescript@5.9.3):
     dependencies:
       compatfactory: 3.0.0(typescript@5.9.3)
@@ -18990,14 +19581,14 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  typescript-eslint@8.71.1(efc543501d048e087729afa3d51cd59b):
+  typescript-eslint@8.71.1(a0b76d2e5705e3e18d2bb03a1570f5f0):
     dependencies:
-      '@typescript-eslint/eslint-plugin': 8.71.1(f31096f43af9a83573ad8e2afeca7fab)
-      '@typescript-eslint/parser': 8.71.1(efc543501d048e087729afa3d51cd59b)
-      '@typescript-eslint/typescript-estree': 8.71.1(typescript@7.1.0-dev.20260825.1)
-      '@typescript-eslint/utils': 8.71.1(efc543501d048e087729afa3d51cd59b)
-      eslint: 10.12.0(jiti@2.7.0)
-      typescript: 7.1.0-dev.20260825.1
+      '@typescript-eslint/eslint-plugin': 8.71.1(b84189dbce12b67ecdef3826f9094db9)
+      '@typescript-eslint/parser': 8.71.1(a0b76d2e5705e3e18d2bb03a1570f5f0)
+      '@typescript-eslint/typescript-estree': 8.71.1(typescript@5.9.3)
+      '@typescript-eslint/utils': 8.71.1(a0b76d2e5705e3e18d2bb03a1570f5f0)
+      eslint: 10.16.0(jiti@2.7.0)
+      typescript: 5.9.3
     transitivePeerDependencies:
       - supports-color
 
@@ -19396,15 +19987,15 @@ snapshots:
 
   vscode-uri@3.2.0: {}
 
-  vue@3.5.27(typescript@7.1.0-dev.20260825.1):
+  vue@3.5.27(typescript@5.9.3):
     dependencies:
       '@vue/compiler-dom': 3.5.27
       '@vue/compiler-sfc': 3.5.27
       '@vue/runtime-dom': 3.5.27
-      '@vue/server-renderer': 3.5.27(482eac653f4282ed2bd8a829c9c9e350)
+      '@vue/server-renderer': 3.5.27(vue@3.5.27(typescript@5.9.3))
       '@vue/shared': 3.5.27
     optionalDependencies:
-      typescript: 7.1.0-dev.20260825.1
+      typescript: 5.9.3
 
   w3c-keyname@2.2.8: {}
 
