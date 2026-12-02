@@ -3,24 +3,30 @@ import { tracked } from '@glimmer/tracking';
 import { registerDestructor } from '@ember/destroyable';
 import { service } from '@ember/service';
 
+import { Toast, Toaster } from '#pr-nvp.ui-139/toast.gts';
+
 import type { TOC } from '@ember/component/template-only';
 import type Owner from '@ember/owner';
 import type EditorService from 'limber/services/editor';
 
 export const SHOW_TIME = 2000;
 
-export const SaveBanner = <template>
-  <div
-    class="border-slate-800/50 bg-slate-800/30 p-10 text-2xl text-white shadow-2xl shadow-stone-900/50 backdrop-blur-md pointer-events-none absolute top-[39%] z-[100] w-full border-y text-center transition-all duration-300
-      {{if @isShowing 'opacity-100' 'opacity-0'}}
-      "
-  >
-    URL copied to clipboard
-  </div>
-</template> satisfies TOC<{ Args: { isShowing: boolean } }>;
+/**
+ * The Toaster stays on the page, so that screen readers know its live region
+ * before a toast goes in it.
+ */
+export const CopiedToast = <template>
+  <Toaster @position="bottom-start">
+    {{#if @isShowing}}
+      <Toast @variant="success" @duration={{SHOW_TIME}} @onDismiss={{@onDismiss}} data-test-copied>
+        URL copied to clipboard
+      </Toast>
+    {{/if}}
+  </Toaster>
+</template> satisfies TOC<{ Args: { isShowing: boolean; onDismiss: () => void } }>;
 
 export default class Save extends Component {
-  <template><SaveBanner @isShowing={{this.isShowing}} /></template>
+  <template><CopiedToast @isShowing={{this.isShowing}} @onDismiss={{this.hide}} /></template>
 
   @service declare editor: EditorService;
 
@@ -46,14 +52,12 @@ export default class Save extends Component {
     registerDestructor(this, () => window.removeEventListener('keydown', handler));
   }
 
-  onSave = async () => {
-    this.isShowing = true;
+  hide = () => {
+    this.isShowing = false;
+  };
 
-    try {
-      await this.editor.fileURIComponent.toClipboard();
-      await new Promise((resolve) => setTimeout(resolve, SHOW_TIME));
-    } finally {
-      this.isShowing = false;
-    }
+  onSave = async () => {
+    await this.editor.fileURIComponent.toClipboard();
+    this.isShowing = true;
   };
 }

@@ -1,0 +1,61 @@
+/**
+ * The first-state button stays in the flow while the confirm step shows,
+ * so the box keeps its size and nothing next to it moves.
+ *
+ * The confirm step sits on top, at least as wide as that button.
+ */
+.nvp__inline-confirm-button {
+  --inline-confirm-button-background: var(--color-page-background);
+  --inline-confirm-button-gap: var(--gap);
+  --inline-confirm-button-padding-x: var(--padding-2);
+
+  position: relative;
+  display: inline-grid;
+
+  &[data-confirming] > .nvp__inline-confirm-button__trigger {
+    visibility: hidden;
+  }
+}
+
+.nvp__inline-confirm-button__confirm {
+  position: absolute;
+  inset-block: 0;
+  z-index: var(--z-hover);
+  display: inline-flex;
+  align-items: stretch;
+  gap: var(--inline-confirm-button-gap);
+  min-inline-size: 100%;
+  white-space: nowrap;
+  background: var(--inline-confirm-button-background);
+  border-radius: var(--button-border-radius, var(--radius));
+
+  [data-align="end"] > & {
+    inset-inline-end: 0;
+    justify-content: end;
+  }
+
+  [data-align="start"] > & {
+    inset-inline-start: 0;
+    justify-content: start;
+  }
+
+  &[data-pending] {
+    cursor: progress;
+  }
+}
+
+.nvp__inline-confirm-button__question {
+  align-self: center;
+  padding-inline: var(--padding-1);
+}
+
+/**
+ * The confirm step is as tall as the first-state button,
+ * which can be a small icon button.
+ */
+.nvp__inline-confirm-button__action.nvp__button {
+  --button-padding-y: 0;
+  --button-padding-x: var(--inline-confirm-button-padding-x);
+
+  align-items: center;
+}

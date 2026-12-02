@@ -3,12 +3,11 @@ import { service } from '@ember/service';
 
 import { service as serviceHelper } from 'ember-primitives/helpers/service';
 import { notInIframe } from 'ember-primitives/iframe';
+import { ExternalLink } from 'nvp.ui/external-link';
 
 import Output from '#components/output.gts';
 import { PinnedOutput } from '#components/pinned-output.gts';
 import { VerifyDanger } from '#components/verify-danger.gts';
-
-import { ExternalLink as Link } from '@nullvoxpopuli/limber-shared';
 
 import { Editor } from './editor/index.gts';
 import Guest from './guest.gts';
@@ -26,13 +25,9 @@ class OpenOutput extends Component {
 
   <template>
     <div style="position: absolute; top: 3rem; right: 1rem; color: rgb(80,80,80);">
-      <Link
-        href={{this.href}}
-        target="_blank"
-        title="Open output"
-        style="padding: 0.5rem;"
-        @iconOnly={{true}}
-      />
+      <ExternalLink href={{this.href}} title="Open output" style="padding: 0.5rem;">
+        <span class="sr-only">Open output</span>
+      </ExternalLink>
     </div>
   </template>
 }
@@ -40,7 +35,10 @@ class OpenOutput extends Component {
 <template>
   <Guest />
 
-  <main class="grid h-screen max-h-screen grid-flow-col {{if (notInIframe) 'grid-rows-editor'}} ">
+  {{! The nvp.ui styles give main a padding. The editor fills the screen, so p-0. }}
+  <main
+    class="p-0 grid h-screen max-h-screen grid-flow-col {{if (notInIframe) 'grid-rows-editor'}} "
+  >
     {{#if (notInIframe)}}
       <Header />
     {{/if}}

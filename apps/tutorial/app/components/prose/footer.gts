@@ -1,8 +1,9 @@
 import FaIcon from '@fortawesome/ember-fontawesome/components/fa-icon';
 import { faAngleRight } from '@fortawesome/free-solid-svg-icons';
 import { service } from 'ember-primitives/helpers/service';
+import { ExternalLink } from 'nvp.ui/external-link';
 
-import { ExternalLink, Link } from '@nullvoxpopuli/limber-shared';
+import { Link } from '@nullvoxpopuli/limber-shared';
 
 import { ShowMe } from './show-me.gts';
 import { UnShowMe } from './un-show-me.gts';
@@ -38,7 +39,10 @@ export const FooterContent = <template>
 
       {{! If we don't have prose, it's likely the whole folder doesn't exist either }}
       {{#if docs.selected.hasProse}}
-        <ExternalLink href={{editPath docs.currentPath}}>
+        <ExternalLink
+          href={{editPath docs.currentPath}}
+          class="hover:underline"
+        >
           Edit this page
         </ExternalLink>
       {{/if}}

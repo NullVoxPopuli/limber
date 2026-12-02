@@ -9,10 +9,10 @@ import { service } from '@ember/service';
 import FaIcon from '@fortawesome/ember-fontawesome/components/fa-icon';
 import { faBoxOpen, faTrash, faXmark } from '@fortawesome/free-solid-svg-icons';
 import { Drawer } from 'ember-primitives/components/drawer';
+import { Button } from 'nvp.ui/button';
+import { ExternalLink } from 'nvp.ui/external-link';
 
 import { bundledVersion, serializeDeps, type Versions } from 'limber/utils/dependencies';
-
-import { ExternalLink, FlatButton } from '@nullvoxpopuli/limber-shared';
 
 import type RouterService from '@ember/routing/router-service';
 import type EditorService from 'limber/services/editor';
@@ -72,9 +72,9 @@ class DependenciesBody extends Component<{ onClose: () => void }> {
 
   <template>
     <header><h2>package.json</h2>
-      <FlatButton {{on "click" @onClose}} aria-label="close the dependencies drawer">
-        <FaIcon @size="xs" @icon={{faXmark}} class="aspect-square" />
-      </FlatButton>
+      <Button @variant="bare" @onClick={{@onClose}} aria-label="close the dependencies drawer">
+        <FaIcon @icon={{faXmark}} />
+      </Button>
     </header>
     <DependenciesForm @loaded={{this.loaded}} @onClose={{@onClose}} />
   </template>
