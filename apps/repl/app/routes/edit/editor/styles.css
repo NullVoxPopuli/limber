@@ -37,6 +37,14 @@
     font-size: 0.75rem;
     padding: 0.125rem 1rem;
     text-shadow: 0 1px 2px black;
+
+    /**
+     * The editor is dark in both themes,
+     * so the keys take the dark colors.
+     */
+    --color-text: white;
+    --color-page-background: var(--code-bg);
+
     kbd {
       text-shadow: none;
     }

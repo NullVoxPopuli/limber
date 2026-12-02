@@ -1,0 +1,105 @@
+/**
+ * The region covers no more than its toasts,
+ * and the page under it takes the clicks.
+ * The `inset`, `margin`, `border`, `padding` and `background`
+ * undo the browser styles for `[popover]`.
+ */
+.nvp__toaster {
+  --toaster-gap: var(--gap-2);
+  --toaster-offset: var(--padding-4);
+  --toaster-width: 22rem;
+
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  overflow: visible;
+  pointer-events: none;
+  width: min(var(--toaster-width), calc(100vw - 2 * var(--toaster-offset)));
+
+  &[data-position="top-start"] {
+    top: var(--toaster-offset);
+    left: var(--toaster-offset);
+  }
+
+  &[data-position="top-end"] {
+    top: var(--toaster-offset);
+    right: var(--toaster-offset);
+  }
+
+  &[data-position="bottom-start"] {
+    bottom: var(--toaster-offset);
+    left: var(--toaster-offset);
+  }
+
+  &[data-position="bottom-end"] {
+    bottom: var(--toaster-offset);
+    right: var(--toaster-offset);
+  }
+}
+
+.nvp__toaster__list {
+  display: grid;
+  gap: var(--toaster-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nvp__toast {
+  --toast-color: var(--color-primary);
+  --toast-background: var(--reason-background-color);
+  --toast-padding: var(--padding-2) var(--padding-3);
+
+  pointer-events: auto;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: start;
+  gap: var(--gap-3);
+  padding: var(--toast-padding);
+  border-radius: var(--radius);
+  border-inline-start: 4px solid var(--toast-color);
+  background: var(--toast-background);
+  color: var(--color-text);
+  line-height: var(--line-height);
+  filter: var(--shadow-lg);
+  transition:
+    opacity var(--fade-duration),
+    translate var(--fade-duration);
+
+  @starting-style {
+    opacity: 0;
+    translate: 0 0.5rem;
+  }
+
+  &[data-variant="success"] {
+    --toast-color: light-dark(#1a7f37, #3fb950);
+  }
+}
+
+.nvp__toast__message {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.nvp__toast__dismiss {
+  --button-padding-y: 0;
+  --button-padding-x: var(--padding-1);
+}
+
+/**
+ * With reduced motion, a new toast does not slide in.
+ * It still fades in, which is not motion.
+ */
+@media (prefers-reduced-motion) {
+  .nvp__toast {
+    transition: opacity 0.125s;
+
+    @starting-style {
+      translate: none;
+    }
+  }
+}

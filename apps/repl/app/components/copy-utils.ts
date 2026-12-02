@@ -74,10 +74,6 @@ async function toClipboard(target: HTMLElement) {
       return false;
     }
 
-    if ('classList' in node && node.classList.contains('limber__menu__content')) {
-      return false;
-    }
-
     return true;
   };
 

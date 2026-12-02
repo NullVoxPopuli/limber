@@ -2,13 +2,12 @@ import Component from '@glimmer/component';
 import { service } from '@ember/service';
 
 import { notInIframe } from 'ember-primitives/iframe';
+import { ExternalLink } from 'nvp.ui/external-link';
 
 import Output from '#components/output.gts';
 import { VerifyDanger } from '#components/verify-danger.gts';
 import Guest from '#edit/guest.gts';
 import { Status } from '#edit/layout/status.gts';
-
-import { ExternalLink as Link } from '@nullvoxpopuli/limber-shared';
 
 import type RouterService from '@ember/routing/router-service';
 
@@ -21,7 +20,7 @@ class EditThis extends Component {
 
   <template>
     <div style="position: fixed; bottom: 1rem; right: 1rem;" data-test-edit-this>
-      <Link href={{this.href}} target="_blank">Edit</Link>
+      <ExternalLink href={{this.href}}>Edit</ExternalLink>
     </div>
   </template>
 }

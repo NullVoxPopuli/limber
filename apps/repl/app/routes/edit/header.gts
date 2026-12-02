@@ -2,11 +2,10 @@ import FaIcon from '@fortawesome/ember-fontawesome/components/fa-icon';
 import { faEmber, faGithub } from '@fortawesome/free-brands-svg-icons';
 import { faCubes } from '@fortawesome/free-solid-svg-icons';
 import { notInIframe } from 'ember-primitives/iframe';
+import { ExternalLink } from 'nvp.ui/external-link';
 
 import { ThemeToggle } from '#components/theme-toggle.gts';
 import { default as Docs } from '~icons/pajamas/document?raw';
-
-import { ExternalLink } from '@nullvoxpopuli/limber-shared';
 
 import DemoSelect from './demo-select.gts';
 import { Dependencies } from './dependencies.gts';
@@ -40,43 +39,47 @@ import { Share } from './share.gts';
     </div>
 
     <nav class="gap-2 text-white flex items-center">
-      <ExternalLink href="/docs" class="sm:block hidden">
-        <:custom as |DefaultContent|>
-          <span class="md:block hidden">
-            <DefaultContent>
-              Docs
-            </DefaultContent>
-          </span>
+      {{!
+        The wrappers hide the links on small screens.
+        On the link itself, the display of nvp.ui would win over the hidden class.
+      }}
+      <span class="sm:block hidden">
+        <ExternalLink
+          href="/docs"
+          class="rounded-sm px-1 hover:underline focus:ring-4 focus:outline-none focus-visible:outline-none"
+        >
+          <span class="md:inline hidden">Docs</span>
           <span class="md:hidden">
             {{! eslint-disable-next-line ember/template-no-triple-curlies }}
             {{{Docs}}}
+            <span class="sr-only">Docs</span>
           </span>
-        </:custom>
-      </ExternalLink>
-      <ExternalLink href="/bundle.html" class="sm:block hidden">
-        <:custom as |DefaultContent|>
-          <span class="md:block hidden">
-            <DefaultContent>
-              Bundle
-            </DefaultContent>
-          </span>
+        </ExternalLink>
+      </span>
+      <span class="sm:block hidden">
+        <ExternalLink
+          href="/bundle.html"
+          class="rounded-sm px-1 hover:underline focus:ring-4 focus:outline-none focus-visible:outline-none"
+        >
+          <span class="md:inline hidden">Bundle</span>
           <span class="md:hidden">
             <FaIcon @icon={{faCubes}} />
+            <span class="sr-only">Bundle</span>
           </span>
-        </:custom>
-      </ExternalLink>
-      <ExternalLink href="https://github.com/nullvoxpopuli/limber" class="px-2 sm:block hidden">
-        <:custom as |DefaultContent|>
-          <span class="md:block hidden">
-            <DefaultContent>
-              GitHub
-            </DefaultContent>
-          </span>
+        </ExternalLink>
+      </span>
+      <span class="sm:block hidden">
+        <ExternalLink
+          href="https://github.com/nullvoxpopuli/limber"
+          class="rounded-sm px-1 hover:underline focus:ring-4 focus:outline-none focus-visible:outline-none"
+        >
+          <span class="md:inline hidden">GitHub</span>
           <span class="md:hidden">
             <FaIcon @icon={{faGithub}} />
+            <span class="sr-only">GitHub</span>
           </span>
-        </:custom>
-      </ExternalLink>
+        </ExternalLink>
+      </span>
       <ThemeToggle />
     </nav>
   </header>

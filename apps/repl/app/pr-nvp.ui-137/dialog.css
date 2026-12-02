@@ -1,0 +1,136 @@
+:root,
+.theme-light {
+  --dialog-background: #fff;
+  --dialog-border-color: #d4d4d4;
+  --dialog-backdrop-color: rgb(0 0 0 / 0.35);
+}
+
+.theme-dark {
+  --dialog-background: #1c1c1c;
+  --dialog-border-color: #3a3a3a;
+  --dialog-backdrop-color: rgb(0 0 0 / 0.65);
+}
+
+.nvp__dialog {
+  --dialog-width: 32rem;
+  --dialog-gutter: var(--padding-4);
+  --dialog-radius: calc(var(--radius) * 2);
+  --dialog-shadow: 0 0.75rem 2.5rem rgb(0 0 0 / 0.35);
+
+  /**
+   * The browser centers a modal `<dialog>` with `inset: 0` and `margin: auto`.
+   * A drag only adds a `translate` on top of that.
+   */
+  width: min(var(--dialog-width), calc(100% - 2 * var(--dialog-gutter)));
+  max-width: none;
+  max-height: calc(100% - 2 * var(--dialog-gutter));
+  padding: 0;
+  border: var(--border-width) var(--border-style) var(--dialog-border-color);
+  border-radius: var(--dialog-radius);
+  background: var(--dialog-background);
+  color: var(--color-text);
+  box-shadow: var(--dialog-shadow);
+  overflow: hidden;
+
+  /**
+   * Only an open dialog gets a layout.
+   * A closed `<dialog>` keeps the `display: none` of the browser.
+   */
+  &[open] {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &::backdrop {
+    background: var(--dialog-backdrop-color);
+  }
+
+  &[data-dragging] {
+    user-select: none;
+  }
+}
+
+.nvp__dialog__title-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--gap-3);
+  padding: var(--padding-2) var(--padding-2) var(--padding-2) var(--padding-4);
+  border-bottom: var(--border-width) var(--border-style) var(--dialog-border-color);
+
+  /**
+   * A touch on the title bar moves the dialog, and does not scroll the page.
+   */
+  [data-draggable] > & {
+    cursor: grab;
+    touch-action: none;
+  }
+
+  [data-dragging] > & {
+    cursor: grabbing;
+  }
+}
+
+/**
+ * Two classes, so that the heading styles of a page,
+ * such as `main h2`, do not change the title.
+ */
+.nvp__dialog .nvp__dialog__title {
+  margin: 0;
+  padding: 0;
+  border: none;
+  letter-spacing: normal;
+  font-size: 1.125rem;
+  line-height: var(--line-height);
+  font-weight: 600;
+}
+
+.nvp__dialog__close {
+  --button-padding-x: var(--padding-1);
+  --button-padding-y: var(--padding-1);
+
+  align-items: center;
+  cursor: pointer;
+  color: inherit;
+
+  svg {
+    display: block;
+  }
+}
+
+.nvp__dialog__body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  padding: var(--padding-4);
+
+  > :first-child {
+    margin-top: 0;
+  }
+
+  > :last-child {
+    margin-bottom: 0;
+  }
+}
+
+.nvp__dialog__footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--gap-2);
+  padding: var(--padding-3) var(--padding-4);
+  border-top: var(--border-width) var(--border-style) var(--dialog-border-color);
+}
+
+/**
+ * At phone width the dialog uses the full width of the screen.
+ * A drag can then move it only up and down.
+ */
+@media (max-width: 40rem) {
+  .nvp__dialog {
+    --dialog-gutter: 0px;
+
+    border-inline: none;
+    border-radius: 0;
+  }
+}

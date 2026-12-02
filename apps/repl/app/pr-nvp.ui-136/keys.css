@@ -1,0 +1,71 @@
+/**
+ * One keycap style for every key in nvp.ui:
+ * the Key and KeyCombo components, and the Menu hints.
+ *
+ * The sizes are in `em`, so a key sits inline in the text around it.
+ * The colors mix from --color-text, so the key follows the theme.
+ *
+ * The --key-* variables are fallbacks, not declarations,
+ * so a parent (a menu, a tooltip) can set them for all its keys.
+ */
+.nvp__key,
+.nvp__key-combo .ember-primitives__key {
+  display: inline-block;
+  min-width: 1.6em;
+  padding: var(--key-padding, 0.2em 0.4em);
+  border: 1px solid var(--key-border-color, color-mix(in oklab, var(--color-text) 35%, transparent));
+  border-radius: var(--key-radius, 0.3em);
+  box-shadow: 0 1px 1px
+    var(--key-shadow-color, color-mix(in oklab, var(--color-text) 20%, transparent));
+  background-color: var(
+    --key-background-color,
+    color-mix(
+      in oklab,
+      var(--color-text) 12%,
+      var(--surface-background-color, var(--color-page-background))
+    )
+  );
+  color: var(--key-color, color-mix(in oklab, var(--color-text) 80%, transparent));
+  font-size: var(--key-font-size, 0.8em);
+  font-weight: var(--key-font-weight, 600);
+  line-height: 1;
+  text-align: center;
+  text-transform: var(--key-text-transform, none);
+  white-space: nowrap;
+}
+
+/**
+ * The keys of a combo stay on one line,
+ * so a line break never splits a shortcut.
+ */
+.nvp__key-combo {
+  white-space: nowrap;
+}
+
+.nvp__key-combo .ember-primitives__key-combination__separator {
+  margin-inline: 0.2em;
+  color: color-mix(in oklab, var(--color-text) 60%, transparent);
+}
+
+/**
+ * Each row is a div with one dt and one dd, which HTML allows in a dl.
+ * The rows use a subgrid, so all descriptions start at the same column.
+ */
+.nvp__shortcuts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: var(--gap-2) var(--gap-4);
+  margin: 0;
+}
+
+.nvp__shortcuts__item {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  align-items: baseline;
+
+  dt,
+  dd {
+    margin: 0;
+  }
+}

@@ -1,0 +1,89 @@
+.nvp__status-bar {
+  --status-bar-color: var(--color-primary);
+  --status-bar-background: color-mix(
+    in oklab,
+    var(--color-page-background) 88%,
+    var(--status-bar-color)
+  );
+  --status-bar-padding-y: var(--padding-1);
+  --status-bar-padding-x: var(--padding-3);
+  --status-bar-fade-duration: 0.25s;
+
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: start;
+  gap: var(--gap-3);
+  padding: var(--status-bar-padding-y) var(--status-bar-padding-x);
+  border-top: 2px solid var(--status-bar-color);
+  background: var(--status-bar-background);
+  color: var(--color-text);
+  line-height: var(--line-height);
+  opacity: 1;
+  transition: opacity var(--status-bar-fade-duration) linear;
+
+  &[data-variant="success"] {
+    --status-bar-color: light-dark(#1a7f37, #3fb950);
+  }
+
+  &[data-variant="error"] {
+    --status-bar-color: var(--color-danger);
+  }
+
+  /**
+   * The faded bar stays on the page, so the next message
+   * goes into the same live region.
+   */
+  &[data-faded] {
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+
+.nvp__status-bar__icon {
+  display: inline-block;
+  width: 0.75rem;
+  height: 0.75rem;
+  margin-block: calc((var(--line-height) - 0.75rem) / 2);
+  border-radius: 50%;
+  background: var(--status-bar-color);
+
+  [data-variant="progress"] > & {
+    background: none;
+    border: 2px solid var(--status-bar-color);
+    border-right-color: transparent;
+    animation: nvp__status-bar__spin 0.8s linear infinite;
+  }
+}
+
+.nvp__status-bar__message {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/**
+ * No vertical padding, so the button is one line tall
+ * and a bar with a button is as tall as a bar without one.
+ */
+.nvp__status-bar__dismiss {
+  --button-padding-y: 0;
+  --button-padding-x: var(--padding-1);
+}
+
+@keyframes nvp__status-bar__spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@media (prefers-reduced-motion) {
+  .nvp__status-bar {
+    --status-bar-fade-duration: 0s;
+  }
+
+  .nvp__status-bar__icon {
+    [data-variant="progress"] > & {
+      animation: none;
+      border-style: dotted;
+    }
+  }
+}
