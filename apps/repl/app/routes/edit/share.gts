@@ -7,9 +7,8 @@ import { service } from '@ember/service';
 import FaIcon from '@fortawesome/ember-fontawesome/components/fa-icon';
 import { faShareFromSquare } from '@fortawesome/free-solid-svg-icons';
 import { Button } from 'nvp.ui/button';
-
-import { KeyCombo } from '#pr-nvp.ui-136/keys.gts';
-import { Dialog } from '#pr-nvp.ui-137/dialog.gts';
+import { Dialog } from 'nvp.ui/dialog';
+import { KeyCombo } from 'nvp.ui/keys';
 
 import { shortenUrl } from 'limber/utils/editor-text';
 

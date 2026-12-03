@@ -6,8 +6,8 @@ import { service } from '@ember/service';
 import { htmlSafe } from '@ember/template';
 
 import { modifier } from 'ember-modifier';
+import { InlineConfirmButton } from 'nvp.ui/inline-confirm-button';
 
-import { InlineConfirmButton } from '#pr-nvp.ui-140/inline-confirm-button.gts';
 import { default as RemoveIcon } from '~icons/mdi/close?raw';
 import { default as AddIcon } from '~icons/mdi/file-plus-outline?raw';
 import { default as RenameIcon } from '~icons/mdi/pencil-outline?raw';
@@ -260,7 +260,6 @@ export class Files extends Component {
               >{{icon RenameIcon}}</button>
               <InlineConfirmButton
                 @label="Delete {{path}}"
-                @question="Delete?"
                 @confirmLabel="Yes"
                 @cancelLabel="No"
                 @variant="bare"

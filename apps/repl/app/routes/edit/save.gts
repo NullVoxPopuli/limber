@@ -3,7 +3,7 @@ import { tracked } from '@glimmer/tracking';
 import { registerDestructor } from '@ember/destroyable';
 import { service } from '@ember/service';
 
-import { Toast, Toaster } from '#pr-nvp.ui-139/toast.gts';
+import { Toast, Toaster } from 'nvp.ui/toast';
 
 import type { TOC } from '@ember/component/template-only';
 import type Owner from '@ember/owner';
