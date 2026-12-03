@@ -1,7 +1,7 @@
 import Component from '@glimmer/component';
 import { service } from '@ember/service';
 
-import { StatusBar } from '#pr-nvp.ui-139/status-bar.gts';
+import { StatusBar } from 'nvp.ui/status-bar';
 
 import type StatusService from '#app/services/status.ts';
 
