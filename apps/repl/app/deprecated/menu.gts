@@ -16,12 +16,12 @@ type Item = ComponentLike<{
 /**
  * The menu of nvp.ui, with the blocks of the old limber menu.
  *
- * Demos import it as `limber/components/menu`,
+ * Old demos import it as `limber/components/menu`,
  * and their code lives in URLs, so the blocks cannot change:
  * - `<:trigger>` yields `Default` and `Button`, both the nvp.ui trigger
  * - `<:options>` yields the menu item
  *
- * The app itself uses `nvp.ui/menu`.
+ * Deprecated: the import map warns and points to `nvp.ui/menu`.
  */
 const Menu: TOC<{
   Blocks: {

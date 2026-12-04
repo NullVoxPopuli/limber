@@ -1,0 +1,17 @@
+/**
+ * The header is dark in both themes,
+ * so the nvp.ui controls in it get the dark colors.
+ */
+.limber__header {
+  --color-text: #ffffff;
+  --color-primary: #00cdff;
+  --color-disable-mix: #000;
+  --color-page-background: #111;
+  --border-color: #222;
+  --button-color: rgb(100, 100, 100);
+  --button-pressed-color-mix: #fff;
+  --reason-background-color: rgb(50, 50, 50);
+  --reason-border: 1px solid #222;
+
+  color: var(--color-text);
+}
