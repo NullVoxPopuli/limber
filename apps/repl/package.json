@@ -124,8 +124,7 @@
     "#tests/*": "./tests/*",
     "#components/*": "./app/components/*",
     "#services/*": "./app/services/*",
-    "#edit/*": "./app/routes/edit/*",
-    "#pr-nvp.ui-157/*": "./app/pr-nvp.ui-157/*"
+    "#edit/*": "./app/routes/edit/*"
   },
   "exports": {
     "./tests/*": "./tests/*",
@@ -163,7 +162,7 @@
     "limber-ui": "workspace:*",
     "repl-sdk": "workspace:*",
     "lz-string": "^1.5.0",
-    "nvp.ui": "^0.16.0",
+    "nvp.ui": "^0.17.0",
     "path-browserify": "^1.0.1",
     "penpal": "^6.2.2",
     "reactiveweb": "1.9.1",

@@ -138,7 +138,6 @@ async function writeToClipboard(text: string | undefined) {
     copied.show();
   } catch (error) {
     console.error(error);
-    copied.show(true);
   }
 }
 

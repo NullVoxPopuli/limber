@@ -1,5 +1,3 @@
-import './header.css';
-
 import FaIcon from '@fortawesome/ember-fontawesome/components/fa-icon';
 import { faEmber, faGithub } from '@fortawesome/free-brands-svg-icons';
 import { faCubes } from '@fortawesome/free-solid-svg-icons';
@@ -16,7 +14,7 @@ import { Share } from './share.gts';
 
 <template>
   <header
-    class="limber__header bg-ember-black max-h-12 px-1 py-2 drop-shadow-lg md:px-4 z-20 flex items-center justify-between"
+    class="theme-dark bg-ember-black max-h-12 px-1 py-2 drop-shadow-lg md:px-4 z-20 flex items-center justify-between"
   >
     <div class="gap-2 flex items-center">
       <h1 class="text-ember-brand gap-2 flex items-center">

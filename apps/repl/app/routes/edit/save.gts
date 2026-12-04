@@ -3,7 +3,7 @@ import { tracked } from '@glimmer/tracking';
 import { registerDestructor } from '@ember/destroyable';
 import { service } from '@ember/service';
 
-import { Banner } from '#pr-nvp.ui-157/banner.gts';
+import { Banner } from 'nvp.ui/banner';
 
 import type { TOC } from '@ember/component/template-only';
 import type Owner from '@ember/owner';
@@ -17,12 +17,10 @@ export const SHOW_TIME = 2000;
  */
 export class CopiedMessage {
   @tracked isShowing = false;
-  @tracked failed = false;
 
   #timer: ReturnType<typeof setTimeout> | undefined;
 
-  show = (failed = false) => {
-    this.failed = failed;
+  show = () => {
     this.isShowing = true;
     clearTimeout(this.#timer);
     this.#timer = setTimeout(() => (this.isShowing = false), SHOW_TIME);
@@ -32,12 +30,8 @@ export class CopiedMessage {
 }
 
 export const CopiedBanner = <template>
-  <Banner
-    @variant={{if @message.failed "info" "success"}}
-    @isShowing={{@message.isShowing}}
-    data-test-copied
-  >
-    {{if @message.failed "Could not copy the URL" "URL copied to clipboard"}}
+  <Banner @variant="success" @isShowing={{@message.isShowing}} data-test-copied>
+    URL copied to clipboard
   </Banner>
 </template> satisfies TOC<{ Args: { message: CopiedMessage } }>;
 
@@ -73,7 +67,7 @@ export default class Save extends Component {
 
   /**
    * The browser can refuse the clipboard, for example without the permission.
-   * The message then says so, in place of no message at all.
+   * The banner is only for a success, so a refusal goes to the console.
    */
   onSave = async () => {
     try {
@@ -81,7 +75,6 @@ export default class Save extends Component {
       this.message.show();
     } catch (error) {
       console.error(error);
-      this.message.show(true);
     }
   };
 }
