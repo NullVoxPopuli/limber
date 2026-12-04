@@ -68,6 +68,13 @@ function preloadShikiWorker() {
 }
 
 export default defineConfig({
+  define: {
+    /**
+     * Removes the classic APIs (EmberObject, mixins, computed macros, ...)
+     * from ember-source, so the REPL runs only modern Ember.
+     */
+    'import.meta.env.EMBER_DROP_CLASSIC_FEATURES': 'true',
+  },
   build: {
     /**
      * Older targets make the CSS minifier replace light-dark() with variables.
