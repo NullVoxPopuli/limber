@@ -1,6 +1,4 @@
 /* focus */
-button[data-share-button],
-button[data-dependencies-button],
 .limber__share input {
   --tw-ring-color: var(--ember-brand);
 
@@ -18,25 +16,6 @@ button[data-dependencies-button],
         var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
   }
 }
-
-button[data-share-button],
-button[data-dependencies-button] {
-  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
-  transition-duration: 150ms;
-  transition-property: all;
-  --tw-text-opacity: 1;
-  color: rgb(255 255 255 / var(--tw-text-opacity));
-  padding: 0.25rem 0.5rem;
-  /**
-  * TODO: can this be nested automatically?
-  */
-  border-radius: 0.25rem;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
 
 .preem__tip {
   padding: 1rem;

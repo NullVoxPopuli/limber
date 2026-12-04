@@ -20,16 +20,15 @@ import type StatusService from 'limber/services/status';
 
 export const Dependencies = <template>
   <Drawer as |d|>
-    <button
+    <Button
+      @onClick={{d.open}}
       data-dependencies-button
-      type="button"
       aria-label="Dependencies"
-      {{on "click" d.open}}
       {{d.focusOnClose}}
     >
-      <span class="sm:inline-flex hidden">Dependencies</span>
+      <span class="limber__header__label">Dependencies</span>
       <FaIcon @icon={{faBoxOpen}} />
-    </button>
+    </Button>
 
     <d.Drawer class="dependencies-drawer" aria-label="Dependencies">
       {{#if d.isOpen}}

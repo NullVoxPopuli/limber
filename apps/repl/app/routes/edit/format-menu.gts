@@ -101,11 +101,7 @@ export class FormatMenu extends Component<{ Element: HTMLButtonElement }> {
       }
     </style>
     <Menu as |m|>
-      <m.Trigger
-        title="Change document language"
-        class="menu-trigger sm:text-sm select-none"
-        ...attributes
-      >
+      <m.Trigger title="Change document language" class="menu-trigger" ...attributes>
         {{#if this.currentInfo}}
           <this.currentInfo.icon />
           <span>{{this.currentInfo.name}}</span>
