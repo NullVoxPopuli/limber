@@ -48,6 +48,9 @@ patchedDependencies:
   browserslist-generator:
     hash: 8012b033c48b9eeeb2a450dd39dcc4fd9632dda6b3697bfddcd5371ab1866ebe
     path: patches/browserslist-generator.patch
+  ember-source@7.6.0-alpha.5:
+    hash: 5365f8fc93fa6769aab4fa01dcd603f9c95467cbcfbb0c9b6a650fcaac56c49f
+    path: patches/ember-source@7.6.0-alpha.5.patch
   vite-ember-ssr@0.6.2:
     hash: 1b8e6a707fc6213fbc0d6b3f0a83be5629e76c4273b295f2582415021d3aa2e8
     path: patches/vite-ember-ssr@0.6.2.patch
@@ -61,7 +64,7 @@ importers:
         version: 8.1.3
       '@glint/ember-tsc':
         specifier: ^1.11.0
-        version: 1.11.0(ec93e181da588b78e250cf59c735579a)
+        version: 1.11.0(36ee4a7a7d2cb92ef4f415425d4a13cc)
       '@nullvoxpopuli/eslint-configs':
         specifier: ^7.1.0
         version: 7.1.0(e9152beeff524fcc7f549d862ae26677)
@@ -166,7 +169,7 @@ importers:
         version: 1.5.0
       nvp.ui:
         specifier: ^0.12.0
-        version: 0.12.0(ce9231bef4813c2097068117091a6012)
+        version: 0.12.0(4cf79aa607c57ff3320c3cd7000f7b97)
       path-browserify:
         specifier: ^1.0.1
         version: 1.0.1
@@ -269,7 +272,7 @@ importers:
         version: 6.7.2
       '@glint/ember-tsc':
         specifier: ^1.11.0
-        version: 1.11.0(ec93e181da588b78e250cf59c735579a)
+        version: 1.11.0(36ee4a7a7d2cb92ef4f415425d4a13cc)
       '@glint/template':
         specifier: 1.8.0
         version: 1.8.0
@@ -353,10 +356,10 @@ importers:
         version: 2.0.1(@babel/core@8.1.3)
       ember-content-mapper:
         specifier: ^0.2.0
-        version: 0.2.0(ec93e181da588b78e250cf59c735579a)
+        version: 0.2.0(36ee4a7a7d2cb92ef4f415425d4a13cc)
       ember-load-initializers:
         specifier: ^3.0.1
-        version: 3.0.1(c06ec4583e1481ad54eedcc0813b9d2c)
+        version: 3.0.1(c26b42854f0fb82e00619547bbb6a9ec)
       ember-page-title:
         specifier: ^9.0.3
         version: 9.0.3
@@ -365,7 +368,7 @@ importers:
         version: 9.0.4(e46ed2a35b110b933d0f2bec9d136118)
       ember-source:
         specifier: 7.6.0-alpha.5
-        version: 7.6.0-alpha.5(@glimmer/component@2.2.1)
+        version: 7.6.0-alpha.5(patch_hash=5365f8fc93fa6769aab4fa01dcd603f9c95467cbcfbb0c9b6a650fcaac56c49f)(@glimmer/component@2.2.1)
       eslint:
         specifier: ^10.0.0
         version: 10.12.0(jiti@2.7.0)
@@ -546,7 +549,7 @@ importers:
         version: 6.7.2
       '@glint/ember-tsc':
         specifier: ^1.11.0
-        version: 1.11.0(ec93e181da588b78e250cf59c735579a)
+        version: 1.11.0(36ee4a7a7d2cb92ef4f415425d4a13cc)
       '@glint/template':
         specifier: 1.8.0
         version: 1.8.0
@@ -573,10 +576,10 @@ importers:
         version: 9.2.1
       ember-content-mapper:
         specifier: ^0.2.0
-        version: 0.2.0(ec93e181da588b78e250cf59c735579a)
+        version: 0.2.0(36ee4a7a7d2cb92ef4f415425d4a13cc)
       ember-load-initializers:
         specifier: ^3.0.1
-        version: 3.0.1(c06ec4583e1481ad54eedcc0813b9d2c)
+        version: 3.0.1(c26b42854f0fb82e00619547bbb6a9ec)
       ember-modify-based-class-resource:
         specifier: ^1.1.1
         version: 1.1.2(f68e562f027bf82f7e3048b87a36a2a3)
@@ -588,7 +591,7 @@ importers:
         version: 9.0.4(e46ed2a35b110b933d0f2bec9d136118)
       ember-source:
         specifier: 7.6.0-alpha.5
-        version: 7.6.0-alpha.5(@glimmer/component@2.2.1)
+        version: 7.6.0-alpha.5(patch_hash=5365f8fc93fa6769aab4fa01dcd603f9c95467cbcfbb0c9b6a650fcaac56c49f)(@glimmer/component@2.2.1)
       eslint:
         specifier: ^10.0.0
         version: 10.12.0(jiti@2.7.0)
@@ -734,7 +737,7 @@ importers:
         version: 2.2.1
       '@glint/ember-tsc':
         specifier: ^1.11.0
-        version: 1.11.0(ec93e181da588b78e250cf59c735579a)
+        version: 1.11.0(36ee4a7a7d2cb92ef4f415425d4a13cc)
       '@glint/template':
         specifier: 1.8.0
         version: 1.8.0
@@ -764,7 +767,7 @@ importers:
         version: 2.0.1(@babel/core@8.1.3)
       ember-content-mapper:
         specifier: ^0.2.0
-        version: 0.2.0(ec93e181da588b78e250cf59c735579a)
+        version: 0.2.0(36ee4a7a7d2cb92ef4f415425d4a13cc)
       ember-modifier:
         specifier: ^4.2.0
         version: 4.3.0(@babel/core@8.1.3)
@@ -776,7 +779,7 @@ importers:
         version: 7.1.0(190d56ff42700ee4904692bc1772a8e5)
       ember-source:
         specifier: 7.6.0-alpha.5
-        version: 7.6.0-alpha.5(@glimmer/component@2.2.1)
+        version: 7.6.0-alpha.5(patch_hash=5365f8fc93fa6769aab4fa01dcd603f9c95467cbcfbb0c9b6a650fcaac56c49f)(@glimmer/component@2.2.1)
       eslint:
         specifier: ^10.0.0
         version: 10.12.0(jiti@2.7.0)
@@ -937,7 +940,7 @@ importers:
         version: 2.2.1
       '@glint/ember-tsc':
         specifier: ^1.11.0
-        version: 1.11.0(ec93e181da588b78e250cf59c735579a)
+        version: 1.11.0(36ee4a7a7d2cb92ef4f415425d4a13cc)
       '@glint/template':
         specifier: 1.8.0
         version: 1.8.0
@@ -982,13 +985,13 @@ importers:
         version: 9.2.1
       ember-content-mapper:
         specifier: ^0.2.0
-        version: 0.2.0(ec93e181da588b78e250cf59c735579a)
+        version: 0.2.0(36ee4a7a7d2cb92ef4f415425d4a13cc)
       ember-qunit:
         specifier: ^9.0.4
         version: 9.0.4(e46ed2a35b110b933d0f2bec9d136118)
       ember-source:
         specifier: 7.6.0-alpha.5
-        version: 7.6.0-alpha.5(@glimmer/component@2.2.1)
+        version: 7.6.0-alpha.5(patch_hash=5365f8fc93fa6769aab4fa01dcd603f9c95467cbcfbb0c9b6a650fcaac56c49f)(@glimmer/component@2.2.1)
       eslint:
         specifier: ^10.0.0
         version: 10.12.0(jiti@2.7.0)
@@ -1136,7 +1139,7 @@ importers:
         version: 8.3.1(@glint/template@1.8.0)(rollup@4.57.1)
       '@glint/ember-tsc':
         specifier: ^1.11.0
-        version: 1.11.0(ec93e181da588b78e250cf59c735579a)
+        version: 1.11.0(36ee4a7a7d2cb92ef4f415425d4a13cc)
       '@glint/template':
         specifier: 1.8.0
         version: 1.8.0
@@ -1157,7 +1160,7 @@ importers:
         version: 2.0.1(@babel/core@8.1.3)
       ember-content-mapper:
         specifier: ^0.2.0
-        version: 0.2.0(ec93e181da588b78e250cf59c735579a)
+        version: 0.2.0(36ee4a7a7d2cb92ef4f415425d4a13cc)
       ember-primitives:
         specifier: ^0.64.3
         version: 0.64.3(c4f33b1b0f81b0649e56a49195c142b3)
@@ -1166,7 +1169,7 @@ importers:
         version: 7.1.0(190d56ff42700ee4904692bc1772a8e5)
       ember-source:
         specifier: 7.6.0-alpha.5
-        version: 7.6.0-alpha.5(@glimmer/component@2.2.1)
+        version: 7.6.0-alpha.5(patch_hash=5365f8fc93fa6769aab4fa01dcd603f9c95467cbcfbb0c9b6a650fcaac56c49f)(@glimmer/component@2.2.1)
       eslint:
         specifier: ^10.0.0
         version: 10.12.0(jiti@2.7.0)
@@ -11405,7 +11408,7 @@ snapshots:
     dependencies:
       '@glimmer/interfaces': 0.94.6
 
-  '@glint/ember-tsc@1.11.0(ec93e181da588b78e250cf59c735579a)':
+  '@glint/ember-tsc@1.11.0(36ee4a7a7d2cb92ef4f415425d4a13cc)':
     dependencies:
       '@glimmer/syntax': 0.95.0
       '@glint/template': 1.8.0
@@ -11426,7 +11429,7 @@ snapshots:
       vscode-languageserver-textdocument: 1.0.14
       vscode-uri: 3.2.0
     optionalDependencies:
-      ember-source: 7.6.0-alpha.5(@glimmer/component@2.2.1)
+      ember-source: 7.6.0-alpha.5(patch_hash=5365f8fc93fa6769aab4fa01dcd603f9c95467cbcfbb0c9b6a650fcaac56c49f)(@glimmer/component@2.2.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -12888,7 +12891,7 @@ snapshots:
 
   '@ungap/structured-clone@1.3.0': {}
 
-  '@universal-ember/table@4.1.1(b0a6f275849f72662fe9d116e4a517e4)':
+  '@universal-ember/table@4.1.1(9f1d1ab1b22bc5d10f3a6cbb8359196e)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@ember/string': 4.0.1
@@ -12897,7 +12900,7 @@ snapshots:
       '@embroider/macros': 1.21.4(@glint/template@1.8.0)
       '@glint/template': 1.8.0
       ember-modifier: 4.3.0(@babel/core@8.1.3)
-      ember-source: 7.6.0-alpha.5(@glimmer/component@2.2.1)
+      ember-source: 7.6.0-alpha.5(patch_hash=5365f8fc93fa6769aab4fa01dcd603f9c95467cbcfbb0c9b6a650fcaac56c49f)(@glimmer/component@2.2.1)
       reactiveweb: 1.9.1(ab60dc23248128cb0fd2e5ff490d4e54)
       tracked-built-ins: 4.1.2(@babel/core@8.1.3)
     optionalDependencies:
@@ -14589,9 +14592,9 @@ snapshots:
       - ember-resources
       - supports-color
 
-  ember-content-mapper@0.2.0(ec93e181da588b78e250cf59c735579a):
+  ember-content-mapper@0.2.0(36ee4a7a7d2cb92ef4f415425d4a13cc):
     dependencies:
-      '@glint/ember-tsc': 1.11.0(ec93e181da588b78e250cf59c735579a)
+      '@glint/ember-tsc': 1.11.0(36ee4a7a7d2cb92ef4f415425d4a13cc)
       vscode-jsonrpc: 9.0.1
     transitivePeerDependencies:
       - ember-source
@@ -14701,29 +14704,29 @@ snapshots:
     transitivePeerDependencies:
       - '@babel/core'
 
-  ember-gesture-modifiers@6.1.0(fecd03448285e0f4c39b52b75376126c):
+  ember-gesture-modifiers@6.1.0(00a9ad2de33dce192a198dbc4a4893af):
     dependencies:
       '@embroider/addon-shim': 1.11.0
       decorator-transforms: 2.4.0(@babel/core@8.1.3)
       ember-modifier: 4.3.0(@babel/core@8.1.3)
-      ember-source: 7.6.0-alpha.5(@glimmer/component@2.2.1)
+      ember-source: 7.6.0-alpha.5(patch_hash=5365f8fc93fa6769aab4fa01dcd603f9c95467cbcfbb0c9b6a650fcaac56c49f)(@glimmer/component@2.2.1)
     optionalDependencies:
       '@ember/test-helpers': 5.5.0(@babel/core@8.1.3)
     transitivePeerDependencies:
       - '@babel/core'
 
-  ember-load-initializers@3.0.1(c06ec4583e1481ad54eedcc0813b9d2c):
+  ember-load-initializers@3.0.1(c26b42854f0fb82e00619547bbb6a9ec):
     dependencies:
-      ember-source: 7.6.0-alpha.5(@glimmer/component@2.2.1)
+      ember-source: 7.6.0-alpha.5(patch_hash=5365f8fc93fa6769aab4fa01dcd603f9c95467cbcfbb0c9b6a650fcaac56c49f)(@glimmer/component@2.2.1)
 
-  ember-mobile-menu@6.1.0(947132eb38ac3a575bc7e68812aa9a9c):
+  ember-mobile-menu@6.1.0(c116faca171c63c3e8e7e7129cfcb99e):
     dependencies:
       '@ember/test-waiters': 4.1.2
       '@embroider/addon-shim': 1.11.0
       '@glimmer/component': 2.2.1
       decorator-transforms: 2.4.0(@babel/core@8.1.3)
       ember-concurrency: 5.3.0(@babel/core@8.1.3)(@glint/template@1.8.0)
-      ember-gesture-modifiers: 6.1.0(fecd03448285e0f4c39b52b75376126c)
+      ember-gesture-modifiers: 6.1.0(00a9ad2de33dce192a198dbc4a4893af)
       ember-modifier: 4.3.0(@babel/core@8.1.3)
       ember-primitives: 0.64.3(c4f33b1b0f81b0649e56a49195c142b3)
       tracked-built-ins: 4.1.2(@babel/core@8.1.3)
@@ -14840,7 +14843,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  ember-source@7.6.0-alpha.5(@glimmer/component@2.2.1):
+  ember-source@7.6.0-alpha.5(patch_hash=5365f8fc93fa6769aab4fa01dcd603f9c95467cbcfbb0c9b6a650fcaac56c49f)(@glimmer/component@2.2.1):
     dependencies:
       '@babel/core': 7.29.0
       '@embroider/addon-shim': 1.11.0
@@ -17232,16 +17235,16 @@ snapshots:
     dependencies:
       boolbase: 1.0.0
 
-  nvp.ui@0.12.0(ce9231bef4813c2097068117091a6012):
+  nvp.ui@0.12.0(4cf79aa607c57ff3320c3cd7000f7b97):
     dependencies:
       '@ember/test-helpers': 5.5.0(@babel/core@8.1.3)
       '@ember/test-waiters': 4.1.2
       '@embroider/macros': 1.20.2(@glint/template@1.8.0)
       '@glimmer/component': 2.2.1
       '@glint/template': 1.8.0
-      '@universal-ember/table': 4.1.1(b0a6f275849f72662fe9d116e4a517e4)
+      '@universal-ember/table': 4.1.1(9f1d1ab1b22bc5d10f3a6cbb8359196e)
       decorator-transforms: 2.4.0(@babel/core@8.1.3)
-      ember-mobile-menu: 6.1.0(947132eb38ac3a575bc7e68812aa9a9c)
+      ember-mobile-menu: 6.1.0(c116faca171c63c3e8e7e7129cfcb99e)
       ember-modifier: 4.3.0(@babel/core@8.1.3)
       ember-primitives: 0.64.3(c4f33b1b0f81b0649e56a49195c142b3)
       ember-resources: 7.1.0(190d56ff42700ee4904692bc1772a8e5)
