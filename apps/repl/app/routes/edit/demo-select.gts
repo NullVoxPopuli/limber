@@ -28,7 +28,7 @@ export class DemoSelect extends Component {
 
   <template>
     <Menu as |m|>
-      <m.Trigger data-test-demo-select class="demo-select__trigger sm:text-sm">
+      <m.Trigger data-test-demo-select class="demo-select__trigger">
         <span class="md:inline-block hidden">Select demo</span>
         <span class="md:hidden inline-block">Demo</span>
         <FaIcon @icon={{faAngleRight}} class="demo-select__icon min-w-3" />

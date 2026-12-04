@@ -21,16 +21,10 @@ const copied = new CopiedMessage();
 
 export const Share = <template>
   <Dialog as |d|>
-    <button
-      data-share-button
-      type="button"
-      aria-label="Share"
-      {{on "click" d.open}}
-      {{d.focusOnClose}}
-    >
-      <span class="sm:inline-flex hidden">Share</span>
+    <Button @onClick={{d.open}} data-share-button aria-label="Share" {{d.focusOnClose}}>
+      <span class="limber__header__label">Share</span>
       <FaIcon @icon={{faShareFromSquare}} />
-    </button>
+    </Button>
 
     <d.Dialog @title="Share" @closeLabel="Close the share dialog" class="limber__share">
       <:default>
