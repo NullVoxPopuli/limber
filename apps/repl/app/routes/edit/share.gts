@@ -12,13 +12,12 @@ import { KeyCombo } from 'nvp.ui/keys';
 
 import { shortenUrl } from 'limber/utils/editor-text';
 
-import { CopiedToast } from './save.gts';
+import { CopiedBanner, CopiedMessage } from './save.gts';
 
 import type { TOC } from '@ember/component/template-only';
 import type RouterService from '@ember/routing/router-service';
 
-const isShowing = tracked(false);
-const hideToast = () => isShowing.set(false);
+const copied = new CopiedMessage();
 
 export const Share = <template>
   <Dialog as |d|>
@@ -39,10 +38,10 @@ export const Share = <template>
           <ShareForm />
 
           {{!
-            The toaster joins the top layer when it renders.
-            It renders after the dialog opens, so the toast shows above the dialog.
+            The banner joins the top layer when it renders.
+            It renders after the dialog opens, so it shows above the dialog.
           }}
-          <CopiedToast @isShowing={{isShowing.value}} @onDismiss={{hideToast}} />
+          <CopiedBanner @message={{copied}} />
         {{/if}}
       </:default>
 
@@ -131,14 +130,16 @@ class ShareForm extends Component {
   };
 }
 
-/**
- * The toast hides itself after a while, through `hideToast`.
- */
 async function writeToClipboard(text: string | undefined) {
   if (!text) return;
 
-  await navigator.clipboard.writeText(text);
-  isShowing.set(true);
+  try {
+    await navigator.clipboard.writeText(text);
+    copied.show();
+  } catch (error) {
+    console.error(error);
+    copied.show(true);
+  }
 }
 
 const ReadonlyField: TOC<{

@@ -57,26 +57,24 @@ import { Shadowed } from 'ember-primitives';
 
 ## `<Menu />`
 
-The `<Menu />` component takes no arguments, but still allows for
-customization of the trigger content and the the list.
+The app uses the `Menu` of [nvp.ui](https://nullui.vercel.app).
+`limber/components/menu` still works for old links, but it is deprecated.
 
 ```gjs live preview
-import Menu from 'limber/components/menu';
+import { Menu } from 'nvp.ui/menu';
 import { Shadowed } from 'ember-primitives';
 
 <template>
   <Shadowed @includeStyles={{true}}>
-    <Menu>
-      <:trigger as |t|>
-        <t.Default>
-          toggle menu
-        </t.Default>
-      </:trigger>
+    <Menu as |m|>
+      <m.Trigger>
+        toggle menu
+      </m.Trigger>
 
-      <:options as |Item|>
-        <Item> item a </Item>
-        <Item> item b </Item>
-      </:options>
+      <m.Content as |Items|>
+        <Items.Item>item a</Items.Item>
+        <Items.Item>item b</Items.Item>
+      </m.Content>
     </Menu>
   </Shadowed>
 </template>
