@@ -168,8 +168,8 @@ importers:
         specifier: ^1.5.0
         version: 1.5.0
       nvp.ui:
-        specifier: ^0.16.0
-        version: 0.16.0(c7a7e00e0511cd2f6c20bdcbd88ce7e0)
+        specifier: ^0.17.0
+        version: 0.17.1(c7a7e00e0511cd2f6c20bdcbd88ce7e0)
       path-browserify:
         specifier: ^1.0.1
         version: 1.0.1
@@ -481,8 +481,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/limber-ui
       nvp.ui:
-        specifier: ^0.16.0
-        version: 0.16.0(c7a7e00e0511cd2f6c20bdcbd88ce7e0)
+        specifier: ^0.17.0
+        version: 0.17.1(c7a7e00e0511cd2f6c20bdcbd88ce7e0)
       reactiveweb:
         specifier: 1.9.1
         version: 1.9.1(635b7a186dc52822d6db62598fd78a79)
@@ -7928,8 +7928,8 @@ packages:
   nth-check@2.1.1:
     resolution: {integrity: sha512-lqjrjmaOoAnWfMmBPL+XNnynZh2+swxiX3WUE0s4yEHI6m+AwrK2UZOimIRl3X/4QctVqS8AiZjFqyOGrMXb/w==}
 
-  nvp.ui@0.16.0:
-    resolution: {integrity: sha512-PTk6BNrkiODfhqtfKjRN1QJA2m8i1dKtDPiLM9Aox5tTR6MEqB0JnB7AZccLmT2nI13yZbhnFvI9TjHuVOrCSw==}
+  nvp.ui@0.17.1:
+    resolution: {integrity: sha512-IAdFTop3nYDEvfWuJTz7M1HFPRQL6LQ7TK7B1pOQil5ZwanfLm+rjQ43sQww+zrwyWCDUcOVmFXxW7q8GOtoGw==}
 
   nwsapi@2.2.23:
     resolution: {integrity: sha512-7wfH4sLbt4M0gCDzGE6vzQBo0bfTKjU7Sfpqy/7gs1qBfYz2vEJH6vXcBKpO3+6Yu1telwd0t9HpyOoLEQQbIQ==}
@@ -17262,7 +17262,7 @@ snapshots:
     dependencies:
       boolbase: 1.0.0
 
-  nvp.ui@0.16.0(c7a7e00e0511cd2f6c20bdcbd88ce7e0):
+  nvp.ui@0.17.1(c7a7e00e0511cd2f6c20bdcbd88ce7e0):
     dependencies:
       '@ember/test-helpers': 5.5.0(@babel/core@8.1.3)
       '@ember/test-waiters': 4.1.2
