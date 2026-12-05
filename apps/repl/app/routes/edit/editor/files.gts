@@ -6,6 +6,7 @@ import { service } from '@ember/service';
 import { htmlSafe } from '@ember/template';
 
 import { modifier } from 'ember-modifier';
+import { InlineConfirmButton } from 'nvp.ui/inline-confirm-button';
 
 import { default as RemoveIcon } from '~icons/mdi/close?raw';
 import { default as AddIcon } from '~icons/mdi/file-plus-outline?raw';
@@ -257,14 +258,16 @@ export class Files extends Component {
                 aria-label="Rename {{path}}"
                 {{on "click" (fn this.startRenaming path)}}
               >{{icon RenameIcon}}</button>
-              <button
-                type="button"
+              <InlineConfirmButton
+                @label="Delete {{path}}"
+                @confirmLabel="Yes"
+                @cancelLabel="No"
+                @variant="bare"
+                @onConfirm={{fn this.remove path}}
                 class="limber__files__icon-button limber__files__item-action"
                 title="Delete {{path}}"
-                aria-label="Delete {{path}}"
                 data-test-file-remove={{path}}
-                {{on "click" (fn this.remove path)}}
-              >{{icon RemoveIcon}}</button>
+              >{{icon RemoveIcon}}</InlineConfirmButton>
             {{/if}}
           </li>
         {{/each}}

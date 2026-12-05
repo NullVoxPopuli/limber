@@ -3,8 +3,7 @@ import { cached, tracked } from '@glimmer/tracking';
 import { service } from '@ember/service';
 
 import { inIframe } from 'ember-primitives/iframe';
-
-import { Button } from '@nullvoxpopuli/limber-shared';
+import { Button } from 'nvp.ui/button';
 
 import type { Format } from '../languages.gts';
 import type EditorService from '#services/editor.ts';
@@ -142,7 +141,7 @@ export class VerifyDanger extends Component<{ Blocks: { default: [] } }> {
 
       <div class="prose p-8 relative grid max-w-full" style="justify-items: center">
         <p>Would you like to run the code?</p>
-        <Button {{on "click" allowCodeExecution}}>
+        <Button @variant="primary" @onClick={{allowCodeExecution}}>
           Yes, trust and run this code
         </Button>
         <div>

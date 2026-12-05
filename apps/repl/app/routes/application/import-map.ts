@@ -28,7 +28,8 @@ export const importMap: ModuleMap = {
   'limber-ui': () => import('limber-ui'),
   '@nullvoxpopuli/limber-shared': () => import('@nullvoxpopuli/limber-shared'),
   'limber/components/header': () => import('#edit/header.gts'),
-  'limber/components/menu': () => import('#components/menu.gts'),
+  'nvp.ui': () => import('nvp.ui'),
+  'nvp.ui/menu': () => import('nvp.ui/menu'),
   '@fortawesome/fontawesome-svg-core': () => import('@fortawesome/fontawesome-svg-core'),
 
   // non-ember libraries
@@ -58,7 +59,12 @@ export const importMap: ModuleMap = {
 
 function defineWithWarning(
   obj: Record<string, unknown> | (() => Promise<unknown>),
-  { name, original, replacement }: { name?: string; original: string; replacement?: string }
+  {
+    name,
+    original,
+    replacement,
+    message,
+  }: { name?: string; original: string; replacement?: string; message?: string }
 ) {
   /**
    * ember-repl copies this map with a spread, so the alias must be a plain
@@ -70,7 +76,9 @@ function defineWithWarning(
       ? `Please use ${replacement} going forward.`
       : `There is not a direct replacement, please consult the docs for the library you're trying to use.`;
 
-    if (name) {
+    if (message) {
+      console.warn(message);
+    } else if (name) {
       console.warn(
         `${name} is no longer located at ${original} and has been aliased for you. ${suggestion}`
       );
@@ -111,9 +119,18 @@ defineWithWarning(
   },
   { name: '<Shadowed />', original: 'limber/components/shadowed', replacement: 'ember-primitives' }
 );
-defineWithWarning(() => import('#components/menu.gts'), {
+
+const MENU_DEPRECATION =
+  `limber/components/menu is deprecated. Please use the Menu of nvp.ui going forward: ` +
+  `import { Menu } from 'nvp.ui/menu'. See https://nullui.vercel.app`;
+
+defineWithWarning(() => import('#app/deprecated/menu.gts'), {
+  original: 'limber/components/menu',
+  message: MENU_DEPRECATION,
+});
+defineWithWarning(() => import('#app/deprecated/menu.gts'), {
   original: 'limber/components/limber/menu',
-  replacement: 'limber/components/menu',
+  message: MENU_DEPRECATION,
 });
 defineWithWarning(() => import('#edit/header.gts'), {
   original: 'limber/components/limber/header',

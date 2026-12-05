@@ -85,7 +85,7 @@ module('Output > Status bar', function (hooks) {
 
     assert.dom(summary).hasText('first');
 
-    await click('[data-test-dismiss-error]');
+    await click('[aria-label="Dismiss the error"]');
 
     assert.dom('[data-test-error]').doesNotExist();
 

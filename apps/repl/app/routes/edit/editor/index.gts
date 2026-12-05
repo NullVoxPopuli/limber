@@ -6,7 +6,7 @@ import { concat } from '@ember/helper';
 import { service } from '@ember/service';
 import { htmlSafe } from '@ember/template';
 
-import { Key } from 'ember-primitives/components/keys';
+import { Key } from 'nvp.ui/keys';
 
 import { codemirror } from './code-mirror.ts';
 import { Files } from './files.gts';

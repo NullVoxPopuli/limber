@@ -1,12 +1,14 @@
+import './header.css';
+
 import FaIcon from '@fortawesome/ember-fontawesome/components/fa-icon';
 import { faEmber, faGithub } from '@fortawesome/free-brands-svg-icons';
 import { faCubes } from '@fortawesome/free-solid-svg-icons';
 import { notInIframe } from 'ember-primitives/iframe';
+import { ExternalLink } from 'nvp.ui/external-link';
+import { Header } from 'nvp.ui/header';
 
 import { ThemeToggle } from '#components/theme-toggle.gts';
 import { default as Docs } from '~icons/pajamas/document?raw';
-
-import { ExternalLink } from '@nullvoxpopuli/limber-shared';
 
 import DemoSelect from './demo-select.gts';
 import { Dependencies } from './dependencies.gts';
@@ -14,21 +16,14 @@ import { FormatMenu } from './format-menu.gts';
 import { Share } from './share.gts';
 
 <template>
-  <header
-    class="bg-ember-black max-h-12 px-1 py-2 drop-shadow-lg md:px-4 z-20 flex items-center justify-between"
-  >
-    <div class="gap-2 flex items-center">
-      <h1 class="text-ember-brand gap-2 flex items-center">
-        <a
-          class="md:inline-block hidden focus:ring-4 focus:outline-none focus-visible:outline-none"
-          href="https://emberjs.com"
-          target="_blank"
-          rel="noreferrer noopener"
-        >
-          <FaIcon @icon={{faEmber}} @size="3x" class="-mb-3 -mt-2" />
-          <span class="sr-only">Ember.JS homepage</span>
+  <Header @position="top" class="limber__header">
+    <:left>
+      <h1>
+        <a href="https://emberjs.com" target="_blank" rel="noreferrer noopener">
+          <FaIcon @icon={{faEmber}} @size="3x" />
+          <span class="nvp__sr-only">Ember.JS homepage</span>
         </a>
-        <span class="sr-only">Limber, a playground and REPL</span>
+        <span class="nvp__sr-only">Limber, a playground and REPL</span>
       </h1>
 
       {{#if (notInIframe)}}
@@ -37,47 +32,34 @@ import { Share } from './share.gts';
       <DemoSelect />
       <Share />
       <Dependencies />
-    </div>
+    </:left>
 
-    <nav class="gap-2 text-white flex items-center">
-      <ExternalLink href="/docs" class="sm:block hidden">
-        <:custom as |DefaultContent|>
-          <span class="md:block hidden">
-            <DefaultContent>
-              Docs
-            </DefaultContent>
-          </span>
-          <span class="md:hidden">
+    <:right>
+      <nav>
+        <ExternalLink href="/docs">
+          <span class="limber__header__label">Docs</span>
+          <span class="limber__header__icon">
             {{! eslint-disable-next-line ember/template-no-triple-curlies }}
             {{{Docs}}}
+            <span class="nvp__sr-only">Docs</span>
           </span>
-        </:custom>
-      </ExternalLink>
-      <ExternalLink href="/bundle.html" class="sm:block hidden">
-        <:custom as |DefaultContent|>
-          <span class="md:block hidden">
-            <DefaultContent>
-              Bundle
-            </DefaultContent>
-          </span>
-          <span class="md:hidden">
+        </ExternalLink>
+        <ExternalLink href="/bundle.html">
+          <span class="limber__header__label">Bundle</span>
+          <span class="limber__header__icon">
             <FaIcon @icon={{faCubes}} />
+            <span class="nvp__sr-only">Bundle</span>
           </span>
-        </:custom>
-      </ExternalLink>
-      <ExternalLink href="https://github.com/nullvoxpopuli/limber" class="px-2 sm:block hidden">
-        <:custom as |DefaultContent|>
-          <span class="md:block hidden">
-            <DefaultContent>
-              GitHub
-            </DefaultContent>
-          </span>
-          <span class="md:hidden">
+        </ExternalLink>
+        <ExternalLink href="https://github.com/nullvoxpopuli/limber">
+          <span class="limber__header__label">GitHub</span>
+          <span class="limber__header__icon">
             <FaIcon @icon={{faGithub}} />
+            <span class="nvp__sr-only">GitHub</span>
           </span>
-        </:custom>
-      </ExternalLink>
+        </ExternalLink>
+      </nav>
       <ThemeToggle />
-    </nav>
-  </header>
+    </:right>
+  </Header>
 </template>

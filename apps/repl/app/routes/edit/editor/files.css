@@ -16,6 +16,19 @@
   padding-right: 38px;
   font-size: 0.8rem;
 
+  /**
+   * The panel is dark in both themes,
+   * so the nvp.ui buttons in it get the dark colors.
+   */
+  --color-text: #cbced0;
+  --color-page-background: var(--code-bg);
+  --color-danger: #e95678;
+  --color-disable-mix: #000;
+  --button-color: #44465a;
+  --button-pressed-color-mix: #fff;
+  --inline-confirm-button-background: var(--code-bg);
+  --inline-confirm-button-padding-x: 0.375rem;
+
   &.limber__files--drop {
     outline: 2px dashed #e95678;
     outline-offset: -4px;
@@ -60,6 +73,16 @@
     width: 1rem;
     height: 1rem;
   }
+}
+
+/**
+ * Two classes, so the icon button size wins over the padding of `.nvp__button`.
+ */
+.limber__files .limber__files__icon-button {
+  padding: 0;
+  border: none;
+  box-shadow: none;
+  align-items: center;
 }
 
 .limber__files__list {
