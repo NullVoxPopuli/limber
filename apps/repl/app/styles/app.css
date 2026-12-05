@@ -17,6 +17,32 @@
 }
 
 /**
+ * The nvp.ui components read these variables.
+ *
+ * The selector is stronger than the .theme-light and .theme-dark of nvp.ui,
+ * so the order of the stylesheets does not matter.
+ */
+:root :is(.theme-light, .theme-dark) {
+  --color-text: var(--limber-text);
+  --color-page-background: var(--limber-surface);
+  --header-background: var(--limber-surface);
+  --border-color: var(--limber-border);
+  --button-color: var(--limber-border);
+  --reason-background-color: var(--limber-surface-hover);
+  --color-primary: var(--ember-brand);
+  --dialog-background: var(--limber-surface);
+  --dialog-border-color: var(--limber-border);
+}
+
+/**
+ * The dark button color is close to the dark surface,
+ * so the edge needs more of the text color to show.
+ */
+:root .theme-dark {
+  --button-edge-mix: 30%;
+}
+
+/**
  * The prose-invert class needs a template that knows the color scheme.
  *
  * Many templates use .prose, so the variables switch here instead.
