@@ -76,13 +76,15 @@
 }
 
 /**
- * Two classes, so the icon button size wins over the padding of `.nvp__button`.
+ * Two classes, so the icon button size wins over the padding of `.nvp__button`,
+ * and the icon stays centered with the start alignment of the bare variant.
  */
 .limber__files .limber__files__icon-button {
   padding: 0;
   border: none;
   box-shadow: none;
   align-items: center;
+  justify-content: center;
 }
 
 .limber__files__list {
