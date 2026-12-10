@@ -27,19 +27,10 @@
   --color-page-background: var(--limber-surface);
   --header-background: var(--limber-surface);
   --border-color: var(--limber-border);
-  --button-color: var(--limber-border);
   --reason-background-color: var(--limber-surface-hover);
   --color-primary: var(--ember-brand);
   --dialog-background: var(--limber-surface);
   --dialog-border-color: var(--limber-border);
-}
-
-/**
- * The dark button color is close to the dark surface,
- * so the edge needs more of the text color to show.
- */
-:root .theme-dark {
-  --button-edge-mix: 30%;
 }
 
 /**
