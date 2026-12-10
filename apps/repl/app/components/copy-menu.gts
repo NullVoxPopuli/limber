@@ -1,8 +1,10 @@
 import Component from '@glimmer/component';
 
+import ContentCopy from '@material-symbols/svg-600/outlined/content_copy.svg';
 import { Menu } from 'nvp.ui/menu';
 
 import { copyToClipboard, getSnippetElement } from './copy-utils.ts';
+import { Icon } from './icon.gts';
 
 /**
  * This component is injected via the markdown rendering
@@ -25,7 +27,7 @@ export default class CopyMenu extends Component {
     <div class="right-4 top-3 absolute z-10" data-test-copy-menu>
       <Menu @placement="bottom-end" as |m|>
         <m.Trigger aria-label="Copy">
-          📋
+          <Icon @svg={{ContentCopy}} />
         </m.Trigger>
 
         <m.Content as |Items|>

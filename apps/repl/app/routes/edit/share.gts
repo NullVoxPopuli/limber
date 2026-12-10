@@ -4,6 +4,7 @@ import Component from '@glimmer/component';
 import { tracked } from '@glimmer/tracking';
 import { service } from '@ember/service';
 
+import Lightbulb from '@material-symbols/svg-600/outlined/lightbulb.svg';
 import ShareIcon from '@material-symbols/svg-600/outlined/share.svg';
 import { Button } from 'nvp.ui/button';
 import { Dialog } from 'nvp.ui/dialog';
@@ -160,7 +161,7 @@ const Tip: TOC<{
     default: [];
   };
 }> = <template>
-  <div class="preem__tip"><span class="preem__tip__bulb">💡</span><p
+  <div class="preem__tip"><Icon @svg={{Lightbulb}} class="preem__tip__bulb" /><p
       class="preem__tip__text"
     >{{yield}}</p></div>
 </template>;
