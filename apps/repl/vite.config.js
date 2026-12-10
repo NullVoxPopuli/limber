@@ -6,6 +6,7 @@ import circleDependency from 'vite-plugin-circular-dependency';
 import mkcert from 'vite-plugin-mkcert';
 
 import { ember } from '@nullvoxpopuli/ember-vite';
+import svgJar from '@svg-jar/plugin/vite';
 
 import { bundledVersions } from './config/bundled-versions.mjs';
 
@@ -237,6 +238,7 @@ export default defineConfig({
       // The prerendered pages need no app shell, and their stylesheets must block.
       template: 'index.ssg.html',
     }),
+    svgJar({ target: 'ember' }),
   ],
   ssr: {
     noExternal: [/./],
