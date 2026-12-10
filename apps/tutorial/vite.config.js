@@ -1,8 +1,8 @@
+import svgJar from '@svg-jar/plugin/vite';
 import { docs } from 'kolay/vite';
 import { defineConfig } from 'vite';
 
 import { ember } from '@nullvoxpopuli/ember-vite';
-import svgJar from '@svg-jar/plugin/vite';
 
 export default defineConfig((
   /* { mode, command, isSsrBuild, isPreview } */

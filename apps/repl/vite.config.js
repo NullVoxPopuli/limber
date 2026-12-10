@@ -1,3 +1,4 @@
+import svgJar from '@svg-jar/plugin/vite';
 import icons from 'unplugin-icons/vite';
 import { defineConfig } from 'vite';
 import { analyzer } from 'vite-bundle-analyzer';
@@ -6,7 +7,6 @@ import circleDependency from 'vite-plugin-circular-dependency';
 import mkcert from 'vite-plugin-mkcert';
 
 import { ember } from '@nullvoxpopuli/ember-vite';
-import svgJar from '@svg-jar/plugin/vite';
 
 import { bundledVersions } from './config/bundled-versions.mjs';
 
