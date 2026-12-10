@@ -94,7 +94,7 @@ export const Controls: TOC<{
             <a
               title="Toggle Shadow DOM wrapper (currently: {{if shadow 'on' 'off'}})"
               href={{withQP "shadowdom" (if shadow "off" "on")}}
-              class="px-2 py-1.5 text-xl leading-none text-white flex items-center justify-center select-none ring-inset hover:bg-[#9b2918] focus:ring-4 focus:outline-none disabled:opacity-30"
+              class="px-2 py-1.5 text-xl text-white flex items-center justify-center leading-none select-none ring-inset hover:bg-[#9b2918] focus:ring-4 focus:outline-none disabled:opacity-30"
             >
               {{#if shadow}}
                 <Icon @svg={{RadioButtonChecked}} />
@@ -111,7 +111,7 @@ export const Controls: TOC<{
             href={{(currentURL)}}
             rel="noreferrer noopener"
             target="_blank"
-            class="px-2 py-1.5 text-xl leading-none text-white flex items-center justify-center select-none ring-inset hover:bg-[#9b2918] focus:ring-4 focus:outline-none disabled:opacity-30"
+            class="px-2 py-1.5 text-xl text-white flex items-center justify-center leading-none select-none ring-inset hover:bg-[#9b2918] focus:ring-4 focus:outline-none disabled:opacity-30"
           >
             <Icon @svg={{OpenInNew}} />
           </a>
