@@ -13,17 +13,18 @@
 
   /**
    * The panel is dark in both themes,
-   * so the nvp.ui tree and buttons in it get the dark colors.
+   * so the nvp.ui tree and buttons in it get the nvp.ui dark colors.
    */
-  --color-text: #cbced0;
+  --color-text: #ffffff;
   --color-primary: #e95678;
   --color-page-background: var(--code-bg);
-  --color-danger: #e95678;
+  --color-danger: #ee0055;
   --color-disable-mix: #000;
   --button-color: rgb(40, 40, 40);
   --button-edge-mix: 15%;
   --button-hover-color-mix: #000;
   --button-pressed-color-mix: #000;
+  --button-primary-shade: 30%;
   --inline-confirm-button-background: var(--code-bg);
   --inline-confirm-button-padding-x: 0.375rem;
   --file-tree-hover-background: #2e303e;
