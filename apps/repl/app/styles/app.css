@@ -17,20 +17,13 @@
 }
 
 /**
- * The nvp.ui components read these variables.
+ * The nvp.ui components use the Ember color for primary actions.
  *
  * The selector is stronger than the .theme-light and .theme-dark of nvp.ui,
  * so the order of the stylesheets does not matter.
  */
 :root :is(.theme-light, .theme-dark) {
-  --color-text: var(--limber-text);
-  --color-page-background: var(--limber-surface);
-  --header-background: var(--limber-surface);
-  --border-color: var(--limber-border);
-  --reason-background-color: var(--limber-surface-hover);
   --color-primary: var(--ember-brand);
-  --dialog-background: var(--limber-surface);
-  --dialog-border-color: var(--limber-border);
 }
 
 /**
@@ -121,3 +114,16 @@ pre.shiki {
 }
 
 
+
+/**
+ * Turns an icon while work is in progress.
+ */
+.limber__spin {
+  animation: limber-spin 1s linear infinite;
+}
+
+@keyframes limber-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

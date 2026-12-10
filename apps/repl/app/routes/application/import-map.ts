@@ -1,6 +1,5 @@
 import { cell } from 'ember-resources';
-
-import { ExternalLink } from '@nullvoxpopuli/limber-shared';
+import { ExternalLink } from 'nvp.ui/external-link';
 
 import type { ModuleMap } from 'ember-repl';
 
@@ -26,10 +25,17 @@ export const importMap: ModuleMap = {
   // Components from this app
   // Used in demos
   'limber-ui': () => import('limber-ui'),
-  '@nullvoxpopuli/limber-shared': () => import('@nullvoxpopuli/limber-shared'),
+  /**
+   * ExternalLink moved to nvp.ui, and old links still import it from here.
+   */
+  '@nullvoxpopuli/limber-shared': async () => ({
+    ...(await import('@nullvoxpopuli/limber-shared')),
+    ExternalLink,
+  }),
   'limber/components/header': () => import('#edit/header.gts'),
   'nvp.ui': () => import('nvp.ui'),
   'nvp.ui/menu': () => import('nvp.ui/menu'),
+  'nvp.ui/external-link': () => import('nvp.ui/external-link'),
   '@fortawesome/fontawesome-svg-core': () => import('@fortawesome/fontawesome-svg-core'),
 
   // non-ember libraries
@@ -108,7 +114,7 @@ defineWithWarning(
   {
     name: '<ExternalLink />',
     original: 'limber/components/external-link',
-    replacement: '@nullvoxpopuli/limber-shared',
+    replacement: 'nvp.ui/external-link',
   }
 );
 defineWithWarning(

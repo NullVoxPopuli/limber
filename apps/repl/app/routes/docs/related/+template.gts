@@ -1,4 +1,4 @@
-import { ExternalLink } from '@nullvoxpopuli/limber-shared';
+import { ExternalLink } from 'nvp.ui/external-link';
 
 <template>
   <aside></aside>

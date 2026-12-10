@@ -2,10 +2,10 @@ import Component from '@glimmer/component';
 import { cached } from '@glimmer/tracking';
 import { service } from '@ember/service';
 
-import FaIcon from '@fortawesome/ember-fontawesome/components/fa-icon';
-import { faCaretDown } from '@fortawesome/free-solid-svg-icons';
+import ArrowDropDown from '@material-symbols/svg-600/outlined/arrow_drop_down.svg';
 import { Menu } from 'nvp.ui/menu';
 
+import { Icon } from '#components/icon.gts';
 import { formatQPFrom, infoFor } from '#languages';
 
 import { snippetForFormat } from 'limber/snippets';
@@ -108,7 +108,7 @@ export class FormatMenu extends Component<{ Element: HTMLButtonElement }> {
         {{else}}
           <span>Select</span>
         {{/if}}
-        <FaIcon @icon={{faCaretDown}} class="menu-icon" />
+        <Icon @svg={{ArrowDropDown}} class="menu-icon" />
       </m.Trigger>
 
       <m.Content as |Items|>

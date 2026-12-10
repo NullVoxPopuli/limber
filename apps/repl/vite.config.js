@@ -108,7 +108,6 @@ export default defineConfig({
       // Theme and Syntax
       '@codemirror/language',
       '@codemirror/view',
-      '@fortawesome/ember-fontawesome/components/fa-icon',
       // REPL + Editor
       // These are all await imports for production, but for dev, we're impatient
       'ember-repl > codemirror',

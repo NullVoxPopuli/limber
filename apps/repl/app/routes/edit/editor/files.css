@@ -20,8 +20,10 @@
   --color-page-background: var(--code-bg);
   --color-danger: #e95678;
   --color-disable-mix: #000;
-  --button-color: #44465a;
-  --button-pressed-color-mix: #fff;
+  --button-color: rgb(40, 40, 40);
+  --button-edge-mix: 15%;
+  --button-hover-color-mix: #000;
+  --button-pressed-color-mix: #000;
   --inline-confirm-button-background: var(--code-bg);
   --inline-confirm-button-padding-x: 0.375rem;
   --file-tree-hover-background: #2e303e;

@@ -6,11 +6,14 @@ import { cached } from '@glimmer/tracking';
 import { trackedArray, trackedSet } from '@ember/reactive/collections';
 import { service } from '@ember/service';
 
-import FaIcon from '@fortawesome/ember-fontawesome/components/fa-icon';
-import { faBoxOpen, faTrash, faXmark } from '@fortawesome/free-solid-svg-icons';
+import Close from '@material-symbols/svg-600/outlined/close.svg';
+import Delete from '@material-symbols/svg-600/outlined/delete.svg';
+import Package2 from '@material-symbols/svg-600/outlined/package_2.svg';
 import { Drawer } from 'ember-primitives/components/drawer';
 import { Button } from 'nvp.ui/button';
 import { ExternalLink } from 'nvp.ui/external-link';
+
+import { Icon } from '#components/icon.gts';
 
 import { bundledVersion, serializeDeps, type Versions } from 'limber/utils/dependencies';
 
@@ -27,7 +30,7 @@ export const Dependencies = <template>
       {{d.focusOnClose}}
     >
       <span class="limber__header__label">Dependencies</span>
-      <FaIcon @icon={{faBoxOpen}} />
+      <Icon @svg={{Package2}} />
     </Button>
 
     <d.Drawer class="dependencies-drawer" aria-label="Dependencies">
@@ -72,7 +75,7 @@ class DependenciesBody extends Component<{ onClose: () => void }> {
   <template>
     <header><h2>package.json</h2>
       <Button @variant="bare" @onClick={{@onClose}} aria-label="close the dependencies drawer">
-        <FaIcon @icon={{faXmark}} />
+        <Icon @svg={{Close}} />
       </Button>
     </header>
     <DependenciesForm @loaded={{this.loaded}} @onClose={{@onClose}} />
@@ -133,7 +136,7 @@ class DependenciesForm extends Component<{ loaded: Loaded; onClose: () => void }
                   data-test-remove-dependency
                   {{on "click" (fn this.remove row)}}
                 >
-                  <FaIcon @icon={{faTrash}} />
+                  <Icon @svg={{Delete}} />
                 </button>
               </div>
             {{/each}}

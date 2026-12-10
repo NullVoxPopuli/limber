@@ -3,11 +3,11 @@ import { action } from '@ember/object';
 import { service } from '@ember/service';
 import { waitFor } from '@ember/test-waiters';
 
-import FaIcon from '@fortawesome/ember-fontawesome/components/fa-icon';
-import { faAngleRight } from '@fortawesome/free-solid-svg-icons';
+import ArrowDropDown from '@material-symbols/svg-600/outlined/arrow_drop_down.svg';
 import { Menu } from 'nvp.ui/menu';
 
 import { infoFor } from '#app/languages.gts';
+import { Icon } from '#components/icon.gts';
 
 import { ALL, type DemoEntry, getFromLabel } from 'limber/snippets';
 
@@ -31,7 +31,7 @@ export class DemoSelect extends Component {
       <m.Trigger data-test-demo-select class="demo-select__trigger">
         <span class="md:inline-block hidden">Select demo</span>
         <span class="md:hidden inline-block">Demo</span>
-        <FaIcon @icon={{faAngleRight}} class="demo-select__icon min-w-3" />
+        <Icon @svg={{ArrowDropDown}} class="demo-select__icon" />
       </m.Trigger>
 
       <m.Content as |Items|>
@@ -61,7 +61,7 @@ export class DemoSelect extends Component {
         transition: 0.25s all;
       }
       [aria-expanded="true"] > .demo-select__icon {
-        transform: rotate(-90deg);
+        transform: rotate(180deg);
       }
     </style>
   </template>

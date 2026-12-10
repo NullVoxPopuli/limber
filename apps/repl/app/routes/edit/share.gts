@@ -4,11 +4,12 @@ import Component from '@glimmer/component';
 import { tracked } from '@glimmer/tracking';
 import { service } from '@ember/service';
 
-import FaIcon from '@fortawesome/ember-fontawesome/components/fa-icon';
-import { faShareFromSquare } from '@fortawesome/free-solid-svg-icons';
+import ShareIcon from '@material-symbols/svg-600/outlined/share.svg';
 import { Button } from 'nvp.ui/button';
 import { Dialog } from 'nvp.ui/dialog';
 import { KeyCombo } from 'nvp.ui/keys';
+
+import { Icon } from '#components/icon.gts';
 
 import { shortenUrl } from 'limber/utils/editor-text';
 
@@ -23,7 +24,7 @@ export const Share = <template>
   <Dialog as |d|>
     <Button @onClick={{d.open}} data-share-button aria-label="Share" {{d.focusOnClose}}>
       <span class="limber__header__label">Share</span>
-      <FaIcon @icon={{faShareFromSquare}} />
+      <Icon @svg={{ShareIcon}} />
     </Button>
 
     <d.Dialog @title="Share" @closeLabel="Close the share dialog" class="limber__share">

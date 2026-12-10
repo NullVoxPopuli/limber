@@ -1,6 +1,7 @@
-import FaIcon from '@fortawesome/ember-fontawesome/components/fa-icon';
-import { faGithub } from '@fortawesome/free-brands-svg-icons';
 import { ExternalLink } from 'nvp.ui/external-link';
+
+import GitHub from '../icons/github.svg';
+import { Icon } from './icon.gts';
 
 export const Footer = <template>
   <footer class="p-2 shadow grid w-full border-t">
@@ -11,7 +12,7 @@ export const Footer = <template>
       >
         <span class="sm:inline hidden">GitHub</span>
         <span class="sm:hidden">
-          <FaIcon @icon={{faGithub}} />
+          <Icon @svg={{GitHub}} />
           <span class="sr-only">GitHub</span>
         </span>
       </ExternalLink>

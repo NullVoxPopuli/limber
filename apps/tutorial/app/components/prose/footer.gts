@@ -1,10 +1,10 @@
-import FaIcon from '@fortawesome/ember-fontawesome/components/fa-icon';
-import { faAngleRight } from '@fortawesome/free-solid-svg-icons';
+import ChevronRight from '@material-symbols/svg-600/outlined/chevron_right.svg';
 import { service } from 'ember-primitives/helpers/service';
 import { ExternalLink } from 'nvp.ui/external-link';
 
 import { Link } from '@nullvoxpopuli/limber-shared';
 
+import { Icon } from '../icon.gts';
 import { ShowMe } from './show-me.gts';
 import { UnShowMe } from './un-show-me.gts';
 
@@ -33,7 +33,7 @@ export const FooterContent = <template>
           @isDisabled={{not docs.selected.next}}
         >
           <span>Next</span>
-          <FaIcon @icon={{faAngleRight}} />
+          <Icon @svg={{ChevronRight}} />
         </Link>
       </div>
 

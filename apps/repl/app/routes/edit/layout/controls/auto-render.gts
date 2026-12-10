@@ -1,8 +1,11 @@
 import Component from '@glimmer/component';
 import { service } from '@ember/service';
 
-import FaIcon from '@fortawesome/ember-fontawesome/components/fa-icon';
-import { faForwardStep, faPause, faPlay } from '@fortawesome/free-solid-svg-icons';
+import Pause from '@material-symbols/svg-600/outlined/pause.svg';
+import PlayArrow from '@material-symbols/svg-600/outlined/play_arrow.svg';
+import SkipNext from '@material-symbols/svg-600/outlined/skip_next.svg';
+
+import { Icon } from '#components/icon.gts';
 
 import { Button } from './button.gts';
 
@@ -32,14 +35,14 @@ export class AutoRender extends Component {
       {{on "click" this.toggle}}
     >
       {{#if this.editor.autoRender}}
-        <FaIcon @icon={{faPause}} />
+        <Icon @svg={{Pause}} />
       {{else}}
-        <FaIcon @icon={{faPlay}} />
+        <Icon @svg={{PlayArrow}} />
       {{/if}}
     </Button>
     {{#unless this.editor.autoRender}}
       <Button title="Render" data-test-render {{on "click" this.editor.render}}>
-        <FaIcon @icon={{faForwardStep}} />
+        <Icon @svg={{SkipNext}} />
       </Button>
     {{/unless}}
   </template>

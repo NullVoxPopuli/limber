@@ -10,8 +10,10 @@
     margin: 0;
     color: var(--ember-brand);
 
-    svg {
-      margin-block: -0.5rem -0.75rem;
+    .limber__header__logo {
+      width: auto;
+      height: 1.75rem;
+      aspect-ratio: 519 / 201;
     }
   }
 

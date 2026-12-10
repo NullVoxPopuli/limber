@@ -1,6 +1,6 @@
-import { REPL } from 'limber-ui';
+import { ExternalLink } from 'nvp.ui/external-link';
 
-import { ExternalLink } from '@nullvoxpopuli/limber-shared';
+import { REPL } from 'limber-ui';
 
 import { Example, Live, Option, Refresh } from '../support/api.gts';
 import { H2, Highlighted } from '../support/code.gts';
