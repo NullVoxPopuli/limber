@@ -1,7 +1,7 @@
 import type { TOC } from '@ember/component/template-only';
 
 export const buttonClasses = `
-  block select-none py-2 px-3 text-white text-xs
+  flex items-center justify-center select-none py-1.5 px-2 text-white text-xl leading-none
   hover:bg-[#9b2918]
   focus:ring-4 ring-inset focus:outline-none
   disabled:opacity-30
