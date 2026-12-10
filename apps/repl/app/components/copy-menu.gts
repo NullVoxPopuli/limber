@@ -24,7 +24,8 @@ export default class CopyMenu extends Component {
 
   <template>
     {{! The wrapper places the menu. On the trigger, nvp.ui sets the position. }}
-    <div class="right-4 top-3 absolute z-10" data-test-copy-menu>
+    {{! The menu is in the rendered markdown, and not-prose keeps the prose styles off the menu. }}
+    <div class="not-prose right-4 top-3 absolute z-10" data-test-copy-menu>
       <Menu @placement="bottom-end" as |m|>
         <m.Trigger aria-label="Copy">
           <Icon @svg={{ContentCopy}} />
