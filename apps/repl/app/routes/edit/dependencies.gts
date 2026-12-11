@@ -152,8 +152,8 @@ class DependenciesForm extends Component<{ loaded: Loaded; onClose: () => void }
       </main>
 
       <footer>
-        <button type="button" class="cancel" {{on "click" @onClose}}>Cancel</button>
-        <button type="submit" data-test-apply-dependencies>Apply</button>
+        <Button @onClick={{@onClose}}>Cancel</Button>
+        <Button @variant="primary" type="submit" data-test-apply-dependencies>Apply</Button>
       </footer>
     </form>
   </template>
