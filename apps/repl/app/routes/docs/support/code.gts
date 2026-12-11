@@ -38,7 +38,12 @@ export const Highlighted: TOC<{
   Element: HTMLDivElement;
   Args: { code: string; format: string };
 }> = <template>
-  <div data-format={{@format}} {{highlighted @code}} ...attributes>{{plainCode @code}}</div>
+  <div
+    class="limber__highlighted"
+    data-format={{@format}}
+    {{highlighted @code}}
+    ...attributes
+  >{{plainCode @code}}</div>
 </template>;
 
 export const CodeBlock: TOC<{ Args: { code: string } }> = <template>
