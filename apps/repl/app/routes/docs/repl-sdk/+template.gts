@@ -1,6 +1,5 @@
+import { ExternalLink } from 'nvp.ui/external-link';
 import { Tabs } from 'nvp.ui/tabs';
-
-import { ExternalLink } from '@nullvoxpopuli/limber-shared';
 
 import { H2, H3, H4, Highlighted } from '../support/code.gts';
 import { formats } from './formats.gts';

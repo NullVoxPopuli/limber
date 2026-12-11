@@ -2,11 +2,13 @@ import Component from '@glimmer/component';
 import { tracked } from '@glimmer/tracking';
 import { service } from '@ember/service';
 
-import FaIcon from '@fortawesome/ember-fontawesome/components/fa-icon';
-import { faSpinner, faWandMagicSparkles } from '@fortawesome/free-solid-svg-icons';
+import WandStars from '@material-symbols/svg-600/outlined/wand_stars.svg';
 import { getCompiler } from 'ember-repl';
+import { Spinner } from 'nvp.ui/spinner';
 import { getPromiseState } from 'reactiveweb/get-promise-state';
 import { errorMessage } from 'repl-sdk';
+
+import { Icon } from '#components/icon.gts';
 
 import { Button } from './button.gts';
 import { canFormat, formatDocument } from './formatting.ts';
@@ -67,9 +69,9 @@ export class FormatDocument extends Component {
         {{on "click" this.format}}
       >
         {{#if this.isFormatting}}
-          <FaIcon @icon={{faSpinner}} @spin={{true}} />
+          <Spinner aria-label="Formatting" class="limber__format-spinner" />
         {{else}}
-          <FaIcon @icon={{faWandMagicSparkles}} />
+          <Icon @svg={{WandStars}} />
         {{/if}}
       </Button>
     {{/if}}

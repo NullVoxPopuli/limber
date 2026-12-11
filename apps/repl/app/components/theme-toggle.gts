@@ -1,7 +1,9 @@
-import FaIcon from '@fortawesome/ember-fontawesome/components/fa-icon';
-import { faMoon, faSun } from '@fortawesome/free-solid-svg-icons';
+import DarkMode from '@material-symbols/svg-600/outlined/dark_mode-fill.svg';
+import LightMode from '@material-symbols/svg-600/outlined/light_mode-fill.svg';
 import { colorScheme } from 'ember-primitives/color-scheme';
 import { Switch } from 'ember-primitives/components/switch';
+
+import { Icon } from './icon.gts';
 
 import type { TOC } from '@ember/component/template-only';
 
@@ -19,7 +21,7 @@ export const ThemeToggle: TOC<{ Element: HTMLDivElement }> = <template>
     <s.Control name="color-scheme" data-test-theme-toggle />
     <s.Label title="Toggle dark mode">
       <span class="sr-only">Dark mode</span>
-      <FaIcon @icon={{if (isDark) faMoon faSun}} />
+      <Icon @svg={{if (isDark) DarkMode LightMode}} />
     </s.Label>
   </Switch>
 

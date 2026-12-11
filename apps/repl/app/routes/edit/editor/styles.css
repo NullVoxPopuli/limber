@@ -1,25 +1,37 @@
 .limber__editor-with-files {
-  --limber-files-width: calc(11rem + 38px);
-
   position: relative;
-  display: flex;
   min-height: 0;
-  height: 100%;
 
-  .limber__editor {
-    flex-grow: 1;
-    min-width: 0;
+  /**
+   * The group sets each panel's flex-grow to a fraction of 1,
+   * so the editor needs !important to take the whole width alone.
+   */
+  &:not([data-files-open]) {
+    :is(.limber__files__handle, .limber__files-panel) {
+      display: none;
+    }
+
+    .limber__editor {
+      flex: 1 1 0px !important;
+    }
+  }
+}
+
+/**
+ * A 1px line that is easy to grab: the hit area is wider than the line.
+ */
+.limber__files__handle.ember-primitives__resizable__handle {
+  width: 1px;
+  background: #2e303e;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0 -4px;
   }
 
-  /* The file list floats over the editor, so the editor and its scrollbar keep their place. */
-  &[data-files-open="true"] {
-    .cm-content {
-      padding-right: var(--limber-files-width);
-    }
-
-    .limber__editor__tab-help {
-      right: calc(var(--limber-files-width) + var(--limber-scrollbar-width));
-    }
+  &:hover {
+    background: var(--ember-brand);
   }
 }
 
@@ -37,6 +49,14 @@
     font-size: 0.75rem;
     padding: 0.125rem 1rem;
     text-shadow: 0 1px 2px black;
+
+    /**
+     * The editor is dark in both themes,
+     * so the keys take the dark colors.
+     */
+    --color-text: white;
+    --color-page-background: var(--code-bg);
+
     kbd {
       text-shadow: none;
     }
@@ -107,8 +127,10 @@
     /* .cm-content and .cm-line */
     padding: 4px 2px 4px 6px;
     border-radius: 0;
-    font-family: 'Source Code Pro', ui-monospace, monospace, sans-serif;
-    font-feature-settings: "liga" 0, "calt" 0;
+    font-family: "Source Code Pro", ui-monospace, monospace, sans-serif;
+    font-feature-settings:
+      "liga" 0,
+      "calt" 0;
     letter-spacing: 0;
     tab-size: 4;
     /* .cm-lineWrapping */
@@ -127,16 +149,17 @@
   inset: 0;
   text-align: center;
   color: white;
-  background: rgba(0,0,0,0.5);
+  background: rgba(0, 0, 0, 0.5);
   font-weight: bold;
   cursor: pointer;
   border: none;
-  &:hover, &:focus-visible {
-    background: rgba(0,0,0,0.35);
+  &:hover,
+  &:focus-visible {
+    background: rgba(0, 0, 0, 0.35);
   }
 }
 
-@media (pointer:coarse) {
+@media (pointer: coarse) {
   .limber__editor .limber__editor__tab-help {
     /**
      * Touch devices don't usually use keyboards
@@ -144,4 +167,3 @@
     display: none !important;
   }
 }
-

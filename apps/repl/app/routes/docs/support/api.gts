@@ -1,7 +1,12 @@
 import Component from '@glimmer/component';
 import { trackedObject } from '@ember/reactive/collections';
 
+import Bolt from '@material-symbols/svg-600/outlined/bolt.svg';
+import Refresh from '@material-symbols/svg-600/outlined/refresh.svg';
 import { Form } from 'ember-primitives/components/form';
+import { Badge } from 'nvp.ui/badge';
+
+import { Icon } from '#components/icon.gts';
 
 import { REPL } from 'limber-ui';
 
@@ -10,10 +15,16 @@ import { Highlighted } from './code.gts';
 import type { TOC } from '@ember/component/template-only';
 
 export const Live = <template>
-  <span class="tag-label" aria-label="live" style="display: inline-block">⚡ live</span>
+  <Badge @variant="primary">
+    <:start><Icon @svg={{Bolt}} /></:start>
+    <:default>live</:default>
+  </Badge>
 </template>;
-export const Refresh = <template>
-  <span class="tag-label" aria-label="Refresh" style="display: inline-block">🔃 reload</span>
+export const Reload = <template>
+  <Badge>
+    <:start><Icon @svg={{Refresh}} /></:start>
+    <:default>reload</:default>
+  </Badge>
 </template>;
 
 export const Option: TOC<{
@@ -26,7 +37,7 @@ export const Option: TOC<{
   Blocks: { default: [] };
 }> = <template>
   <div class="limber__docs__option">
-    <h3>{{@name}} {{#if @live}}<Live />{{else}}<Refresh />{{/if}}</h3>
+    <h3>{{@name}} {{#if @live}}<Live />{{else}}<Reload />{{/if}}</h3>
 
     <pre><code>{{@type}}</code></pre>
 

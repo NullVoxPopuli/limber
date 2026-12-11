@@ -3,11 +3,9 @@ import { action } from '@ember/object';
 import { service } from '@ember/service';
 import { waitFor } from '@ember/test-waiters';
 
-import FaIcon from '@fortawesome/ember-fontawesome/components/fa-icon';
-import { faAngleRight, faAngleUp } from '@fortawesome/free-solid-svg-icons';
+import { Menu } from 'nvp.ui/menu';
 
 import { infoFor } from '#app/languages.gts';
-import Menu from '#components/menu.gts';
 
 import { ALL, type DemoEntry, getFromLabel } from 'limber/snippets';
 
@@ -27,42 +25,23 @@ export class DemoSelect extends Component {
   }
 
   <template>
-    <Menu>
-      <:trigger as |t|>
-        <t.Default data-test-demo-select as |menu|>
-          <span class="gap-2 grid grid-flow-col items-center whitespace-nowrap">
-            <span class="md:inline-block hidden">Select demo</span>
-            <span class="md:hidden inline-block">Demo</span>
+    <Menu as |m|>
+      <m.Trigger data-test-demo-select>
+        <span class="md:inline-block hidden">Select demo</span>
+        <span class="md:hidden inline-block">Demo</span>
+      </m.Trigger>
 
-            {{#if menu.isOpen}}
-              <FaIcon @icon={{faAngleUp}} class="min-w-3" />
-            {{else}}
-              <FaIcon @icon={{faAngleRight}} class="min-w-3" />
-            {{/if}}
-          </span>
-        </t.Default>
-      </:trigger>
-
-      <:options as |Item|>
+      <m.Content as |Items|>
         {{#each ALL as |demo|}}
-          <Item {{on "click" (fn this.select demo)}} data-test-demo>
-            <div class="menu-item-with-icon">
-              {{#let (infoFor demo.format) as |info|}}
-                <info.icon />
-              {{/let}}
-              <span>{{demo.label}}</span>
-            </div>
-          </Item>
+          <Items.Item @onSelect={{fn this.select demo}} data-test-demo>
+            {{#let (infoFor demo.format) as |info|}}
+              <info.icon />
+            {{/let}}
+            <span>{{demo.label}}</span>
+          </Items.Item>
         {{/each}}
-      </:options>
+      </m.Content>
     </Menu>
-    <style>
-      .menu-item-with-icon {
-        display: flex;
-        gap: 0.75rem;
-        align-items: center;
-      }
-    </style>
   </template>
 }
 

@@ -1,21 +1,20 @@
 import { concat } from '@ember/helper';
 import { htmlSafe } from '@ember/template';
 
-import FaIcon from '@fortawesome/ember-fontawesome/components/fa-icon';
-import {
-  faCircle,
-  faCircleNotch,
-  faColumns,
-  faExternalLinkAlt,
-  faFolderOpen,
-  faFolderTree,
-  faRotate,
-  faWindowMaximize,
-  faWindowMinimize,
-} from '@fortawesome/free-solid-svg-icons';
+import AccountTree from '@material-symbols/svg-600/outlined/account_tree.svg';
+import CropSquare from '@material-symbols/svg-600/outlined/crop_square.svg';
+import FolderOpen from '@material-symbols/svg-600/outlined/folder_open.svg';
+import OpenInNew from '@material-symbols/svg-600/outlined/open_in_new.svg';
+import RadioButtonChecked from '@material-symbols/svg-600/outlined/radio_button_checked.svg';
+import RadioButtonUnchecked from '@material-symbols/svg-600/outlined/radio_button_unchecked.svg';
+import Remove from '@material-symbols/svg-600/outlined/remove.svg';
+import Rotate90DegreesCw from '@material-symbols/svg-600/outlined/rotate_90_degrees_cw.svg';
+import ViewColumn from '@material-symbols/svg-600/outlined/view_column.svg';
 import { service } from 'ember-primitives/helpers/service';
 import { inIframe } from 'ember-primitives/iframe';
 import { castToBoolean, qp, withQP } from 'ember-primitives/qp';
+
+import { Icon } from '#components/icon.gts';
 
 import { AutoRender } from './auto-render.gts';
 import { Button } from './button.gts';
@@ -57,9 +56,9 @@ export const Controls: TOC<{
           {{on "click" (fn @send "MAXIMIZE")}}
         >
           {{#if @isMaximized}}
-            <FaIcon @icon={{faColumns}} />
+            <Icon @svg={{ViewColumn}} />
           {{else}}
-            <FaIcon @icon={{faWindowMaximize}} @prefix="far" />
+            <Icon @svg={{CropSquare}} />
           {{/if}}
         </Button>
         <Button
@@ -67,9 +66,9 @@ export const Controls: TOC<{
           {{on "click" (fn @send "MINIMIZE")}}
         >
           {{#if @isMinimized}}
-            <FaIcon @icon={{faColumns}} />
+            <Icon @svg={{ViewColumn}} />
           {{else}}
-            <FaIcon @icon={{faWindowMinimize}} @prefix="far" />
+            <Icon @svg={{Remove}} />
           {{/if}}
         </Button>
         <Button
@@ -78,7 +77,7 @@ export const Controls: TOC<{
           data-test-files-toggle
           {{on "click" editor.toggleFiles}}
         >
-          <FaIcon @icon={{if editor.filesOpen faFolderOpen faFolderTree}} />
+          <Icon @svg={{if editor.filesOpen FolderOpen AccountTree}} />
         </Button>
         <FormatDocument />
         <AutoRender />
@@ -87,7 +86,7 @@ export const Controls: TOC<{
           disabled={{or @isMaximized @isMinimized}}
           {{on "click" (fn @send "ROTATE")}}
         >
-          <FaIcon @icon={{faRotate}} />
+          <Icon @svg={{Rotate90DegreesCw}} />
         </Button>
         {{! The frame has no shadowdom query param. }}
         {{#unless editor.rendersInFrame}}
@@ -95,12 +94,12 @@ export const Controls: TOC<{
             <a
               title="Toggle Shadow DOM wrapper (currently: {{if shadow 'on' 'off'}})"
               href={{withQP "shadowdom" (if shadow "off" "on")}}
-              class="px-3 py-2 text-xs text-white flex items-center select-none ring-inset hover:bg-[#9b2918] focus:ring-4 focus:outline-none disabled:opacity-30"
+              class="px-2 py-1.5 text-xl text-white flex items-center justify-center leading-none select-none ring-inset hover:bg-[#9b2918] focus:ring-4 focus:outline-none disabled:opacity-30"
             >
               {{#if shadow}}
-                <FaIcon @icon={{faCircleNotch}} />
+                <Icon @svg={{RadioButtonChecked}} />
               {{else}}
-                <FaIcon @icon={{faCircle}} />
+                <Icon @svg={{RadioButtonUnchecked}} />
               {{/if}}
             </a>
           {{/let}}
@@ -112,9 +111,9 @@ export const Controls: TOC<{
             href={{(currentURL)}}
             rel="noreferrer noopener"
             target="_blank"
-            class="px-3 py-2 text-xs text-white flex items-center select-none ring-inset hover:bg-[#9b2918] focus:ring-4 focus:outline-none disabled:opacity-30"
+            class="px-2 py-1.5 text-xl text-white flex items-center justify-center leading-none select-none ring-inset hover:bg-[#9b2918] focus:ring-4 focus:outline-none disabled:opacity-30"
           >
-            <FaIcon @icon={{faExternalLinkAlt}} />
+            <Icon @svg={{OpenInNew}} />
           </a>
         {{/if}}
       </div>

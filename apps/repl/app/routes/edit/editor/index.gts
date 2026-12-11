@@ -6,7 +6,8 @@ import { concat } from '@ember/helper';
 import { service } from '@ember/service';
 import { htmlSafe } from '@ember/template';
 
-import { Key } from 'ember-primitives/components/keys';
+import { Resizable, ResizableHandle as Handle, ResizablePanel as Panel } from 'ember-primitives';
+import { Key } from 'nvp.ui/keys';
 
 import { codemirror } from './code-mirror.ts';
 import { Files } from './files.gts';
@@ -29,22 +30,32 @@ export class Editor extends Component {
   };
 
   <template>
-    <div
+    <Resizable
       class="limber__editor-with-files"
-      data-files-open={{if this.editor.filesOpen "true"}}
+      data-files-open={{this.editor.filesOpen}}
+      @onLayoutChange={{this.editor.persistFilesSize}}
       style={{htmlSafe (concat "--limber-scrollbar-width: " this.editor.scrollbarWidth "px;")}}
     >
-      <div class="limber__editor overflow-hidden overflow-y-auto">
+      <Panel class="limber__editor overflow-hidden overflow-y-auto">
         <div class="limber__editor__tab-help">press <Key>esc</Key> to <Key>tab</Key> out</div>
         <div
           class="limber__editor__codemirror"
           {{codemirror defer=true onStateChange=this.handleStateChange}}
         >{{this.editor.text}}</div>
-      </div>
-      {{#if this.editor.filesOpen}}
-        <Files />
-      {{/if}}
-    </div>
+      </Panel>
+      {{! The panel stays in the group while closed, so the group keeps its size. }}
+      <Handle class="limber__files__handle" aria-label="Resize the file list" />
+      <Panel
+        class="limber__files-panel"
+        @size={{this.editor.filesSize}}
+        @minSize={{20}}
+        @maxSize={{70}}
+      >
+        {{#if this.editor.filesOpen}}
+          <Files />
+        {{/if}}
+      </Panel>
+    </Resizable>
 
     {{#unless this.isDone}}
       <div class="limber__editor__pending syntax-dark">

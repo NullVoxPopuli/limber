@@ -1,8 +1,8 @@
+import { ExternalLink } from 'nvp.ui/external-link';
+
 import { REPL } from 'limber-ui';
 
-import { ExternalLink } from '@nullvoxpopuli/limber-shared';
-
-import { Example, Live, Option, Refresh } from '../support/api.gts';
+import { Example, Live, Option, Reload } from '../support/api.gts';
 import { H2, Highlighted } from '../support/code.gts';
 
 const hello = `<template>
@@ -73,7 +73,9 @@ const EXAMPLES = {
 
     <H2 @id="install">Install</H2>
 
-    With your favorite package manager
+    <p>
+      With your favorite package manager
+    </p>
 
     <Highlighted @format="bash" @code="npm add limber-ui" />
     <Highlighted @format="bash" @code="pnpm add limber-ui" />
@@ -90,7 +92,7 @@ const EXAMPLES = {
         <dt><Live /></dt>
         <dd>changes to this argument will update the REPL (or its container) without a full refresh
           of the iframe</dd>
-        <dt><Refresh /></dt>
+        <dt><Reload /></dt>
         <dd>changes to this argument will cause the REPL to fully reload</dd>
       </dl>
 
@@ -98,7 +100,7 @@ const EXAMPLES = {
         These (both
         <Live />
         and
-        <Refresh />) are inverses of each other.
+        <Reload />) are inverses of each other.
       </p>
 
       <Option @name="@code" @type="string" @live={{true}}>

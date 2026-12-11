@@ -1,22 +1,15 @@
-import FaIcon from '@fortawesome/ember-fontawesome/components/fa-icon';
-import { faGithub } from '@fortawesome/free-brands-svg-icons';
-
-import { ExternalLink } from '@nullvoxpopuli/limber-shared';
+import { ExternalLink } from 'nvp.ui/external-link';
+import { GitHubLogo } from 'nvp.ui/github-logo';
 
 export const Footer = <template>
   <footer class="p-2 shadow grid w-full border-t">
     <nav class="gap-4 mx-auto flex">
       <ExternalLink href="https://github.com/nullvoxpopuli/limber">
-        <:custom as |DefaultContent|>
-          <span class="sm:block hidden">
-            <DefaultContent>
-              GitHub
-            </DefaultContent>
-          </span>
-          <span class="px-2 sm:hidden block">
-            <FaIcon @icon={{faGithub}} />
-          </span>
-        </:custom>
+        <span class="sm:inline hidden">GitHub</span>
+        <span class="sm:hidden">
+          <GitHubLogo />
+          <span class="sr-only">GitHub</span>
+        </span>
       </ExternalLink>
       <ExternalLink href="https://guides.emberjs.com/">
         Guides

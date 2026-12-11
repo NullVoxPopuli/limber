@@ -1,3 +1,4 @@
+import svgJar from '@svg-jar/plugin/vite';
 import { docs } from 'kolay/vite';
 import { defineConfig } from 'vite';
 
@@ -37,5 +38,6 @@ export default defineConfig((
   plugins: [
     docs('docs', { src: import.meta.resolve('./public/docs') }),
     ember(),
+    svgJar({ target: 'ember' }),
   ],
 }));

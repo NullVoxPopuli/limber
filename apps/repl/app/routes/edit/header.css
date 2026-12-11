@@ -1,0 +1,62 @@
+/**
+ * Colors come from the nvp.ui theme, so the header follows the theme toggle.
+ */
+.limber__header {
+  min-height: 3rem;
+  padding-block: 0.25rem;
+
+  h1 {
+    display: flex;
+    margin: 0;
+
+    .limber__header__logo {
+      height: 1.75rem;
+    }
+  }
+
+  nav {
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  /**
+   * The header links read as navigation, so they have no underline.
+   */
+  .nvp__external-link {
+    text-decoration-line: none;
+  }
+
+  .limber__header__icon {
+    display: none;
+  }
+}
+
+/**
+ * Small screens show icons in place of the link text.
+ */
+@media (max-width: 767px) {
+  .limber__header {
+    padding-inline: 0.25rem;
+
+    h1 {
+      display: none;
+    }
+
+    .limber__header__label {
+      display: none;
+    }
+
+    .limber__header__icon {
+      display: inline;
+    }
+  }
+}
+
+/**
+ * The narrowest screens have no room for the links.
+ */
+@media (max-width: 639px) {
+  .limber__header nav {
+    display: none;
+  }
+}

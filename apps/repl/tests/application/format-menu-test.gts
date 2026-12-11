@@ -24,7 +24,9 @@ module('Editor > Format menu', function (hooks) {
   async function choose(name: string, format = name.toLowerCase()) {
     await click('[title="Change document language"]');
 
-    const item = findAll('.menu-item').find((element) => element.textContent?.trim() === name);
+    const item = findAll('[role="menuitem"]').find(
+      (element) => element.textContent?.trim() === name
+    );
 
     if (!item) throw new Error(`No menu item named ${name}`);
 

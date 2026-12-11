@@ -4,87 +4,71 @@ import Component from '@glimmer/component';
 import { tracked } from '@glimmer/tracking';
 import { service } from '@ember/service';
 
-import FaIcon from '@fortawesome/ember-fontawesome/components/fa-icon';
-import { faShareFromSquare, faXmark } from '@fortawesome/free-solid-svg-icons';
-import { focusTrap } from 'ember-focus-trap';
-import { Modal } from 'ember-primitives/components/dialog';
-import { KeyCombo } from 'ember-primitives/components/keys';
+import Lightbulb from '@material-symbols/svg-600/outlined/lightbulb.svg';
+import ShareIcon from '@material-symbols/svg-600/outlined/share.svg';
+import { Button } from 'nvp.ui/button';
+import { Dialog } from 'nvp.ui/dialog';
+import { KeyCombo } from 'nvp.ui/keys';
+
+import { Icon } from '#components/icon.gts';
 
 import { shortenUrl } from 'limber/utils/editor-text';
 
-import { FlatButton } from '@nullvoxpopuli/limber-shared';
-
-import { SaveBanner, SHOW_TIME } from './save.gts';
+import { CopiedBanner, CopiedMessage } from './save.gts';
 
 import type { TOC } from '@ember/component/template-only';
 import type RouterService from '@ember/routing/router-service';
 
-const isShowing = tracked(false);
+const copied = new CopiedMessage();
 
 export const Share = <template>
-  <Modal as |m|>
-    <button
-      data-share-button
-      type="button"
-      aria-label="Share"
-      {{on "click" m.open}}
-      {{m.focusOnClose}}
-    >
-      <span class="sm:inline-flex hidden">Share</span>
-      <FaIcon @icon={{faShareFromSquare}} />
-    </button>
+  <Dialog as |d|>
+    <Button @onClick={{d.open}} data-share-button aria-label="Share" {{d.focusOnClose}}>
+      <span class="limber__header__label">Share</span>
+      <Icon @svg={{ShareIcon}} />
+    </Button>
 
-    <m.Dialog class="preem" inert={{not m.isOpen}} {{focusTrap isActive=m.isOpen}}>
-      <SaveBanner @isShowing={{isShowing.value}} />
+    <d.Dialog @title="Share" @closeLabel="Close the share dialog" class="limber__share">
+      <:default>
+        {{#if d.isOpen}}
+          <ShareForm />
 
-      {{#if m.isOpen}}
-        <div class="modal-facade">
-          <ShareModal @onCancel={{m.close}} />
-        </div>
-      {{/if}}
-    </m.Dialog>
-  </Modal>
+          {{!
+            The banner joins the top layer when it renders.
+            It renders after the dialog opens, so it shows above the dialog.
+          }}
+          <CopiedBanner @message={{copied}} />
+        {{/if}}
+      </:default>
+
+      <:footer as |f|>
+        <Button @onClick={{f.close}}>Close</Button>
+      </:footer>
+    </d.Dialog>
+  </Dialog>
 </template>;
 
-class ShareModal extends Component<{ onCancel: () => void }> {
+class ShareForm extends Component {
   <template>
-    <header><h2>Share</h2>
-      <FlatButton {{on "click" @onCancel}} aria-label="close this share modal">
-        <FaIcon @size="xs" @icon={{faXmark}} class="aspect-square" />
-      </FlatButton>
-    </header>
-    <form {{on "submit" this.handleSubmit}}>
-      <main>
-        {{#if this.error}}
-          <div class="error">{{this.error}}</div>
-        {{/if}}
-        <div class="inline-mini-form">
-          <ReadonlyField
-            @label="shortened URL"
-            @value={{this.shortUrl}}
-            @copyable={{Boolean this.shortUrl}}
-            placeholder="Click 'Create'"
-          />
+    <form class="limber__share__form" {{on "submit" this.handleSubmit}}>
+      {{#if this.error}}
+        <div class="limber__share__error">{{this.error}}</div>
+      {{/if}}
+      <div class="limber__share__row">
+        <ReadonlyField
+          @label="shortened URL"
+          @value={{this.shortUrl}}
+          @copyable={{Boolean this.shortUrl}}
+          placeholder="Click 'Create'"
+        />
 
-          {{#unless this.shortUrl}}
-            <button type="submit">Create</button>
-          {{/unless}}
-        </div>
-        <Tip>
-          <KeyCombo @keys={{Array "Ctrl" "S"}} @mac={{Array "Command" "S"}} />
-          will copy a shortened URL to your clipboard.</Tip>
-      </main>
-
-      <footer>
-        <div class="right">
-          <div class="buttons">
-            <button type="button" class="cancel" {{on "click" @onCancel}}>Close</button>
-            {{#unless this.shortUrl}}
-              <button type="submit">Create Link</button>
-            {{/unless}}
-          </div>
-        </div>
-      </footer>
+        {{#unless this.shortUrl}}
+          <Button @variant="primary" type="submit">Create</Button>
+        {{/unless}}
+      </div>
+      <Tip>
+        <KeyCombo @keys={{Array "Ctrl" "S"}} @mac={{Array "Command" "S"}} />
+        will copy a shortened URL to your clipboard.</Tip>
     </form>
   </template>
 
@@ -105,11 +89,7 @@ class ShareModal extends Component<{ onCancel: () => void }> {
       throw e;
     }
 
-    isShowing.set(true);
-    await navigator.clipboard.writeText(url);
-
-    await new Promise((resolve) => setTimeout(resolve, SHOW_TIME));
-    isShowing.set(false);
+    await writeToClipboard(url);
   };
 
   handleSubmit = async (event: SubmitEvent) => {
@@ -149,13 +129,14 @@ class ShareModal extends Component<{ onCancel: () => void }> {
 async function writeToClipboard(text: string | undefined) {
   if (!text) return;
 
-  isShowing.set(true);
-  await navigator.clipboard.writeText(text);
-  await new Promise((resolve) => setTimeout(resolve, SHOW_TIME));
-  isShowing.set(false);
+  try {
+    await navigator.clipboard.writeText(text);
+    copied.show();
+  } catch (error) {
+    console.error(error);
+  }
 }
 
-// "with copy" / @copyable={{true}}?
 const ReadonlyField: TOC<{
   Element: HTMLInputElement;
   Args: {
@@ -164,12 +145,12 @@ const ReadonlyField: TOC<{
     copyable?: boolean | undefined;
   };
 }> = <template>
-  <span class="field">
+  <span class="limber__share__field">
     <label for="share-copy">{{@label}}</label>
-    <span class="field-input">
-      <input value={{@value}} name="share-copy" readonly ...attributes />
+    <span class="limber__share__field-input">
+      <input id="share-copy" value={{@value}} name="share-copy" readonly ...attributes />
       {{#if @copyable}}
-        <button type="button" {{on "click" (fn writeToClipboard @value)}}>Copy</button>
+        <Button @onClick={{fn writeToClipboard @value}}>Copy</Button>
       {{/if}}
     </span>
   </span>
@@ -180,7 +161,7 @@ const Tip: TOC<{
     default: [];
   };
 }> = <template>
-  <div class="preem__tip"><span class="preem__tip__bulb">💡</span><p
+  <div class="preem__tip"><Icon @svg={{Lightbulb}} class="preem__tip__bulb" /><p
       class="preem__tip__text"
     >{{yield}}</p></div>
 </template>;

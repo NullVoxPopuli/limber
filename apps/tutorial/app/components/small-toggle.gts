@@ -1,8 +1,10 @@
-import FaIcon from '@fortawesome/ember-fontawesome/components/fa-icon';
-import { faAnglesLeft, faAnglesRight } from '@fortawesome/free-solid-svg-icons';
+import KeyboardDoubleArrowLeft from '@material-symbols/svg-600/outlined/keyboard_double_arrow_left.svg';
+import KeyboardDoubleArrowRight from '@material-symbols/svg-600/outlined/keyboard_double_arrow_right.svg';
 import { service } from 'ember-primitives/helpers/service';
 
 import { Button } from '@nullvoxpopuli/limber-shared';
+
+import { Icon } from './icon.gts';
 
 import type { TOC } from '@ember/component/template-only';
 
@@ -15,9 +17,9 @@ export const SmallScreenToggle: TOC<{ Element: HTMLButtonElement }> = <template>
       ...attributes
     >
       {{#if docs.isViewingProse}}
-        <FaIcon @icon={{faAnglesLeft}} />
+        <Icon @svg={{KeyboardDoubleArrowLeft}} />
       {{else}}
-        <FaIcon @icon={{faAnglesRight}} />
+        <Icon @svg={{KeyboardDoubleArrowRight}} />
       {{/if}}
     </Button>
 

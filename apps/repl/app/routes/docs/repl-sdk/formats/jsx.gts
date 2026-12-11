@@ -1,4 +1,4 @@
-import { ExternalLink } from '@nullvoxpopuli/limber-shared';
+import { ExternalLink } from 'nvp.ui/external-link';
 
 import { H3 } from '../../support/code.gts';
 

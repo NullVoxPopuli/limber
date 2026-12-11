@@ -1,5 +1,4 @@
 import 'ember-statechart-component';
-import './icons.ts';
 
 import Application from '@ember/application';
 import setupInspector from '@embroider/legacy-inspector-support/ember-source-4.12';

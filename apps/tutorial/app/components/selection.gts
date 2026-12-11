@@ -2,10 +2,11 @@ import Component from '@glimmer/component';
 import { assert } from '@ember/debug';
 import { service } from '@ember/service';
 
-import FaIcon from '@fortawesome/ember-fontawesome/components/fa-icon';
-import { faBars } from '@fortawesome/free-solid-svg-icons';
+import MenuIcon from '@material-symbols/svg-600/outlined/menu.svg';
 import { isPageTree } from 'kolay';
 import { isNotHidden, lessonPath, titleize } from 'tutorial/utils';
+
+import { Icon } from './icon.gts';
 
 import type RouterService from '@ember/routing/router-service';
 import type DocsService from 'tutorial/services/docs';
@@ -41,7 +42,7 @@ export class Selection extends Component {
       <span
         class="sr-hidden gap-3 px-4 pointer-events-none absolute z-1 grid h-full w-full grid-flow-col items-center justify-start"
       >
-        <FaIcon @icon={{faBars}} />
+        <Icon @svg={{MenuIcon}} />
         <span class="limber__selected">{{this.humanSelected}}</span>
       </span>
       <style>

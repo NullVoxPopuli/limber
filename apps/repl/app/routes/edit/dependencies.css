@@ -54,10 +54,6 @@ dialog.dependencies-drawer {
       font-family: "Source Code Pro", ui-monospace, monospace;
       font-size: 1.25rem;
     }
-
-    button {
-      color: var(--limber-text);
-    }
   }
 
   main {
@@ -73,27 +69,9 @@ dialog.dependencies-drawer {
     gap: 1rem;
     padding: 1rem;
     border-top: 1px solid light-dark(#333, #6c6f93);
-
-    button {
-      color: white;
-      border-radius: 0.25rem;
-      padding: 0.25rem 0.5rem;
-      background: var(--code-bg);
-      border: 1px solid var(--horizon-border);
-
-      &.cancel {
-        color: black;
-        background: #eee;
-        border-color: #aaa;
-      }
-
-      &:hover {
-        opacity: 0.9;
-      }
-    }
   }
 
-  button:focus-visible,
+  .package-json button:focus-visible,
   input:focus-visible {
     outline: 2px solid var(--tw-ring-color);
     outline-offset: 1px;

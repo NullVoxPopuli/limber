@@ -1,6 +1,5 @@
+import { ExternalLink } from 'nvp.ui/external-link';
 import { Tabs } from 'nvp.ui/tabs';
-
-import { ExternalLink } from '@nullvoxpopuli/limber-shared';
 
 import { H2, H3, Highlighted } from '../support/code.gts';
 import { Type } from '../support/type.gts';
@@ -153,7 +152,9 @@ class Demo extends Component {
 
     <H2 @id="install">Install</H2>
 
-    With your favorite package manager
+    <p>
+      With your favorite package manager
+    </p>
 
     <Tabs as |Tab|>
       <Tab @label="npm">

@@ -1,0 +1,7 @@
+/**
+ * The Tailwind preflight makes every svg a block.
+ */
+.limber__icon {
+  display: inline-block;
+  vertical-align: -0.125em;
+}

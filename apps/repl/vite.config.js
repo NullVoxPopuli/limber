@@ -1,3 +1,4 @@
+import svgJar from '@svg-jar/plugin/vite';
 import icons from 'unplugin-icons/vite';
 import { defineConfig } from 'vite';
 import { analyzer } from 'vite-bundle-analyzer';
@@ -107,7 +108,6 @@ export default defineConfig({
       // Theme and Syntax
       '@codemirror/language',
       '@codemirror/view',
-      '@fortawesome/ember-fontawesome/components/fa-icon',
       // REPL + Editor
       // These are all await imports for production, but for dev, we're impatient
       'ember-repl > codemirror',
@@ -237,6 +237,7 @@ export default defineConfig({
       // The prerendered pages need no app shell, and their stylesheets must block.
       template: 'index.ssg.html',
     }),
+    svgJar({ target: 'ember' }),
   ],
   ssr: {
     noExternal: [/./],

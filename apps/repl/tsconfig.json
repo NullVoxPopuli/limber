@@ -8,7 +8,7 @@
       "limber/*": ["./app/*"],
       "*": ["./types/*"]
     },
-    "types": ["vite/client", "@embroider/core/virtual", "@glint/ember-tsc/types"]
+    "types": ["@svg-jar/plugin/client/ember", "vite/client", "@embroider/core/virtual", "@glint/ember-tsc/types"]
   },
   "include": ["app/**/*", "tests/**/*", "types/**/*"],
   "contentMappers": [{ "package": "ember-content-mapper", "extensions": [".gts", ".gjs"] }]

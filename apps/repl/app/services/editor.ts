@@ -24,6 +24,7 @@ interface RenderInput {
 }
 
 const FILES_OPEN_KEY = 'limber:files-open';
+const FILES_SIZE_KEY = 'limber:files-size';
 
 function readFilesOpen(): boolean | undefined {
   try {
@@ -40,6 +41,27 @@ function writeFilesOpen(value: boolean) {
     localStorage.setItem(FILES_OPEN_KEY, String(value));
   } catch {
     /* Private windows can refuse storage. The toggle still works. */
+  }
+}
+
+/**
+ * The size of the file list, in % of the editor panel.
+ */
+function readFilesSize(): number | undefined {
+  try {
+    const value = Number(localStorage.getItem(FILES_SIZE_KEY));
+
+    return value > 0 && value < 100 ? value : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
+function writeFilesSize(value: number) {
+  try {
+    localStorage.setItem(FILES_SIZE_KEY, String(value));
+  } catch {
+    /* Private windows can refuse storage. Resizing still works. */
   }
 }
 
@@ -109,6 +131,23 @@ export default class EditorService extends Service {
   toggleFiles = () => {
     this._filesOpen = !this.filesOpen;
     writeFilesOpen(this._filesOpen);
+  };
+
+  /**
+   * Read once, because the panel keeps its own size while it is open.
+   */
+  filesSize = readFilesSize() ?? 45;
+
+  /**
+   * The sizes are the editor and then the file list.
+   */
+  persistFilesSize = (sizes: number[]) => {
+    const size = sizes[1];
+
+    if (size === undefined) return;
+
+    this.filesSize = size;
+    writeFilesSize(size);
   };
 
   /**
