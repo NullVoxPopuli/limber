@@ -3,21 +3,24 @@ import './styles.css';
 // to include some variables imports in the sub-components.
 import 'nvp.ui';
 
+import { Header } from 'nvp.ui/header';
+
 import { ThemeToggle } from '#components/theme-toggle.gts';
 
 import { NavLink, Topics } from './topics.gts';
 
 <template>
-  <nav class="docs-nav">
-    <div class="left-nav">
-      <Topics />
-    </div>
-
-    <div class="right-nav">
+  <Header @position="top" class="docs-nav">
+    <:left>
+      <nav>
+        <Topics />
+      </nav>
+    </:left>
+    <:right>
       <NavLink href="/edit">Back to REPL</NavLink>
       <ThemeToggle />
-    </div>
-  </nav>
+    </:right>
+  </Header>
 
   <div class="centered-content">
     <main class="prose">
