@@ -102,7 +102,12 @@ dialog::backdrop {
   backdrop-filter: blur(1px);
 }
 
-pre.shiki {
+/**
+ * The plain <pre> of a code block shows until the worker sends the highlight,
+ * so it has the same box as the highlighted one.
+ */
+pre.shiki,
+.limber__highlighted > pre {
   padding: 1rem;
   border-radius: 0.5rem;
   box-shadow: inset 0px 1px 1px 1px black;
