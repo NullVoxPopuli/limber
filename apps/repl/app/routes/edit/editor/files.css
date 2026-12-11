@@ -1,15 +1,12 @@
 .limber__files {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  right: var(--limber-scrollbar-width, 0px);
-  /* Below the editor controls, which float over the padding on the right. */
-  z-index: 0;
-  width: var(--limber-files-width);
+  height: 100%;
+  overflow: auto;
   background: var(--code-bg);
-  border-left: 1px solid #2e303e;
-  /* The editor controls float over this side of the panel. */
-  padding-right: 38px;
+  /**
+   * The editor controls float over this side of the panel.
+   * They stay clear of the editor scrollbar, which is now to the left of the panel.
+   */
+  padding-right: calc(38px + var(--limber-scrollbar-width, 0px));
 
   /**
    * The panel is dark in both themes,
