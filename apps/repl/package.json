@@ -121,7 +121,6 @@
     "#app/*": "./app/*",
     "#tests/*": "./tests/*",
     "#components/*": "./app/components/*",
-    "#icons/*": "./app/icons/*",
     "#services/*": "./app/services/*",
     "#edit/*": "./app/routes/edit/*"
   },
@@ -160,7 +159,7 @@
     "html-to-image": "^1.11.13",
     "limber-ui": "workspace:*",
     "lz-string": "^1.5.0",
-    "nvp.ui": "^0.21.1",
+    "nvp.ui": "^0.22.0",
     "path-browserify": "^1.0.1",
     "penpal": "^6.2.2",
     "reactiveweb": "1.9.1",

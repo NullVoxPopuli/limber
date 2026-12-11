@@ -2,10 +2,8 @@ import Component from '@glimmer/component';
 import { cached } from '@glimmer/tracking';
 import { service } from '@ember/service';
 
-import ArrowDropDown from '@material-symbols/svg-600/outlined/arrow_drop_down.svg';
 import { Menu } from 'nvp.ui/menu';
 
-import { Icon } from '#components/icon.gts';
 import { formatQPFrom, infoFor } from '#languages';
 
 import { snippetForFormat } from 'limber/snippets';
@@ -56,7 +54,7 @@ const IconItem: TOC<{
 }> = <template>
   {{#let (infoFor @format) as |info|}}
     {{! @glint-expect-error I got too strict with the types here, or need to get stricter with format/flavor }}
-    <@item @onSelect={{fn @onClick @format}} class="menu-item">
+    <@item @onSelect={{fn @onClick @format}}>
       <info.icon />
       {{info.name}}
     </@item>
@@ -83,32 +81,14 @@ export class FormatMenu extends Component<{ Element: HTMLButtonElement }> {
   }
 
   <template>
-    <style>
-      .menu-item {
-        display: flex;
-        align-items: center;
-        gap: 0.75rem;
-      }
-      .menu-trigger {
-        gap: 0.75rem;
-        white-space: nowrap;
-      }
-      .menu-icon {
-        transition: 0.25s all;
-      }
-      [aria-expanded="true"] > .menu-icon {
-        transform: rotate(180deg);
-      }
-    </style>
     <Menu as |m|>
-      <m.Trigger title="Change document language" class="menu-trigger" ...attributes>
+      <m.Trigger title="Change document language" ...attributes>
         {{#if this.currentInfo}}
           <this.currentInfo.icon />
           <span>{{this.currentInfo.name}}</span>
         {{else}}
           <span>Select</span>
         {{/if}}
-        <Icon @svg={{ArrowDropDown}} class="menu-icon" />
       </m.Trigger>
 
       <m.Content as |Items|>

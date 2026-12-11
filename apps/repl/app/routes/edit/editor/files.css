@@ -16,6 +16,7 @@
   --color-primary: #e95678;
   --color-page-background: var(--code-bg);
   --color-danger: #ee0055;
+  --color-danger-text: color-mix(in oklab, var(--color-danger), var(--color-text) 25%);
   --color-disable-mix: #000;
   --button-color: rgb(40, 40, 40);
   --button-edge-mix: 15%;

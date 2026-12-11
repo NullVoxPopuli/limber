@@ -8,18 +8,22 @@
   h1 {
     display: flex;
     margin: 0;
-    color: var(--ember-brand);
 
     .limber__header__logo {
-      width: auto;
       height: 1.75rem;
-      aspect-ratio: 519 / 201;
     }
   }
 
   nav {
     display: flex;
     gap: 0.5rem;
+  }
+
+  /**
+   * The header links read as navigation, so they have no underline.
+   */
+  .nvp__external-link {
+    text-decoration-line: none;
   }
 
   .limber__header__icon {
