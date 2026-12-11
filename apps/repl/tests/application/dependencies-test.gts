@@ -405,7 +405,12 @@ import DOMPurify from 'dompurify';
 
     await fillIn(rowOf('ember-source').version as Element, '7.4.0');
     await click(apply);
-    await waitUntil(() => !find('dialog.dependencies-drawer')?.hasAttribute('open'));
+    /**
+     * The dialog loses its `open` attribute before its `close` event,
+     * and the drawer closes on the event.
+     * A late event closes the drawer again after the reopen, so wait for the body to go.
+     */
+    await waitUntil(() => !find(apply));
     await click(open);
 
     assert.deepEqual(rowOf('').names.sort(), before, 'the frame has not compiled yet');
