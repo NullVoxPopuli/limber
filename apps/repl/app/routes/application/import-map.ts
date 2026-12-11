@@ -128,7 +128,7 @@ defineWithWarning(
 
 const MENU_DEPRECATION =
   `limber/components/menu is deprecated. Please use the Menu of nvp.ui going forward: ` +
-  `import { Menu } from 'nvp.ui/menu'. See https://nullui.vercel.app`;
+  `import { Menu } from 'nvp.ui/menu'. See https://ui.nullvoxpopuli.com`;
 
 defineWithWarning(() => import('#app/deprecated/menu.gts'), {
   original: 'limber/components/menu',

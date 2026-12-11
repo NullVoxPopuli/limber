@@ -57,7 +57,7 @@ import { Shadowed } from 'ember-primitives';
 
 ## `<Menu />`
 
-The app uses the `Menu` of [nvp.ui](https://nullui.vercel.app).
+The app uses the `Menu` of [nvp.ui](https://ui.nullvoxpopuli.com).
 `limber/components/menu` still works for old links, but it is deprecated.
 
 ```gjs live preview
