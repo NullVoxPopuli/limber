@@ -67,8 +67,8 @@
     "@eslint/js": "^10.0.1",
     "@glimdown/babel-8-lite": "workspace:*",
     "@glimmer/component": "^2.2.1",
-    "@glint/ember-tsc": "^1.11.0",
-    "@glint/template": "1.8.0",
+    "@glint/ember-tsc": "^1.14.6",
+    "@glint/template": "1.11.2",
     "@rollup/plugin-babel": "^7.1.0",
     "@rollup/plugin-commonjs": "^29.0.0",
     "@rollup/plugin-node-resolve": "^16.0.3",
@@ -82,9 +82,9 @@
     "change-case": "^5.4.4",
     "common-tags": "^1.8.2",
     "concurrently": "^9.2.1",
-    "ember-content-mapper": "^0.2.0",
+    "ember-content-mapper": "^0.7.0",
     "ember-qunit": "^9.0.4",
-    "ember-source": "7.5.0-alpha.3",
+    "ember-source": "7.6.0-alpha.7",
     "eslint": "^10.0.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-ember": "^13.6.1",
@@ -114,7 +114,7 @@
     "vite-plugin-mkcert": "^1.17.9"
   },
   "peerDependencies": {
-    "@glint/template": "1.8.0"
+    "@glint/template": "^1.8.0"
   },
   "peerDependenciesMeta": {
     "@glint/template": {

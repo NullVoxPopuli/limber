@@ -1,0 +1,15 @@
+diff --git a/types/stable/@ember/-internals/glimmer/lib/helper.d.ts b/types/stable/@ember/-internals/glimmer/lib/helper.d.ts
+index 463b3779dbea047ebdf35076fd9d3b82a93b8681..51afcc48af5aa0b5ca4f88b5e898458b89a527fd 100644
+--- a/types/stable/@ember/-internals/glimmer/lib/helper.d.ts
++++ b/types/stable/@ember/-internals/glimmer/lib/helper.d.ts
+@@ -139,9 +139,7 @@ declare module '@ember/-internals/glimmer/lib/helper' {
+         */
+         recompute(): void;
+     }
+-    const ExportedHelper: typeof Helper;
+-    type ExportedHelper<S = unknown> = Helper<S>;
+-    export default ExportedHelper;
++    export default Helper;
+     /**
+      * The type of a function-based helper.
+      *
