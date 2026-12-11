@@ -116,14 +116,9 @@ pre.shiki {
 
 
 /**
- * Turns an icon while work is in progress.
+ * The size and color of the icon that the spinner takes the place of.
  */
-.limber__spin {
-  animation: limber-spin 1s linear infinite;
-}
-
-@keyframes limber-spin {
-  to {
-    transform: rotate(360deg);
-  }
+.nvp__spinner.limber__format-spinner {
+  --spinner-size: 1em;
+  --spinner-color: currentColor;
 }

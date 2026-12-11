@@ -2,9 +2,9 @@ import Component from '@glimmer/component';
 import { tracked } from '@glimmer/tracking';
 import { service } from '@ember/service';
 
-import ProgressActivity from '@material-symbols/svg-600/outlined/progress_activity.svg';
 import WandStars from '@material-symbols/svg-600/outlined/wand_stars.svg';
 import { getCompiler } from 'ember-repl';
+import { Spinner } from 'nvp.ui/spinner';
 import { getPromiseState } from 'reactiveweb/get-promise-state';
 import { errorMessage } from 'repl-sdk';
 
@@ -69,7 +69,7 @@ export class FormatDocument extends Component {
         {{on "click" this.format}}
       >
         {{#if this.isFormatting}}
-          <Icon @svg={{ProgressActivity}} class="limber__spin" />
+          <Spinner aria-label="Formatting" class="limber__format-spinner" />
         {{else}}
           <Icon @svg={{WandStars}} />
         {{/if}}
