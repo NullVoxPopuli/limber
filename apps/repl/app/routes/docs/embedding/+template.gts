@@ -73,7 +73,9 @@ const EXAMPLES = {
 
     <H2 @id="install">Install</H2>
 
-    With your favorite package manager
+    <p>
+      With your favorite package manager
+    </p>
 
     <Highlighted @format="bash" @code="npm add limber-ui" />
     <Highlighted @format="bash" @code="pnpm add limber-ui" />

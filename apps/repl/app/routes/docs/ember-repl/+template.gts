@@ -152,7 +152,9 @@ class Demo extends Component {
 
     <H2 @id="install">Install</H2>
 
-    With your favorite package manager
+    <p>
+      With your favorite package manager
+    </p>
 
     <Tabs as |Tab|>
       <Tab @label="npm">
