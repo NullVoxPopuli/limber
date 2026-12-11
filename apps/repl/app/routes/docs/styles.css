@@ -1,31 +1,42 @@
-.docs-nav,
 .vertical-nav {
   display: flex;
-  justify-content: space-between;
-  align-items: start;
+  flex-direction: column;
   gap: 1rem;
   padding: 1rem;
-  flex-wrap: wrap;
-
-  .left-nav,
-  .right-nav {
-    flex-wrap: wrap;
-    display: flex;
-    gap: 1rem;
-  }
-
-  .left-nav {
-    flex-direction: row-reverse;
-  }
 
   a {
     display: grid;
     grid-auto-flow: column;
     gap: 0.5rem;
     align-items: center;
+    width: fit-content;
 
     &:hover {
       text-decoration: underline;
+    }
+  }
+}
+
+/**
+ * Colors, padding, and stickiness come from the nvp.ui Header.
+ */
+.docs-nav {
+  flex-wrap: wrap;
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+  }
+
+  a {
+    display: inline-flex;
+    gap: 0.5rem;
+    align-items: center;
+    text-decoration-line: none;
+
+    &:hover {
+      text-decoration-line: underline;
     }
   }
 }
@@ -36,20 +47,6 @@
  */
 html:has(> body.theme-dark) {
   --color-page-background: #111;
-}
-
-.docs-nav {
-  position: sticky;
-  top: 0;
-  background: var(--limber-surface);
-  z-index: 1;
-  border-bottom: 1px solid;
-}
-
-.vertical-nav {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
 }
 
 .centered-content {
