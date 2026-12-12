@@ -18,7 +18,7 @@ const file = \`<script setup>
 \`;
 
 const { element, destroy } = await compiler.compile(
-  'mermaid',
+  'vue',
   file,
   { /* options */ });
 `;

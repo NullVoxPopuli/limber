@@ -181,7 +181,7 @@ const compiler = new Compiler({
       <code>jsx</code>.
     </p>
 
-    <Tabs as |Tab|>
+    <Tabs @orientation="left" as |Tab|>
       {{#each-in formats as |format docs|}}
         <Tab @label={{format}}>
           <docs />
