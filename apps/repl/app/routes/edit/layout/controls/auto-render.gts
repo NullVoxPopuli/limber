@@ -4,6 +4,7 @@ import { service } from '@ember/service';
 import Pause from '@material-symbols/svg-600/outlined/pause.svg';
 import PlayArrow from '@material-symbols/svg-600/outlined/play_arrow.svg';
 import SkipNext from '@material-symbols/svg-600/outlined/skip_next.svg';
+import { ToolbarLabel } from 'nvp.ui/toolbar';
 
 import { Icon } from '#components/icon.gts';
 
@@ -30,7 +31,8 @@ export class AutoRender extends Component {
 
   <template>
     <Button
-      title={{if this.editor.autoRender "Pause automatic rendering" "Resume automatic rendering"}}
+      title="Automatic rendering"
+      aria-pressed={{if this.editor.autoRender "true" "false"}}
       data-test-auto-render
       {{on "click" this.toggle}}
     >
@@ -39,10 +41,12 @@ export class AutoRender extends Component {
       {{else}}
         <Icon @svg={{PlayArrow}} />
       {{/if}}
+      <ToolbarLabel>Automatic rendering</ToolbarLabel>
     </Button>
     {{#unless this.editor.autoRender}}
       <Button title="Render" data-test-render {{on "click" this.editor.render}}>
         <Icon @svg={{SkipNext}} />
+        <ToolbarLabel>Render</ToolbarLabel>
       </Button>
     {{/unless}}
   </template>

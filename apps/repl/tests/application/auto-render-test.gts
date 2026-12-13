@@ -2,6 +2,7 @@ import { click, currentURL, find, settled, visit } from '@ember/test-helpers';
 import { module, test } from 'qunit';
 
 import LZString from 'lz-string';
+import { Toolbar } from 'nvp.ui/toolbar';
 
 import { Output } from '#components/output.gts';
 import { AutoRender } from '#edit/layout/controls/auto-render.gts';
@@ -34,7 +35,9 @@ module('Editor > Auto render', function (hooks) {
     this.owner.register(
       'template:edit',
       <template>
-        <AutoRender />
+        <Toolbar aria-label="Editor">
+          <AutoRender />
+        </Toolbar>
         <Output @shadow={{false}} />
       </template>
     );
@@ -45,6 +48,8 @@ module('Editor > Auto render', function (hooks) {
 
     assert.dom(out).hasText('one');
     assert.dom(render).doesNotExist();
+    assert.dom(toggle).hasAttribute('aria-pressed', 'true');
+    assert.dom(toggle).hasText('Automatic rendering');
 
     await type('two');
 
@@ -56,6 +61,8 @@ module('Editor > Auto render', function (hooks) {
     await click(toggle);
 
     assert.true(currentURL().includes('autorender=off'), 'the URL has the paused state');
+    assert.dom(toggle).hasAttribute('aria-pressed', 'false');
+    assert.dom(toggle).hasText('Automatic rendering', 'the label stays the same');
 
     const before = find(out);
 
