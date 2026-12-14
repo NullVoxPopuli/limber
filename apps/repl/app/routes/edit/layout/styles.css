@@ -50,16 +50,11 @@
 /**
  * The controls are a flush strip on the edge of the editor,
  * so the gap and padding of nvp.ui's toolbar do not apply.
- * The row is reversed so that "Maximize" is at the corner.
  */
 .nvp__toolbar.limber__controls {
   --toolbar-gap: 0;
   padding: 0;
   flex-wrap: nowrap;
-
-  &[data-controls='row']:not([data-labels]) {
-    flex-direction: row-reverse;
-  }
 
   /**
    * With labels, the controls are a menu over the code.

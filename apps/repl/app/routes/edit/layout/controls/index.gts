@@ -56,8 +56,6 @@ export const Controls: TOC<{
           "
         as |t|
       >
-        {{! First, so that it is on the right of the row and stays in place when the labels show. }}
-        <t.LabelsToggle class={{buttonClasses}} />
         <Button
           title="Maximize editor"
           aria-pressed={{if @isMaximized "true" "false"}}
@@ -133,6 +131,7 @@ export const Controls: TOC<{
             <t.Label>Edit in a new tab</t.Label>
           </a>
         {{/if}}
+        <t.LabelsToggle class={{buttonClasses}} />
       </Toolbar>
     {{/let}}
   {{/if}}
