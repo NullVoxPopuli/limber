@@ -53,16 +53,17 @@
  */
 .nvp__toolbar.limber__controls {
   --toolbar-gap: 0;
+  --toolbar-menu-background: var(--ember-black);
   padding: 0;
   flex-wrap: nowrap;
 
   /**
    * With labels, the controls are a menu over the code.
+   * The controls move out of the box of the toolbar,
+   * so the shadow is a filter: it follows the controls and the labels.
    */
   &[data-labels] {
-    background: var(--ember-black);
-    box-shadow: -4px 6px 18px rgb(0 0 0 / 50%);
-    border-bottom-left-radius: 0.5rem;
+    filter: drop-shadow(-4px 6px 9px rgb(0 0 0 / 50%));
   }
 
   /**
