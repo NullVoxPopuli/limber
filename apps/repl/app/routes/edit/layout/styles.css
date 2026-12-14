@@ -64,6 +64,15 @@
     box-shadow: -4px 6px 18px rgb(0 0 0 / 50%);
     border-bottom-left-radius: 0.5rem;
   }
+
+  /**
+   * The buttons use text-xl and leading-none to size the icons.
+   * The labels are body text, and need room for descenders.
+   */
+  .nvp__toolbar__label {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
 }
 
 /**
