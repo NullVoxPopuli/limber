@@ -66,12 +66,12 @@
   }
 
   /**
-   * The buttons use text-xl and leading-none to size the icons.
-   * The labels are body text, and need room for descenders.
+   * The labels are body text. Their line is as tall as an icon (text-xl),
+   * so the buttons keep their height and the icons do not move up or down.
    */
   .nvp__toolbar__label {
     font-size: 1rem;
-    line-height: 1.5;
+    line-height: 1.25rem;
   }
 }
 
