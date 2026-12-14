@@ -168,8 +168,8 @@ importers:
         specifier: ^1.5.0
         version: 1.5.0
       nvp.ui:
-        specifier: ^0.22.2
-        version: 0.22.2(5e829002d835a5d518fee9af3f29858a)
+        specifier: ^0.23.0
+        version: 0.23.0(5e829002d835a5d518fee9af3f29858a)
       path-browserify:
         specifier: ^1.0.1
         version: 1.0.1
@@ -475,8 +475,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/limber-ui
       nvp.ui:
-        specifier: ^0.22.2
-        version: 0.22.2(5e829002d835a5d518fee9af3f29858a)
+        specifier: ^0.23.0
+        version: 0.23.0(5e829002d835a5d518fee9af3f29858a)
       reactiveweb:
         specifier: 1.9.1
         version: 1.9.1(635b7a186dc52822d6db62598fd78a79)
@@ -7942,8 +7942,8 @@ packages:
   nth-check@2.1.1:
     resolution: {integrity: sha512-lqjrjmaOoAnWfMmBPL+XNnynZh2+swxiX3WUE0s4yEHI6m+AwrK2UZOimIRl3X/4QctVqS8AiZjFqyOGrMXb/w==}
 
-  nvp.ui@0.22.2:
-    resolution: {integrity: sha512-IyEs/i+eNtTUgBYpqD5SLwtJzbl+HFyl3JExi6qBnJugav2BeWMaZrw9GGD6gaqHRigle1ukzGoLQ0j2iDSw7g==}
+  nvp.ui@0.23.0:
+    resolution: {integrity: sha512-EBVxafkPLQUMJvfQfKj5G3p1fJhhku0UGHU0qsEEbpxNoyhvu7RFFM3AYZXbV705nnhNLeSWCjl8NazEOn7FMQ==}
     peerDependencies:
       '@svg-jar/plugin': ^1.2.0
 
@@ -17339,7 +17339,7 @@ snapshots:
     dependencies:
       boolbase: 1.0.0
 
-  nvp.ui@0.22.2(5e829002d835a5d518fee9af3f29858a):
+  nvp.ui@0.23.0(5e829002d835a5d518fee9af3f29858a):
     dependencies:
       '@ember/test-helpers': 5.5.0(@babel/core@8.1.3)
       '@ember/test-waiters': 4.1.2
