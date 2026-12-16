@@ -13,11 +13,12 @@ import ViewColumn from '@material-symbols/svg-600/outlined/view_column.svg';
 import { service } from 'ember-primitives/helpers/service';
 import { inIframe } from 'ember-primitives/iframe';
 import { castToBoolean, qp, withQP } from 'ember-primitives/qp';
+import { Toolbar } from 'nvp.ui/toolbar';
 
 import { Icon } from '#components/icon.gts';
 
 import { AutoRender } from './auto-render.gts';
-import { Button } from './button.gts';
+import { Button, buttonClasses } from './button.gts';
 import currentURL from './current-url.ts';
 import { FormatDocument } from './format-document.gts';
 
@@ -42,17 +43,22 @@ export const Controls: TOC<{
 }> = <template>
   {{#if @needsControls}}
     {{#let (service "editor") as |editor|}}
-      <div
+      {{! Each control keeps one label in every layout.
+          A toggle tells its state with aria-pressed and its icon. }}
+      <Toolbar
+        aria-label="Editor"
+        @orientation={{if @splitHorizontally "horizontal" "vertical"}}
         data-is-minimized="{{@isMinimized}}"
         data-controls={{if @splitHorizontally "row" "column"}}
         style={{htmlSafe (concat "right: " editor.scrollbarWidth "px;")}}
-        class="right-0 top-0 absolute z-[1]
-          {{if @splitHorizontally 'flex flex-row-reverse' 'grid'}}
+        class="limber__controls right-0 top-0 absolute z-[1]
           {{if @isMinimized 'bg-ember-black h-full content-start'}}
           "
+        as |t|
       >
         <Button
-          title={{if @isMaximized "Back to split view" "Maximize Editor"}}
+          title="Maximize editor"
+          aria-pressed={{if @isMaximized "true" "false"}}
           {{on "click" (fn @send "MAXIMIZE")}}
         >
           {{#if @isMaximized}}
@@ -60,9 +66,11 @@ export const Controls: TOC<{
           {{else}}
             <Icon @svg={{CropSquare}} />
           {{/if}}
+          <t.Label>Maximize editor</t.Label>
         </Button>
         <Button
-          title={{if @isMinimized "Back to split view" "Minimize Editor"}}
+          title="Minimize editor"
+          aria-pressed={{if @isMinimized "true" "false"}}
           {{on "click" (fn @send "MINIMIZE")}}
         >
           {{#if @isMinimized}}
@@ -70,37 +78,43 @@ export const Controls: TOC<{
           {{else}}
             <Icon @svg={{Remove}} />
           {{/if}}
+          <t.Label>Minimize editor</t.Label>
         </Button>
         <Button
-          title={{if editor.filesOpen "Hide files" "Show files"}}
+          title="Show files"
           aria-pressed={{if editor.filesOpen "true" "false"}}
           data-test-files-toggle
           {{on "click" editor.toggleFiles}}
         >
           <Icon @svg={{if editor.filesOpen FolderOpen AccountTree}} />
+          <t.Label>Show files</t.Label>
         </Button>
         <FormatDocument />
         <AutoRender />
         <Button
-          title="Rotate Editor/Output orientation"
+          title="Rotate layout"
           disabled={{or @isMaximized @isMinimized}}
           {{on "click" (fn @send "ROTATE")}}
         >
           <Icon @svg={{Rotate90DegreesCw}} />
+          <t.Label>Rotate layout</t.Label>
         </Button>
         {{! The frame has no shadowdom query param. }}
         {{#unless editor.rendersInFrame}}
           {{#let (getShadowValue (qp "shadowdom")) as |shadow|}}
             <a
-              title="Toggle Shadow DOM wrapper (currently: {{if shadow 'on' 'off'}})"
+              title="Shadow DOM wrapper"
               href={{withQP "shadowdom" (if shadow "off" "on")}}
-              class="px-2 py-1.5 text-xl text-white flex items-center justify-center leading-none select-none ring-inset hover:bg-[#9b2918] focus:ring-4 focus:outline-none disabled:opacity-30"
+              data-test-shadow-dom
+              data-on={{shadow}}
+              class={{buttonClasses}}
             >
               {{#if shadow}}
                 <Icon @svg={{RadioButtonChecked}} />
               {{else}}
                 <Icon @svg={{RadioButtonUnchecked}} />
               {{/if}}
+              <t.Label>Shadow DOM wrapper</t.Label>
             </a>
           {{/let}}
         {{/unless}}
@@ -111,12 +125,14 @@ export const Controls: TOC<{
             href={{(currentURL)}}
             rel="noreferrer noopener"
             target="_blank"
-            class="px-2 py-1.5 text-xl text-white flex items-center justify-center leading-none select-none ring-inset hover:bg-[#9b2918] focus:ring-4 focus:outline-none disabled:opacity-30"
+            class={{buttonClasses}}
           >
             <Icon @svg={{OpenInNew}} />
+            <t.Label>Edit in a new tab</t.Label>
           </a>
         {{/if}}
-      </div>
+        <t.LabelsToggle class={{buttonClasses}} />
+      </Toolbar>
     {{/let}}
   {{/if}}
 </template>;

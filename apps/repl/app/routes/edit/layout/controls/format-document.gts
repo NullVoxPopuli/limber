@@ -5,6 +5,7 @@ import { service } from '@ember/service';
 import WandStars from '@material-symbols/svg-600/outlined/wand_stars.svg';
 import { getCompiler } from 'ember-repl';
 import { Spinner } from 'nvp.ui/spinner';
+import { ToolbarLabel } from 'nvp.ui/toolbar';
 import { getPromiseState } from 'reactiveweb/get-promise-state';
 import { errorMessage } from 'repl-sdk';
 
@@ -73,6 +74,7 @@ export class FormatDocument extends Component {
         {{else}}
           <Icon @svg={{WandStars}} />
         {{/if}}
+        <ToolbarLabel>Format document</ToolbarLabel>
       </Button>
     {{/if}}
   </template>

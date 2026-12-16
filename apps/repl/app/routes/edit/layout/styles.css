@@ -46,3 +46,41 @@
     flex: 0 1 0px !important;
   }
 }
+
+/**
+ * The controls are a flush strip on the edge of the editor,
+ * so the gap and padding of nvp.ui's toolbar do not apply.
+ */
+.nvp__toolbar.limber__controls {
+  --toolbar-gap: 0;
+  --toolbar-menu-background: var(--ember-black);
+  padding: 0;
+  flex-wrap: nowrap;
+
+  /**
+   * With labels, the controls are a menu over the code.
+   * The controls move out of the box of the toolbar,
+   * so the shadow is a filter: it follows the controls and the labels.
+   */
+  &[data-labels] {
+    filter: drop-shadow(-4px 6px 9px rgb(0 0 0 / 50%));
+  }
+
+  /**
+   * The labels are body text. Their line is as tall as an icon (text-xl),
+   * so the buttons keep their height and the icons do not move up or down.
+   */
+  .nvp__toolbar__label {
+    font-size: 1rem;
+    line-height: 1.25rem;
+  }
+}
+
+/**
+ * The menu of labels can be taller than the editor panel,
+ * for example on a phone, so it goes over the output panel.
+ */
+.limber__editor-panel:has(.limber__controls[data-labels]) {
+  overflow: visible;
+  z-index: 2;
+}
