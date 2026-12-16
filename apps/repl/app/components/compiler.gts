@@ -41,7 +41,7 @@ export default class Compiler extends Component<Signature> {
     return {
       format: this.format,
       flavor: this.flavor,
-      versions: this.editor.pageVersions,
+      versions: this.editor.renderInput.versions,
       files: this.editor.renderInput.files,
     };
   }

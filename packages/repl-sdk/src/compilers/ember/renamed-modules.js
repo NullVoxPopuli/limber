@@ -4,6 +4,7 @@
 
 import { installer } from '../../fs/store.js';
 import { NODE_MODULES_PREFIX } from '../../fs/url.js';
+import { isPinnedAway } from '../../plugins/provided.js';
 import { deCDN } from '../../utils.js';
 
 /**
@@ -35,6 +36,7 @@ let pinned = [];
  * loads `ember-source/@ember/owner/index.js` from ember-source 6.12.1.
  *
  * A module that loaded before the pin keeps its first URL.
+ * A pin that accepts the version of the host uses the host's modules, see `providedModules`.
  *
  * @type {Plugin}
  */
@@ -44,9 +46,11 @@ export const renamedModules = {
   /**
    * Resolution of these is synchronous, so the package installs before anything imports it.
    */
-  async buildStart({ versions }) {
+  async buildStart({ versions, packages }) {
     pinned = await Promise.all(
-      Object.entries(versions).map(([name, range]) => renamedModulesOf(name, range))
+      Object.keys(versions)
+        .filter((name) => isPinnedAway(name, versions, packages))
+        .map((name) => renamedModulesOf(name, /** @type {string} */ (versions[name])))
     );
   },
 
