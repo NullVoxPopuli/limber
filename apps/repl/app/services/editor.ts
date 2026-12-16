@@ -339,6 +339,25 @@ export default class EditorService extends Service {
   }
 
   /**
+   * The versions for a compile in this page.
+   * A pin of the Ember of this app uses the Ember on the page,
+   * which npm does not have when the app runs an unpublished build.
+   */
+  get pageVersions(): Versions {
+    const versions = this.renderInput.versions;
+
+    if (versions['ember-source'] !== VERSION) return versions;
+
+    const rest: Versions = {};
+
+    for (const [name, version] of Object.entries(versions)) {
+      if (name !== 'ember-source') rest[name] = version;
+    }
+
+    return rest;
+  }
+
+  /**
    * What the last output frame loaded, see PinnedOutput.
    */
   @tracked frameDependencies: ReadonlyMap<string, string | undefined> | undefined;
