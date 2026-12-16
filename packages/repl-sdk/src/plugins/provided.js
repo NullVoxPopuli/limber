@@ -50,6 +50,23 @@ export function liveModules(name, kind, find) {
 }
 
 /**
+ * A pin sends a package to npm unless it accepts the version that the host provides.
+ *
+ * @param {string} name
+ * @param {Record<string, string>} versions
+ * @param {NonNullable<Options['packages']>} packages
+ */
+export function isPinnedAway(name, versions, packages) {
+  const range = versions[name];
+
+  if (range === undefined) return false;
+
+  const provided = packages[name]?.version;
+
+  return !provided || !satisfiesRange(provided, range);
+}
+
+/**
  * Modules that the host provides, from the `resolve` option.
  *
  * A compile that pins a module's package loads that package from npm instead,
@@ -79,20 +96,6 @@ export function providedModules(modules = {}, packages = {}) {
   }
 
   /**
-   * @param {string} name
-   * @param {Record<string, string>} versions
-   */
-  function isPinnedAway(name, versions) {
-    const range = versions[name];
-
-    if (range === undefined) return false;
-
-    const provided = packages[name]?.version;
-
-    return !provided || !satisfiesRange(provided, range);
-  }
-
-  /**
    * @param {string} id
    * @param {Record<string, string>} versions
    */
@@ -101,9 +104,11 @@ export function providedModules(modules = {}, packages = {}) {
 
     const name = packageOf(id);
 
-    if (isPinnedAway(name, versions)) return false;
+    if (isPinnedAway(name, versions, packages)) return false;
 
-    return !(packages[name]?.builtWith ?? []).some((other) => isPinnedAway(other, versions));
+    return !(packages[name]?.builtWith ?? []).some((other) =>
+      isPinnedAway(other, versions, packages)
+    );
   }
 
   const plugin = liveModules('repl-sdk:provided', 'manual', (id, { versions }) =>
