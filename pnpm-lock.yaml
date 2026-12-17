@@ -280,8 +280,8 @@ importers:
         specifier: ^0.50.0
         version: 0.50.0
       '@nullvoxpopuli/ember-vite':
-        specifier: ^2.3.1
-        version: 2.3.1(257685159e69d858476170f9c4b2a1e4)
+        specifier: ^2.4.0
+        version: 2.4.0(257685159e69d858476170f9c4b2a1e4)
       '@nullvoxpopuli/eslint-configs':
         specifier: ^7.1.0
         version: 7.1.0(e9152beeff524fcc7f549d862ae26677)
@@ -536,8 +536,8 @@ importers:
         specifier: ^0.50.0
         version: 0.50.0
       '@nullvoxpopuli/ember-vite':
-        specifier: ^2.3.1
-        version: 2.3.1(257685159e69d858476170f9c4b2a1e4)
+        specifier: ^2.4.0
+        version: 2.4.0(257685159e69d858476170f9c4b2a1e4)
       '@nullvoxpopuli/eslint-configs':
         specifier: ^7.1.0
         version: 7.1.0(e9152beeff524fcc7f549d862ae26677)
@@ -3262,11 +3262,11 @@ packages:
       rolldown:
         optional: true
 
-  '@nullvoxpopuli/ember-vite@2.3.1':
-    resolution: {integrity: sha512-rkzQNeLtfGwg/3c2UWUfOabpovSEH+rdqRf8vuSWN0dQfVao2P4RzztqUnPRv4Fc+gsYZfUUJfimtIVbmKeBTw==}
+  '@nullvoxpopuli/ember-vite@2.4.0':
+    resolution: {integrity: sha512-HmxytUpLWfJ4nz8lN4CGhnhSJdvEiBZsWdJXf97NGXr87I6rnb7B7ADAoRZQEf8IY/KDwYpLCsdE2kLz9HPPSA==}
     engines: {node: '>= 24'}
     peerDependencies:
-      vite: '>= 8'
+      vite: '>= 8.4.4'
 
   '@nullvoxpopuli/eslint-configs@7.1.0':
     resolution: {integrity: sha512-IUD8gVRG4sk2oGyTXTNMz7spuAaQYg3lgeZm2ho23sB4IGQFzNLSG87pjP1MQ1g7F2W6DCttHS7DcfXNNjaotA==}
@@ -12029,7 +12029,7 @@ snapshots:
       - '@babel/runtime'
       - vite
 
-  '@nullvoxpopuli/ember-vite@2.3.1(257685159e69d858476170f9c4b2a1e4)':
+  '@nullvoxpopuli/ember-vite@2.4.0(257685159e69d858476170f9c4b2a1e4)':
     dependencies:
       '@babel/core': 8.1.3
       '@embroider/core': 4.6.10(@glint/template@1.11.2)
