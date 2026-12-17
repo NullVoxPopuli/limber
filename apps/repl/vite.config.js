@@ -207,13 +207,6 @@ export default defineConfig({
             maxSize: 1024 * 1024,
             priority: 9,
           },
-          {
-            name: 'uncommon',
-            minShareCount: 2,
-            minSize: 10000,
-            maxSize: 1024 * 1024,
-            priority: 5,
-          },
         ],
       },
     }),
