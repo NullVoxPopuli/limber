@@ -1,5 +1,44 @@
 # Changelog
 
+## Release (2026-12-23)
+
+* ember-repl 8.3.1 (patch)
+* limber-ui 4.3.1 (patch)
+* repl-sdk 3.0.1 (patch)
+* codemirror-lang-glimdown 2.0.6 (patch)
+* codemirror-lang-glimmer-js 2.0.6 (patch)
+* codemirror-lang-glimmer 2.0.6 (patch)
+
+#### :bug: Bug Fix
+* `ember-repl`, `limber-ui`
+  * [#2368](https://github.com/NullVoxPopuli/limber/pull/2368) [BREAKING] ember-repl: upgrade ember-primitives to 0.71.0 ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+
+#### :memo: Documentation
+* Other
+  * [#2360](https://github.com/NullVoxPopuli/limber/pull/2360) Editor controls: text labels on touch screens ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+  * [#2361](https://github.com/NullVoxPopuli/limber/pull/2361) Update unplugin-icons to 24.0.1 ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+  * [#2358](https://github.com/NullVoxPopuli/limber/pull/2358) Upgrade nvp.ui to 0.22.2 ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+  * [#2357](https://github.com/NullVoxPopuli/limber/pull/2357) Docs: show the repl-sdk compiler tabs vertically ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+  * [#2356](https://github.com/NullVoxPopuli/limber/pull/2356) Docs: the plain code block has the same padding as the highlighted one ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+  * [#2355](https://github.com/NullVoxPopuli/limber/pull/2355) Docs: use the nvp.ui Header for the docs nav ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+* `repl-sdk`
+  * [#2364](https://github.com/NullVoxPopuli/limber/pull/2364) repl-sdk: use the host's Ember for a pin that the host provides ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+
+#### :house: Internal
+* Other
+  * [#2367](https://github.com/NullVoxPopuli/limber/pull/2367) Upgrade nvp.ui to 0.26 ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+  * [#2366](https://github.com/NullVoxPopuli/limber/pull/2366) ember-vite 2.4.0: inline small shared chunks ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+  * [#2359](https://github.com/NullVoxPopuli/limber/pull/2359) Upgrade nvp.ui to 0.23.0 ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+* `ember-repl`, `limber-ui`, `repl-sdk`, `codemirror-lang-glimdown`, `codemirror-lang-glimmer-js`, `codemirror-lang-glimmer`
+  * [#2365](https://github.com/NullVoxPopuli/limber/pull/2365) Vite 8.4.4, and drop the uncommon chunk group ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+* `ember-repl`, `limber-ui`
+  * [#2362](https://github.com/NullVoxPopuli/limber/pull/2362) Upgrade ember-source to 7.6.0-beta.1 and drop the Helper type patch ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+  * [#2350](https://github.com/NullVoxPopuli/limber/pull/2350) Use nvp.ui components in the limber apps ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+  * [#2353](https://github.com/NullVoxPopuli/limber/pull/2353) Upgrade ember-source to 7.6.0-alpha.7 and ember-content-mapper to 0.7.0 ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+
+#### Committers: 1
+- @NullVoxPopuli's reduced-access machine account for AI usage ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+
 ## Release (2026-11-25)
 
 * ember-repl 8.3.0 (minor)
