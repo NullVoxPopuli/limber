@@ -7,6 +7,28 @@
 
 Docs are here: https://limber.glimdown.com/docs/ember-repl
 
+## Compatibility
+
+- Vite 6+
+- ember-source 7.1+, or 6.8+ with [the `element` polyfill](#ember-older-than-71)
+
+### Ember older than 7.1
+
+`ember-repl` makes `ember-primitives` available to the code it compiles, and `ember-primitives` uses the `element` keyword, which is built in from ember-source 7.1. For older versions, install `ember-element-helper` 1.1 or newer, and add its template transform to `babel-plugin-ember-template-compilation`:
+
+```js
+// babel.config.mjs
+export default {
+  plugins: [
+    [
+      "babel-plugin-ember-template-compilation",
+      { transforms: ["ember-element-helper/template-transform" /* ... */] },
+    ],
+    // ...
+  ],
+};
+```
+
 ## Security
 
 Many developers know that evaluating runnable user input is a huge security risk.

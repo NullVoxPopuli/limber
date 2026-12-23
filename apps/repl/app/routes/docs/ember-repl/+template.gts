@@ -6,6 +6,16 @@ import { Type } from '../support/type.gts';
 
 const samples = {
   setup: {
+    polyfill: `// babel.config.mjs
+export default {
+  plugins: [
+    [
+      'babel-plugin-ember-template-compilation',
+      { transforms: ['ember-element-helper/template-transform' /* ... */] },
+    ],
+    // ...
+  ],
+};`,
     basic: `import { setupCompiler } from 'ember-repl';
 
 export default class Application extends Route {
@@ -169,8 +179,26 @@ class Demo extends Component {
 
     <ul>
       <li><code>vite</code> @ ^6+ | only vite-using ember projects are supported</li>
-      <li><code>ember-source</code> @ ^6.8+</li>
+      <li><code>ember-source</code>
+        @ ^7.1+, or ^6.8+ with the
+        <code>element</code>
+        polyfill</li>
     </ul>
+
+    <code>ember-repl</code>
+    makes
+    <code>ember-primitives</code>
+    available to the code it compiles, and
+    <code>ember-primitives</code>
+    uses the
+    <code>element</code>
+    keyword, which is built in from
+    <code>ember-source</code>
+    7.1. For older versions, install
+    <code>ember-element-helper</code>
+    1.1 or newer, and add its template transform:
+
+    <Highlighted @format="js" @code={{samples.setup.polyfill}} />
 
     It's
     <em>possible</em>

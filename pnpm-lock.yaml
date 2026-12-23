@@ -37,7 +37,7 @@ overrides:
   rollup-plugin-dts: ^6.5.1
   '@codemirror/view': 6.39.12
   decorator-transforms: ^2.4.0
-  ember-primitives: ^0.68.1
+  ember-primitives: ^0.71.0
   kolay: github:universal-ember/kolay#dist
   kolay>ember-repl: ^8.0.0
   side-channel: npm:@nolyfill/side-channel@^1
@@ -144,8 +144,8 @@ importers:
         specifier: ^4.2.0
         version: 4.3.0(@babel/core@8.1.3)
       ember-primitives:
-        specifier: ^0.68.1
-        version: 0.68.1(cab254629e6d43cca11889eb62577abf)
+        specifier: ^0.71.0
+        version: 0.71.0(cab254629e6d43cca11889eb62577abf)
       ember-repl:
         specifier: workspace:*
         version: link:../../packages/ember-repl
@@ -457,8 +457,8 @@ importers:
         specifier: ^4.2.0
         version: 4.3.0(@babel/core@8.1.3)
       ember-primitives:
-        specifier: ^0.68.1
-        version: 0.68.1(cab254629e6d43cca11889eb62577abf)
+        specifier: ^0.71.0
+        version: 0.71.0(cab254629e6d43cca11889eb62577abf)
       ember-repl:
         specifier: latest
         version: 8.2.3(8cb5b536fd882e78dec6aa675e0da840)
@@ -742,8 +742,8 @@ importers:
         specifier: ^4.2.0
         version: 4.3.0(@babel/core@8.1.3)
       ember-primitives:
-        specifier: ^0.68.1
-        version: 0.68.1(cab254629e6d43cca11889eb62577abf)
+        specifier: ^0.71.0
+        version: 0.71.0(cab254629e6d43cca11889eb62577abf)
       ember-resources:
         specifier: ^7.1.0
         version: 7.1.0(0e735e680406b46d53eafc0d846a9f2e)
@@ -854,8 +854,8 @@ importers:
         specifier: ^2.4.0
         version: 2.4.0(@babel/core@8.1.3)
       ember-primitives:
-        specifier: ^0.68.1
-        version: 0.68.1(cab254629e6d43cca11889eb62577abf)
+        specifier: ^0.71.0
+        version: 0.71.0(cab254629e6d43cca11889eb62577abf)
       ember-resources:
         specifier: ^7.1.0
         version: 7.1.0(0e735e680406b46d53eafc0d846a9f2e)
@@ -1132,8 +1132,8 @@ importers:
         specifier: ^0.7.0
         version: 0.7.0(810b0334049529e4511198126b5f99f2)
       ember-primitives:
-        specifier: ^0.68.1
-        version: 0.68.1(cab254629e6d43cca11889eb62577abf)
+        specifier: ^0.71.0
+        version: 0.71.0(cab254629e6d43cca11889eb62577abf)
       ember-resources:
         specifier: ^7.1.0
         version: 7.1.0(0e735e680406b46d53eafc0d846a9f2e)
@@ -6064,9 +6064,6 @@ packages:
     resolution: {integrity: sha512-3slTltQV5ke53t3YVP2GYoswsQ6y+lhuVzKmt09tbEx91DapG8I/xa8W5OA0StvcQlavL3/vHrz/vCQEFs8bBA==}
     engines: {node: 14.* || 16.* || >= 18}
 
-  ember-element-helper@1.0.0:
-    resolution: {integrity: sha512-CJLe9tKet0vk1zTyJxzCyWNwh0CbjWGvCzwsB4uAgfsBzIiQLFcJBTsZbMFqVm0KXtZv+VSjSSXIJplZKtu6qg==}
-
   ember-eslint-parser@0.14.9:
     resolution: {integrity: sha512-42TiXJU7qK0xYokRhXyBYffId9u5gPokzQm28sCs5lRgj+XeYpdKUnpZuMpGwtPQs0TNGTS9UknBhDtOksqLFA==}
     engines: {node: '>=16.0.0'}
@@ -6126,8 +6123,8 @@ packages:
     resolution: {integrity: sha512-fedRHUsvq8tIZgOii8jTrfAyeq+la/9H5eAzhNNwEyzo7nDMmqK2SxsyBUGXprd8fOacsPabLlzlucMi/4mUpA==}
     engines: {node: 16.* || >= 18}
 
-  ember-primitives@0.68.1:
-    resolution: {integrity: sha512-TdpD+ucTh355klLkWu1nLQuuIJR8UOxVSjyfB2iJ6icNU2PYIXp1PTMW1fgTQkjwqA1252JSdgcYlYtJFQQ6nQ==}
+  ember-primitives@0.71.0:
+    resolution: {integrity: sha512-ke4q1f3NuRuvh9UBo1lBvjWnbqOF8FstCZOls34aqVWnyBosPfjyiSvW/y1ZJRGCcDTJJdFUurljUGGKc+Q+rQ==}
     hasBin: true
     peerDependencies:
       '@ember/test-helpers': '>= 3.2.0'
@@ -14881,7 +14878,7 @@ snapshots:
       decorator-transforms: 2.4.0(@babel/core@8.1.3)
       ember-element-helper: 0.8.8
       ember-modifier: 4.3.0(@babel/core@8.1.3)
-      ember-primitives: 0.68.1(cab254629e6d43cca11889eb62577abf)
+      ember-primitives: 0.71.0(cab254629e6d43cca11889eb62577abf)
     transitivePeerDependencies:
       - '@babel/core'
       - '@ember/test-helpers'
@@ -14909,16 +14906,6 @@ snapshots:
   ember-element-helper@0.8.8:
     dependencies:
       '@embroider/addon-shim': 1.11.0
-
-  ember-element-helper@1.0.0(383743a64cc941a78cbd09d85e721ba6):
-    dependencies:
-      '@embroider/addon-shim': 1.11.0
-      '@embroider/macros': 1.21.4(@glint/template@1.11.2)
-      decorator-transforms: 2.4.0(@babel/core@8.1.3)
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@glint/template'
-      - supports-color
 
   ember-eslint-parser@0.14.9(096144304fe6d40f29a12ab115295ff1):
     dependencies:
@@ -15034,7 +15021,7 @@ snapshots:
       ember-concurrency: 5.3.0(383743a64cc941a78cbd09d85e721ba6)
       ember-gesture-modifiers: 6.1.0(91f6b4d3d566b40329bd741f68ed6b2a)
       ember-modifier: 4.3.0(@babel/core@8.1.3)
-      ember-primitives: 0.68.1(cab254629e6d43cca11889eb62577abf)
+      ember-primitives: 0.71.0(cab254629e6d43cca11889eb62577abf)
       tracked-built-ins: 4.1.2(@babel/core@8.1.3)
       wobble: 1.5.1
     transitivePeerDependencies:
@@ -15069,15 +15056,13 @@ snapshots:
       '@embroider/addon-shim': 1.11.0
       '@simple-dom/document': 1.4.0
 
-  ember-primitives@0.68.1(cab254629e6d43cca11889eb62577abf):
+  ember-primitives@0.71.0(cab254629e6d43cca11889eb62577abf):
     dependencies:
-      '@babel/runtime': 7.29.7
       '@ember/test-waiters': 4.1.2
       '@embroider/addon-shim': 1.11.0
       '@floating-ui/dom': 1.8.0
       '@glimmer/component': 2.2.1
       decorator-transforms: 2.4.0(@babel/core@8.1.3)
-      ember-element-helper: 1.0.0(383743a64cc941a78cbd09d85e721ba6)
       ember-modifier: 4.3.0(@babel/core@8.1.3)
       ember-resources: 7.1.0(0e735e680406b46d53eafc0d846a9f2e)
       form-data-utils: 0.6.0
@@ -15112,7 +15097,7 @@ snapshots:
       codemirror: 6.0.2
       content-tag: 4.2.0
       decorator-transforms: 2.4.0(@babel/core@8.1.3)
-      ember-primitives: 0.68.1(cab254629e6d43cca11889eb62577abf)
+      ember-primitives: 0.71.0(cab254629e6d43cca11889eb62577abf)
       ember-resolver: 13.2.0
       ember-resources: 7.1.0(0e735e680406b46d53eafc0d846a9f2e)
       repl-sdk: 2.0.0(93d4969b5698d0d4464d33ccc0660007)
@@ -16636,7 +16621,7 @@ snapshots:
       content-tag: 4.2.0
       decorator-transforms: 2.4.0(@babel/core@8.1.3)
       ember-modifier: 4.3.0(@babel/core@8.1.3)
-      ember-primitives: 0.68.1(cab254629e6d43cca11889eb62577abf)
+      ember-primitives: 0.71.0(cab254629e6d43cca11889eb62577abf)
       ember-repl: 8.2.3(8cb5b536fd882e78dec6aa675e0da840)
       ember-resources: 7.1.0(0e735e680406b46d53eafc0d846a9f2e)
       globby: 16.2.3
@@ -17576,7 +17561,7 @@ snapshots:
       decorator-transforms: 2.4.0(@babel/core@8.1.3)
       ember-mobile-menu: 6.1.0(7ed48e8667c0429c3e7ad89079c6f11e)
       ember-modifier: 4.3.0(@babel/core@8.1.3)
-      ember-primitives: 0.68.1(cab254629e6d43cca11889eb62577abf)
+      ember-primitives: 0.71.0(cab254629e6d43cca11889eb62577abf)
       ember-resources: 7.1.0(0e735e680406b46d53eafc0d846a9f2e)
       reactiveweb: 1.9.1(635b7a186dc52822d6db62598fd78a79)
       tabster: 8.7.0
