@@ -1,5 +1,15 @@
 # Changelog
 
+## Release (2026-12-24)
+
+
+
+#### :bug: Bug Fix
+* [#2369](https://github.com/NullVoxPopuli/limber/pull/2369) Send a JSON:API document when shortening a URL ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+
+#### Committers: 1
+- @NullVoxPopuli's reduced-access machine account for AI usage ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+
 ## Release (2026-12-23)
 
 * ember-repl 8.3.1 (patch)
