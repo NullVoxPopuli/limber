@@ -25,10 +25,17 @@ export async function shortenUrl(url: string) {
       Accept: 'application/vnd.api+json',
       'Content-Type': 'application/vnd.api+json',
     },
-    body: JSON.stringify({ originalUrl: url }),
+    body: JSON.stringify({ data: { type: 'link', attributes: { original: url } } }),
   });
 
   const json = await response.json();
+
+  if (!response.ok) {
+    const [error] = json.errors;
+
+    throw new Error(error.detail ?? error.title);
+  }
+
   const shortUrl = json.data.attributes.shortUrl;
 
   /**
