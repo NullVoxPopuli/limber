@@ -60,10 +60,29 @@ async function gunzip(gzipped) {
  * @returns {Promise<{ [path: string]: { text: string } }>}
  */
 export async function untar(gzipped) {
-  const bytes = await gunzip(gzipped);
-
   /** @type {{ [path: string]: { text: string } }} */
   const files = {};
+
+  for (const [path, data] of await untarBytes(gzipped)) {
+    files[path] = { text: decoder.decode(data) };
+  }
+
+  return files;
+}
+
+/**
+ * `untar` for packages with files that are not text, such as wasm.
+ *
+ * The arrays are views of one buffer, the whole unpacked archive.
+ *
+ * @param {ArrayBuffer} gzipped
+ * @returns {Promise<Map<string, Uint8Array<ArrayBuffer>>>}
+ */
+export async function untarBytes(gzipped) {
+  const bytes = await gunzip(gzipped);
+
+  /** @type {Map<string, Uint8Array<ArrayBuffer>>} */
+  const files = new Map();
 
   /** @type {string | undefined} */
   let longName;
@@ -101,10 +120,7 @@ export async function untar(gzipped) {
      */
     if (type !== '0' && type !== '\0') continue;
 
-    const inPackage = path.slice(path.indexOf('/') + 1);
-    const text = decoder.decode(data);
-
-    files[inPackage] = { text };
+    files.set(path.slice(path.indexOf('/') + 1), data);
   }
 
   return files;

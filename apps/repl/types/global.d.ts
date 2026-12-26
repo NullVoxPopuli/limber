@@ -31,3 +31,22 @@ declare module 'virtual:bundled-versions' {
   const versions: Record<string, string>;
   export default versions;
 }
+
+/**
+ * ember-content-mapper has no types for its own modules.
+ */
+declare module 'ember-content-mapper/src/requests/transform.js' {
+  export function transform(params: {
+    projectHandle: number;
+    fileName: string;
+    content: string;
+  }): unknown;
+}
+
+declare module 'ember-content-mapper/src/util/projects.js' {
+  export const projects: Map<number, unknown>;
+}
+
+declare module 'ember-content-mapper/src/util/references.js' {
+  export function buildReferencePrefix(emberSourceVersion: string | undefined): string;
+}

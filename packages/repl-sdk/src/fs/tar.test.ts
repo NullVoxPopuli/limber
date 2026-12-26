@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { untar } from './tar.js';
+import { untar, untarBytes } from './tar.js';
 
 const encoder = new TextEncoder();
 
@@ -95,5 +95,21 @@ describe('untar', () => {
     );
 
     expect(Object.keys(files)).toEqual(['lib/a.js']);
+  });
+});
+
+describe('untarBytes', () => {
+  it('leaves bytes that are not text alone', async () => {
+    const wasm = Uint8Array.from([0x00, 0x61, 0x73, 0x6d, 0xff, 0xfe]);
+    const [header, data] = entry({ name: 'package/lib/a.wasm', data: '123456' }) as [
+      Uint8Array,
+      Uint8Array,
+    ];
+
+    data.set(wasm);
+
+    const files = await untarBytes(await tarball([header, data]));
+
+    expect(files.get('lib/a.wasm')).toEqual(wasm);
   });
 });

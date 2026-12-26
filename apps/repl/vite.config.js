@@ -1,3 +1,5 @@
+import { fileURLToPath } from 'node:url';
+
 import svgJar from '@svg-jar/plugin/vite';
 import icons from 'unplugin-icons/vite';
 import { defineConfig } from 'vite';
@@ -68,7 +70,42 @@ function preloadShikiWorker() {
   };
 }
 
+/**
+ * Glint and ember-content-mapper are written for Node.
+ * In the type checking worker, they get stand-ins for the Node modules they import.
+ *
+ * oxc-parser gets its wasm build. Package managers skip that build,
+ * because it is for no platform they know, so it is a dependency of this app.
+ */
+function typeCheckingWorker() {
+  const standIns = {
+    'node:fs': '/app/routes/edit/editor/typescript/node-fs.ts',
+    'node:module': '/app/routes/edit/editor/typescript/node-module.ts',
+    'node:path': 'path-browserify',
+    'oxc-parser': '@oxc-parser/binding-wasm32-wasi/browser-bundle.js',
+  };
+
+  return {
+    name: 'type-checking-worker',
+    enforce: 'pre',
+    resolveId(id) {
+      const standIn = standIns[id];
+
+      if (!standIn) return;
+
+      const importer = fileURLToPath(import.meta.url);
+
+      return this.resolve(standIn.replace(/^\//, './'), importer, { skipSelf: true });
+    },
+  };
+}
+
 export default defineConfig({
+  worker: {
+    // The wasm dependencies of the type checking worker load with top level await.
+    format: 'es',
+    plugins: () => [typeCheckingWorker()],
+  },
   build: {
     /**
      * Older targets make the CSS minifier replace light-dark() with variables.
