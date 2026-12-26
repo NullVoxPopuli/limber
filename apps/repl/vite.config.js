@@ -145,9 +145,8 @@ export default defineConfig(({ mode }) => ({
   },
   plugins: [
     analyzer({
-      // Always on for production, because the app links to /bundle.html.
-      // For development builds, opt in with ANALYZE=1.
-      enabled: mode === 'production' || process.env.ANALYZE === '1',
+      // The deployed app links to /bundle.html. Test builds don't need it, and it doubles their time.
+      enabled: mode === 'production',
       fileName: 'bundle.html',
       analyzerMode: 'static',
       openAnalyzer: false,

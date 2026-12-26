@@ -54,11 +54,7 @@
     /////////////////////////////////////////////////
     /////////////////////////////////////////////////
     "build:prod": { "outputs": ["dist/**"], "dependsOn": ["^build"] },
-    "build:test": {
-      "env": ["ANALYZE"],
-      "outputs": ["dist/**", "dist-tests/**"],
-      "dependsOn": ["^build"]
-    },
+    "build:test": { "outputs": ["dist/**", "dist-tests/**"], "dependsOn": ["^build"] },
     "build": {
       "outputs": ["dist/**", "declarations/**"],
       "dependsOn": ["^build"]
