@@ -68,7 +68,7 @@ function preloadShikiWorker() {
   };
 }
 
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
   build: {
     /**
      * Older targets make the CSS minifier replace light-dark() with variables.
@@ -145,7 +145,9 @@ export default defineConfig({
   },
   plugins: [
     analyzer({
-      enabled: true,
+      // Always on for production, because the app links to /bundle.html.
+      // For development builds, opt in with ANALYZE=1.
+      enabled: mode === 'production' || process.env.ANALYZE === '1',
       fileName: 'bundle.html',
       analyzerMode: 'static',
       openAnalyzer: false,
@@ -235,4 +237,4 @@ export default defineConfig({
   ssr: {
     noExternal: [/./],
   },
-});
+}));
