@@ -8,6 +8,8 @@ import { getCompiler } from 'ember-repl';
 
 import { editorFormatOf } from '#app/languages.gts';
 
+import { isChecked } from './typescript/project.ts';
+
 import type RouterService from '@ember/routing/router-service';
 import type EditorService from 'limber/services/editor';
 
@@ -131,6 +133,20 @@ class CodeMirror extends Modifier<Signature> {
   };
 
   /**
+   * TypeScript is a large download, so only a project that starts from a gts file gets it.
+   */
+  get #typeCheckedFile() {
+    if (isDestroyed(this) || isDestroying(this)) return;
+
+    const { format, text, files, versions, entryName, activePath } = this.editor;
+    const path = activePath ?? entryName;
+
+    if (format !== 'gts' || !isChecked(path)) return;
+
+    return { path, files: { ...files, [entryName]: text ?? '' }, versions };
+  }
+
+  /**
    * We don't allow this to run more than once.
    * The editor has to be managed imperatively / with callbacks
    * from this point forward
@@ -163,12 +179,17 @@ class CodeMirror extends Modifier<Signature> {
     element.setAttribute('data-format', formatFromURL);
 
     // The theme imports CodeMirror, which must stay out of the first page load.
-    const [{ syntaxHighlighting }, { EditorView }, { HorizonSyntaxTheme, HorizonTheme }] =
-      await Promise.all([
-        import('@codemirror/language'),
-        import('@codemirror/view'),
-        import('./theme.ts'),
-      ]);
+    const [
+      { syntaxHighlighting },
+      { EditorView },
+      { HorizonSyntaxTheme, HorizonTheme },
+      { typeScript },
+    ] = await Promise.all([
+      import('@codemirror/language'),
+      import('@codemirror/view'),
+      import('./theme.ts'),
+      import('./typescript/extension.ts'),
+    ]);
 
     const measureScrollbar = (scroller: HTMLElement) => {
       const width = scroller.offsetWidth - scroller.clientWidth;
@@ -186,6 +207,17 @@ class CodeMirror extends Modifier<Signature> {
       if (update.geometryChanged) measureScrollbar(update.view.scrollDOM);
     });
 
+    const typeChecking = typeScript({
+      activeFile: () => this.#typeCheckedFile,
+      onError: (error) => {
+        if (isDestroyed(this) || isDestroying(this)) return;
+
+        const message = `Type checking is not available. ${error instanceof Error ? error.message : String(error)}`;
+
+        compiler.messages.push({ type: 'error', message });
+      },
+    });
+
     if (isDestroyed(this) || isDestroying(this)) return;
 
     const { view, setText, setFormat, openDocument, forgetDocument } = await compiler.createEditor(
@@ -194,7 +226,12 @@ class CodeMirror extends Modifier<Signature> {
         text: value,
         format: formatFromURL,
         handleUpdate: updateText,
-        extensions: [HorizonTheme, syntaxHighlighting(HorizonSyntaxTheme), scrollbarWidth],
+        extensions: [
+          HorizonTheme,
+          syntaxHighlighting(HorizonSyntaxTheme),
+          scrollbarWidth,
+          typeChecking,
+        ],
       }
     );
 

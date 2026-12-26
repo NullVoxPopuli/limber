@@ -108,6 +108,11 @@ export const HorizonTheme = EditorView.theme(
       border: `1px solid ${ui.border}`,
       backgroundColor: ui.backgroundAlt,
     },
+    '.cm-typescript-hover': {
+      padding: '0.25rem 0.5rem',
+      maxWidth: '40rem',
+      whiteSpace: 'pre-wrap',
+    },
     '.cm-tooltip-autocomplete': {
       '& > ul > li[aria-selected]': {
         backgroundColor: ui.shadow,

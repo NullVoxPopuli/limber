@@ -18,6 +18,10 @@
     "./fs/storage": {
       "types": "./src/fs/storage.d.ts",
       "default": "./src/fs/storage.js"
+    },
+    "./fs/tar": {
+      "types": "./src/fs/tar.d.ts",
+      "default": "./src/fs/tar.js"
     }
   },
   "repository": {
