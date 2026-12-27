@@ -17,28 +17,15 @@
   }
 }
 
-.preem__tip {
-  padding: 1rem;
-  background: light-dark(rgb(240 249 255), rgb(23 37 84));
-  color: light-dark(rgb(50, 60, 100), rgb(219 234 254));
-  position: relative;
-  border-radius: 0.25rem;
-
-  .preem__tip__bulb {
-    position: absolute;
-    left: 1rem;
-    top: 1rem;
-    font-size: 1.5rem;
-  }
-  .preem__tip__text {
-    margin: 0;
-    padding-left: 2rem;
-    padding-right: 1.5rem;
-  }
-}
-
 .limber__share {
   --dialog-width: 30rem;
+
+  /**
+   * The default is the primary color, which is red here, so a tip would look like an error.
+   */
+  .nvp__callout {
+    --callout-color: var(--ember-light-blue);
+  }
 }
 
 .limber__share__form {
