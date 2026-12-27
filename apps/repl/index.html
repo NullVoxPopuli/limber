@@ -74,7 +74,7 @@
 
         /*
           The shell paints before app.css loads (boot.ts imports it).
-          These are the values of app.css, so the text does not change when it does.
+          It repeats the values of the app, so nothing changes color or moves when the styles load.
         */
         #initial-shell,
         #initial-shell * {
@@ -101,7 +101,8 @@
         }
         #initial-editor {
           width: 40vw;
-          background: rgba(39, 39, 42);
+          /* --code-bg, the background of the editor */
+          background: #232530;
           color: white;
           padding-right: 2px;
           display: grid;
@@ -110,6 +111,8 @@
         }
         #initial-preview {
           padding-left: 2px;
+          /* --limber-surface, the background of the output */
+          background: light-dark(white, #1c1e26);
           color: light-dark(rgb(39, 39, 42), white);
           display: grid;
           align-items: center;
@@ -131,6 +134,8 @@
         }
         .in-frame #initial-preview {
           padding: 0;
+          /* --color-page-background, the background of the output page */
+          background: light-dark(#eee, #111);
           justify-content: center;
           font-weight: normal;
           font-size: 16px;
