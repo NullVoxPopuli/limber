@@ -95,17 +95,17 @@ Cross-Browser testing provided by <a href='http://browserstack.com' target='_bla
                 </a>
             </td>
             <td align="center">
-                <a href="https://github.com/MehulKChaudhari">
-                    <img src="https://avatars.githubusercontent.com/u/55375534?v=4" width="100;" alt="MehulKChaudhari"/>
-                    <br />
-                    <sub><b>Mehul Kiran Chaudhari</b></sub>
-                </a>
-            </td>
-            <td align="center">
                 <a href="https://github.com/tcjr">
                     <img src="https://avatars.githubusercontent.com/u/142243?v=4" width="100;" alt="tcjr"/>
                     <br />
                     <sub><b>Tom Carter</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/MehulKChaudhari">
+                    <img src="https://avatars.githubusercontent.com/u/55375534?v=4" width="100;" alt="MehulKChaudhari"/>
+                    <br />
+                    <sub><b>Mehul Kiran Chaudhari</b></sub>
                 </a>
             </td>
             <td align="center">
@@ -123,14 +123,21 @@ Cross-Browser testing provided by <a href='http://browserstack.com' target='_bla
                 </a>
             </td>
             <td align="center">
+                <a href="https://github.com/claude">
+                    <img src="https://avatars.githubusercontent.com/u/81847?v=4" width="100;" alt="claude"/>
+                    <br />
+                    <sub><b>Claude</b></sub>
+                </a>
+            </td>
+		</tr>
+		<tr>
+            <td align="center">
                 <a href="https://github.com/kiwiupover">
                     <img src="https://avatars.githubusercontent.com/u/647691?v=4" width="100;" alt="kiwiupover"/>
                     <br />
                     <sub><b>Dave Laird</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/bitxplora">
                     <img src="https://avatars.githubusercontent.com/u/12277485?v=4" width="100;" alt="bitxplora"/>
@@ -166,6 +173,8 @@ Cross-Browser testing provided by <a href='http://browserstack.com' target='_bla
                     <sub><b>Sebastien Stettler</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/therealchiko">
                     <img src="https://avatars.githubusercontent.com/u/1927685?v=4" width="100;" alt="therealchiko"/>
@@ -173,8 +182,6 @@ Cross-Browser testing provided by <a href='http://browserstack.com' target='_bla
                     <sub><b>Chiko</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/johanrd">
                     <img src="https://avatars.githubusercontent.com/u/4601554?v=4" width="100;" alt="johanrd"/>
