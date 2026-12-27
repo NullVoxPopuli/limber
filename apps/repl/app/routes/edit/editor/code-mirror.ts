@@ -194,7 +194,12 @@ class CodeMirror extends Modifier<Signature> {
         text: value,
         format: formatFromURL,
         handleUpdate: updateText,
-        extensions: [HorizonTheme, syntaxHighlighting(HorizonSyntaxTheme), scrollbarWidth],
+        extensions: [
+          HorizonTheme,
+          syntaxHighlighting(HorizonSyntaxTheme),
+          scrollbarWidth,
+          EditorView.contentAttributes.of({ 'aria-label': 'Code editor' }),
+        ],
       }
     );
 

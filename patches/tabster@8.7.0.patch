@@ -1,0 +1,26 @@
+diff --git a/dist/index.js b/dist/index.js
+index cf26364fd8ad59962a8636a6e0bdbccdc3ece88a..d7a83bb49640f89aed41e188bf0418490762bd27 100644
+--- a/dist/index.js
++++ b/dist/index.js
+@@ -1796,7 +1796,7 @@ class Root extends TabsterPart {
+     const win = tabster.getWindow;
+     this.uid = getElementUId(win, element);
+     this._sys = sys;
+-    if (tabster.controlTab || tabster.rootDummyInputs) {
++    if (tabster.rootDummyInputs) {
+       this.addDummyInputs();
+     }
+     const w = win();
+diff --git a/dist/tabster.esm.js b/dist/tabster.esm.js
+index c52bff05d50209316e264cd691f34eae71109c9b..a620bd4b5586a3dfe905e8a6073a0021ab3c28d3 100644
+--- a/dist/tabster.esm.js
++++ b/dist/tabster.esm.js
+@@ -1794,7 +1794,7 @@ class Root extends TabsterPart {
+     const win = tabster.getWindow;
+     this.uid = getElementUId(win, element);
+     this._sys = sys;
+-    if (tabster.controlTab || tabster.rootDummyInputs) {
++    if (tabster.rootDummyInputs) {
+       this.addDummyInputs();
+     }
+     const w = win();
