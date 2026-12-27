@@ -67,6 +67,8 @@ jobs:
       with:
         name: deploy-prep-dist
         if-no-files-found: error
+        # for dist/.well-known
+        include-hidden-files: true
         path: | 
           ./apps/**/dist/**/*
           !node_modules/

@@ -8,6 +8,7 @@ The app has no server side. All compilation happens in the browser of the visito
 
 - [Editor](https://limber.glimdown.com/edit): the playground. The `format` query parameter selects the language, and `t` (plain text) or `c` (compressed text) holds the document.
 - [Output only](https://limber.glimdown.com/output): renders a document with no editor, for an iframe.
+- [Reproduction skill](https://limber.glimdown.com/skills/limber-reproduction/SKILL.md): instructions for agents to make a link to a running reproduction
 
 ## Docs
 

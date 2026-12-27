@@ -1,0 +1,20 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Limber"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:limber.glimdown.com:limber-reproduction:skill",
+      "displayName": "Limber reproductions",
+      "type": "application/agent-skills+md",
+      "url": "https://limber.glimdown.com/skills/limber-reproduction/SKILL.md",
+      "description": "Make a link to a running, editable reproduction of a front-end bug or behavior.",
+      "representativeQueries": [
+        "make a minimal reproduction of this Ember bug that I can link to",
+        "create a runnable link that shows this Svelte component misbehaving",
+        "share a live Vue or React example without setting up a project"
+      ]
+    }
+  ]
+}
