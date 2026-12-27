@@ -187,6 +187,15 @@ export default defineConfig({
             test: /app\/styles\/app\.css/,
             priority: 30,
           },
+          // The code that vite adds for import(). index.html needs it to load boot.ts.
+          // Without a group of its own, it shares a chunk with styles of the app,
+          // and index.html then links those styles, which blocks the paint of the app shell.
+          // build:prod:check fails when that happens.
+          {
+            name: 'preload-helper',
+            test: /vite\/preload-helper/,
+            priority: 30,
+          },
           {
             name: 'editor',
             test: /packages\/syntax\/|node_modules\/(@codemirror|@lezer|codemirror|crelt|style-mod|w3c-keyname)/,
