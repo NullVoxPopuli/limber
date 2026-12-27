@@ -46,7 +46,6 @@
       crossorigin
       href="https://fonts.gstatic.com/s/sourcecodepro/v30/HI_diYsKILxRpg3hIP6sJ7fM7PqPMcMnZFqUwX28DMyQtMlrTA.woff2"
     />
-    <link rel="stylesheet" href="./app/styles/app.css" />
     <!-- VITE_EMBER_SSR_HEAD -->
   </head>
   <body class="syntax-dark syntax-bright">
@@ -73,7 +72,17 @@
           padding: 0;
         }
 
+        /*
+          The shell paints before app.css loads (boot.ts imports it).
+          These are the values of app.css, so the text does not change when it does.
+        */
+        #initial-shell,
+        #initial-shell * {
+          box-sizing: border-box;
+        }
         #initial-shell {
+          font-family: system-ui, Helvetica, Arial, sans-serif;
+          line-height: 1.5;
           height: 100vh;
           width: 100vw;
           display: grid;
@@ -158,19 +167,14 @@
     <!-- VITE_EMBER_SSR_BODY -->
 
     <!--
-      Dynamic imports, so that the browser paints the app shell above before it
-      evaluates the app. With static imports it evaluates the whole module graph
+      A dynamic import, so that the browser paints the app shell above before it
+      evaluates the app. With a static import it evaluates the whole module graph
       first when the scripts are already downloaded, and the shell never shows.
 
       This file is never prerendered (see index.ssg.html), so the app boots from nothing.
     -->
     <script type="module">
-      const [{ default: Application }, { default: environment }] = await Promise.all([
-        import("./app/app.ts"),
-        import("./app/config/environment.ts"),
-      ]);
-
-      Application.create(environment.APP);
+      import("./app/boot.ts");
     </script>
   </body>
 </html>
