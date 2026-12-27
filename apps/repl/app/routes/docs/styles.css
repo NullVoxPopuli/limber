@@ -41,14 +41,6 @@
   }
 }
 
-/**
- * nvp.ui puts the theme class on body, but the canvas takes its color from html.
- * Without this, a window taller than the page shows the light background below it.
- */
-html:has(> body.theme-dark) {
-  --color-page-background: #111;
-}
-
 .centered-content {
   margin-top: 1rem;
   padding-left: 0.5rem;

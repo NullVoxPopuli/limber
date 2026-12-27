@@ -2,6 +2,14 @@
 @tailwind components;
 @tailwind utilities;
 
+/**
+ * The tutorial is light in every color scheme, so it keeps the light colors of nvp.ui.
+ */
+body {
+  --color-page-background: #eee;
+  --color-text: #121212;
+}
+
 html,
 body {
   margin: 0;

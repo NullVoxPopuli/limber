@@ -19,8 +19,7 @@
 /**
  * The nvp.ui components use the Ember color for primary actions.
  *
- * The selector is stronger than the .theme-light and .theme-dark of nvp.ui,
- * so the order of the stylesheets does not matter.
+ * nvp.ui sets the color on :root, so the order of the stylesheets does not matter.
  */
 :root :is(.theme-light, .theme-dark) {
   --color-primary: var(--ember-brand);
