@@ -12,6 +12,7 @@ import { clearFs, storage } from './fs/store.js';
 import {
   DEPS_PREFIX,
   extensionOf,
+  EXTERNAL_PREFIX,
   NODE_MODULES_PREFIX,
   parseNpmUrl,
   parseResolvingUrl,
@@ -21,7 +22,7 @@ import {
   SRC_PREFIX,
 } from './fs/url.js';
 import { fsWorker } from './fs/worker.js';
-import { Pipeline, reexport } from './plugins.js';
+import { isRemote, Pipeline, reexport } from './plugins.js';
 import { externalFiles } from './plugins/external.js';
 import { npm } from './plugins/npm.js';
 import { providedModules } from './plugins/provided.js';
@@ -237,7 +238,7 @@ export class Compiler {
     this.#log(`[resolve] ${id} → ${answer}`);
 
     if (parentUrl.startsWith(SRC_PREFIX)) {
-      this.#reportDependency(this.#packageOf(answer));
+      this.#reportDependency(this.#packageOf(answer, id));
     }
 
     return answer;
@@ -272,7 +273,7 @@ export class Compiler {
       this.#log(`[source] ${id} → ${answer}`);
 
       if (importer.startsWith(SRC_PREFIX)) {
-        this.#reportDependency(this.#packageOf(answer));
+        this.#reportDependency(this.#packageOf(answer, id));
       }
 
       return { url, type: 'js', source: reexport(answer) };
@@ -764,18 +765,19 @@ export class Compiler {
    * No version means that the caller provided the module.
    *
    * @param {string} url
+   * @param {string} id the import that resolved to the URL
    * @returns {undefined | { name: string, version: string | undefined }}
    */
-  #packageOf(url) {
+  #packageOf(url, id) {
     const virtual = parseVirtualUrl(url);
 
     if (virtual) {
       return virtual.kind === 'manual'
         ? { name: this.#provided.packageOf(virtual.name), version: undefined }
-        : undefined;
+        : exactSpecifier(virtual.name);
     }
 
-    return installed.get(url) ?? exactPackage(url);
+    return installed.get(url) ?? exactPackage(url) ?? cdnPackage(url, id);
   }
 
   /**
@@ -873,7 +875,34 @@ function exactPackage(url) {
   if (inDeps) return inDeps;
   if (!url.startsWith(NODE_MODULES_PREFIX)) return;
 
-  const { name, version } = parseSpecifier(url.slice(NODE_MODULES_PREFIX.length));
+  return exactSpecifier(url.slice(NODE_MODULES_PREFIX.length));
+}
+
+/**
+ * The package that a compiler loads from a CDN for a bare import, such as `react`.
+ * A document that imports from a CDN itself has the version in its own text.
+ *
+ *   file:///external/esm.sh/react@19.2.3/es2022/react.mjs
+ *   file:///external/cdn.jsdelivr.net/npm/vue@3.5.16/+esm
+ *
+ * @param {string} url
+ * @param {string} id
+ * @returns {undefined | { name: string, version: string }}
+ */
+function cdnPackage(url, id) {
+  if (isRemote(id) || !url.startsWith(EXTERNAL_PREFIX)) return;
+
+  const path = new URL(url).pathname.replace(/^\/external\/[^/]+\/(npm\/)?\*?/, '');
+
+  return exactSpecifier(path);
+}
+
+/**
+ * @param {string} specifier
+ * @returns {undefined | { name: string, version: string }}
+ */
+function exactSpecifier(specifier) {
+  const { name, version } = parseSpecifier(specifier);
 
   return version && isExactVersion(version) ? { name, version } : undefined;
 }
