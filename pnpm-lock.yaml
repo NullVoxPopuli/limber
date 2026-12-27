@@ -165,8 +165,8 @@ importers:
         specifier: ^1.5.0
         version: 1.5.0
       nvp.ui:
-        specifier: ^0.33.0
-        version: 0.33.0(a46572257a21f62c9ba5565b47eff285)
+        specifier: ^0.33.1
+        version: 0.33.1(a46572257a21f62c9ba5565b47eff285)
       path-browserify:
         specifier: ^1.0.1
         version: 1.0.1
@@ -472,8 +472,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/limber-ui
       nvp.ui:
-        specifier: ^0.33.0
-        version: 0.33.0(a46572257a21f62c9ba5565b47eff285)
+        specifier: ^0.33.1
+        version: 0.33.1(a46572257a21f62c9ba5565b47eff285)
       reactiveweb:
         specifier: 1.9.1
         version: 1.9.1(635b7a186dc52822d6db62598fd78a79)
@@ -8071,8 +8071,8 @@ packages:
   nth-check@2.1.1:
     resolution: {integrity: sha512-lqjrjmaOoAnWfMmBPL+XNnynZh2+swxiX3WUE0s4yEHI6m+AwrK2UZOimIRl3X/4QctVqS8AiZjFqyOGrMXb/w==}
 
-  nvp.ui@0.33.0:
-    resolution: {integrity: sha512-Pomm1Kl/M0DKLXLr42h/Y2h9L+x5YS40q8qD6eh7AUuoNQ7Q3NvVdEcMY5h3iQT0xTYCYVokhgUqRgGGYZiWsQ==}
+  nvp.ui@0.33.1:
+    resolution: {integrity: sha512-lhMh5HZ34HmtfPL44myG4r5vGjRbq06cCkmDTtNhiVLFGaR0p7ezrWiLBLLfmgeMSmKBFMC01GtunyW6msW7bg==}
     peerDependencies:
       '@ember/test-helpers': '>= 5.4.1'
       '@glimmer/component': ^2.2.1
@@ -10397,7 +10397,7 @@ snapshots:
   '@babel/generator@8.0.5':
     dependencies:
       '@babel/parser': 8.0.5
-      '@babel/types': 8.0.5
+      '@babel/types': 8.1.3
       '@jridgewell/gen-mapping': 0.4.0-beta.0
       '@jridgewell/trace-mapping': 0.3.31
       '@types/jsesc': 2.5.1
@@ -10600,7 +10600,7 @@ snapshots:
 
   '@babel/parser@8.0.5':
     dependencies:
-      '@babel/types': 8.0.5
+      '@babel/types': 8.1.3
 
   '@babel/parser@8.1.3':
     dependencies:
@@ -11383,7 +11383,7 @@ snapshots:
   '@emnapi/core@1.10.0':
     dependencies:
       '@emnapi/wasi-threads': 1.2.1
-      tslib: 2.8.1
+      tslib: 2.9.1
     optional: true
 
   '@emnapi/core@1.9.2':
@@ -11394,7 +11394,7 @@ snapshots:
 
   '@emnapi/runtime@1.10.0':
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
     optional: true
 
   '@emnapi/runtime@1.9.2':
@@ -13731,7 +13731,7 @@ snapshots:
 
   ast-types@0.13.4:
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   async-disk-cache@2.1.0:
     dependencies:
@@ -14778,7 +14778,7 @@ snapshots:
   dot-case@3.0.4:
     dependencies:
       no-case: 3.0.4
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   dunder-proto@1.0.1:
     dependencies:
@@ -16821,7 +16821,7 @@ snapshots:
 
   lower-case@2.0.2:
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   lru-cache@10.4.3: {}
 
@@ -17490,7 +17490,7 @@ snapshots:
   no-case@3.0.4:
     dependencies:
       lower-case: 2.0.2
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   node-emoji@2.2.0:
     dependencies:
@@ -17553,7 +17553,7 @@ snapshots:
     dependencies:
       boolbase: 1.0.0
 
-  nvp.ui@0.33.0(a46572257a21f62c9ba5565b47eff285):
+  nvp.ui@0.33.1(a46572257a21f62c9ba5565b47eff285):
     dependencies:
       '@ember/test-waiters': 4.1.2
       '@glimmer/component': 2.2.1
