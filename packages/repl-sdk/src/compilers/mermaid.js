@@ -26,7 +26,8 @@ export const mermaid = {
     },
   },
   compiler: async (config, api) => {
-    const { default: mermaid } = await api.tryResolve('mermaid');
+    // Only a download, so that a missing mermaid fails before the render. See render.
+    await api.tryResolve('mermaid');
 
     let id = 0;
 
@@ -35,6 +36,8 @@ export const mermaid = {
         return `export default \`${text}\`;`;
       },
       render: async (element, text, _, compiler) => {
+        // Each compile can pin another version. The loader caches each one.
+        const { default: mermaid } = await api.tryResolve('mermaid');
         const { svg } = await mermaid.render('graphDiv' + id++, text);
 
         element.innerHTML = svg;

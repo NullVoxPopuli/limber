@@ -1,7 +1,12 @@
-import { babel } from '../cdn.js';
+import { babel, esmSh } from '../cdn.js';
+import { parseSpecifier } from '../specifier.js';
 import { deCDN } from '../utils.js';
 
+const DEFAULT_VERSION = '19.2.3';
+
 /**
+ * The files that every document needs, without the redirects of esm.sh.
+ *
  * NOTE: react still only publishes CJS to NPM
  */
 const cdn = new Map([
@@ -12,10 +17,42 @@ const cdn = new Map([
 ]);
 
 /**
+ * @type {import('../types.ts').Plugin}
+ */
+const cdnPlugin = {
+  name: 'repl-sdk:react:cdn',
+
+  resolveId(source, _importer, { versions }) {
+    const id = deCDN(source);
+    const { name, version } = parseSpecifier(id);
+
+    if (version || (name !== 'react' && name !== 'react-dom')) return;
+
+    /**
+     * The two only work together at the same version, so a pin of one applies to both.
+     */
+    const react = versions['react'] ?? versions['react-dom'];
+    const reactDom = versions['react-dom'] ?? versions['react'];
+
+    if (!react || !reactDom) {
+      return cdn.get(id) ?? `${esmSh({ [name]: DEFAULT_VERSION }, id)}?dev&target=es2022`;
+    }
+
+    const url = `${esmSh({ react, 'react-dom': reactDom }, id)}?dev&target=es2022`;
+
+    /**
+     * Else react-dom brings the newest react that it accepts,
+     * and hooks fail when a page has two copies of react.
+     */
+    return name === 'react-dom' ? `${url}&external=react` : url;
+  },
+};
+
+/**
  * @type {import('../types.ts').CompilerConfig}
  */
 export const jsx = {
-  plugins: [babel, { name: 'repl-sdk:react:cdn', resolveId: (id) => cdn.get(deCDN(id)) }],
+  plugins: [babel, cdnPlugin],
   codemirror: {
     lang: async () => {
       const { javascript } = await import('@codemirror/lang-javascript');
@@ -24,12 +61,8 @@ export const jsx = {
     },
   },
   compiler: async (config, api) => {
-    const [reactDom, babel] = await api.tryResolveAll([
-      'react-dom/client',
-      '@glimdown/babel-8-lite',
-    ]);
-
-    const { createRoot } = reactDom;
+    // react-dom only downloads here, at the same time as babel. See render.
+    const [babel] = await api.tryResolveAll(['@glimdown/babel-8-lite', 'react-dom/client']);
 
     return {
       async compile(text) {
@@ -60,6 +93,8 @@ export const jsx = {
         return result.code;
       },
       async render(element, component) {
+        // Each compile can pin another version. The loader caches each one.
+        const { createRoot } = await api.tryResolve('react-dom/client');
         const root = createRoot(element);
 
         await new Promise((resolve) => requestAnimationFrame(resolve));
