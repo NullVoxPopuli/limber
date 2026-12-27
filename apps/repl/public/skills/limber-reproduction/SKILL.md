@@ -84,6 +84,68 @@ export default class Demo extends Component {
 
 Imports of npm packages work without an install step, and get the latest version. The frameworks have a default version, which `deps` can change (see below).
 
+### More than one file
+
+A Svelte or Vue file can only define one component, so a reproduction with a parent and a child needs a file for each. The other formats can define several components in one file, but can use more files too.
+
+The first file is the document. It imports the others as `./name.ext`, with the extension, and they can import each other. Put them all in one folder. They can be `.svelte`, `.vue`, `.jsx`, `.gjs`, `.gts`, `.js`, `.css`, or `.json`. Do not import a `.ts` file, because it does not load yet.
+
+For example, `App.svelte` is the document:
+
+```svelte
+<script>
+  import Counter from './Counter.svelte';
+
+  let count = $state(0);
+</script>
+
+<Counter {count} onIncrement={() => count++} />
+```
+
+`Counter.svelte`:
+
+```svelte
+<script>
+  import './styles.css';
+
+  let { count, onIncrement } = $props();
+</script>
+
+<button onclick={onIncrement}>{count}</button>
+```
+
+The same in Vue, with `App.vue` as the document:
+
+```vue
+<script setup>
+import { ref } from 'vue';
+import Counter from './Counter.vue';
+
+const count = ref(0);
+</script>
+
+<template>
+  <Counter :count="count" @increment="count++" />
+</template>
+```
+
+`Counter.vue`:
+
+```vue
+<script setup>
+import './styles.css';
+
+defineProps(['count']);
+defineEmits(['increment']);
+</script>
+
+<template>
+  <button @click="$emit('increment')">{{ count }}</button>
+</template>
+```
+
+Limber ignores the `<style>` block of an imported `.svelte` or `.vue` file. Put those styles in a `.css` file and import it, as above. A `<style>` block in the document itself works.
+
 ## 2. Build the link
 
 Run this with Node, in a scratch directory, after `npm install lz-string`:
@@ -108,6 +170,8 @@ if (others.length) {
 
 console.log(`https://limber.glimdown.com/edit?${params}`);
 ```
+
+Give the document first, then every file that it needs: `node link.mjs svelte App.svelte Counter.svelte styles.css`.
 
 Quote the format in a shell: `node link.mjs 'jsx|react' demo.jsx`.
 
