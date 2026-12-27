@@ -19,7 +19,6 @@ export default class Demo extends Component {
       <input
         type="checkbox"
         checked={{this.value}}
-        class="border"
         {{on 'change' this.update}}
       />
     </label>
@@ -50,8 +49,7 @@ const handleSubmit = ( event) => {
   <form
     {{on 'input' handleInput}}
     {{on 'submit' handleSubmit}}
-    class="grid gap-2"
-    style="max-width: 300px"
+    style="display: grid; gap: 0.5rem; max-width: 300px"
   >
     <label> isChecked
       <input type="checkbox" value="totally checked" name='isChecked'>

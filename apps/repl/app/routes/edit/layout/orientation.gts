@@ -13,8 +13,7 @@ interface Signature {
 export const Orientation: TOC<Signature> = <template>
   <ContainerQuery
     @features={{hash isVertical=(aspectRatio max=1.2)}}
-    {{! grid forces all the contents to take up all available vertical space }}
-    class="grid"
+    class="limber__layout-container"
     {{constrainVertically}}
     as |query|
   >

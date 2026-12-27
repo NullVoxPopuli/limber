@@ -14,14 +14,14 @@ export default class Demo extends Component {
   updateId = (event) => this.id = event.target.value;
 
   <template>
-    <div class="border p-4 grid gap-4">
+    <div style="display: grid; gap: 1rem; padding: 1rem; border: 1px solid">
       <Person @id={{this.id}} />
 
       <label>
         Person ID
         <input
           type='number'
-          class='border px-3 py-2'
+          style='padding: 0.5rem 0.75rem; border: 1px solid'
           value={{this.id}}
           {{on 'input' this.updateId}}>
       </label>

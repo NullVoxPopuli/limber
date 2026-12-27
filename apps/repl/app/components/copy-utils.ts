@@ -47,7 +47,10 @@ export async function copyToClipboard(toCopy: HTMLElement) {
   const pre = toCopy.querySelector('pre');
 
   try {
-    pre?.classList.add('drop-shadow-lg');
+    pre?.style.setProperty(
+      'filter',
+      'drop-shadow(0 10px 8px rgb(0 0 0 / 4%)) drop-shadow(0 4px 3px rgb(0 0 0 / 10%))'
+    );
     Object.assign(toCopy.style, {
       margin: 0,
       display: 'inline-block',
@@ -55,7 +58,7 @@ export async function copyToClipboard(toCopy: HTMLElement) {
     });
     await toClipboard(toCopy);
   } finally {
-    pre?.classList.remove('drop-shadow-lg');
+    pre?.style.removeProperty('filter');
     Object.assign(toCopy.style, {
       margin: 'unset',
       display: 'unset',

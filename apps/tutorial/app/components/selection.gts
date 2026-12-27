@@ -37,15 +37,39 @@ export class Selection extends Component {
   };
 
   <template>
-    <label class="relative w-full">
+    <label class="limber__selection">
       <span class="sr-only">Change tutorial</span>
-      <span
-        class="sr-hidden gap-3 px-4 pointer-events-none absolute z-1 grid h-full w-full grid-flow-col items-center justify-start"
-      >
+      <span class="limber__selection__label">
         <Icon @svg={{MenuIcon}} />
         <span class="limber__selected">{{this.humanSelected}}</span>
       </span>
       <style>
+        .limber__selection {
+          position: relative;
+          width: 100%;
+
+          select {
+            width: 100%;
+            height: 100%;
+            padding: 0.5rem;
+            border: 1px solid #111827;
+            border-radius: 0.25rem;
+            /* The label shows the text, so that it can have an icon. */
+            text-indent: -100000px;
+          }
+        }
+        .limber__selection__label {
+          position: absolute;
+          display: grid;
+          grid-auto-flow: column;
+          align-items: center;
+          justify-content: start;
+          gap: 0.75rem;
+          width: 100%;
+          height: 100%;
+          padding-inline: 1rem;
+          pointer-events: none;
+        }
         .limber__selected {
           text-wrap: nowrap;
           white-space: nowrap;
@@ -54,11 +78,7 @@ export class Selection extends Component {
         }
       </style>
 
-      <select
-        name="tutorial"
-        class="font-lg rounded border-gray-900 p-2 h-full w-full border bg-none indent-[-100000px]"
-        {{on "change" this.handleChange}}
-      >
+      <select name="tutorial" {{on "change" this.handleChange}}>
         {{#each this.docs.grouped.pages as |group|}}
           {{#if (isNotHidden group)}}
 

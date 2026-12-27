@@ -1,18 +1,6 @@
-import { htmlSafe } from '@ember/template';
+import './link.css';
 
 import type { TOC } from '@ember/component/template-only';
-
-const classList = htmlSafe(`
-  inline-block items-center grid-flow-col
-  text-white rounded bg-[var(--code-bg)]
-  px-3 py-2
-  border border-[var(--horizon-border)]
-  hover:underline
-  focus:outline-none focus:ring
-  focus-visible:outline-none focus-visible:ring
-  shadow
-  grid gap-2
-`);
 
 export const Link: TOC<{
   Element: HTMLAnchorElement | HTMLSpanElement;
@@ -30,7 +18,7 @@ export const Link: TOC<{
 }> = <template>
   {{#if @isDisabled}}
 
-    <span class="{{classList}} opacity-30" ...attributes tabindex="0">
+    <span class="limber__link" data-disabled ...attributes tabindex="0">
       {{yield}}
     </span>
 
@@ -39,7 +27,7 @@ export const Link: TOC<{
     {{! href attribute should be passed in to Link }}
     {{! The lints maybe need a runtime integration. }}
     {{! eslint-disable-next-line ember/template-link-href-attributes }}
-    <a class={{classList}} ...attributes>
+    <a class="limber__link" ...attributes>
       {{yield}}
     </a>
 

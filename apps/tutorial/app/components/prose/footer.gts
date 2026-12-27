@@ -15,8 +15,8 @@ const not = (x: unknown) => !x;
 export const FooterContent = <template>
   {{#let (service "docs") as |docs|}}
 
-    <footer class="gap-4 p-2 text-sm drop-shadow-2xl grid bg-[#eee]">
-      <div class="flex w-full items-center justify-between justify-self-end">
+    <footer class="tutorial__prose-footer">
+      <div class="tutorial__prose-footer__actions">
         {{#if docs.selected.hasAnswer}}
           {{#if docs.showAnswer}}
             <UnShowMe />
@@ -39,14 +39,29 @@ export const FooterContent = <template>
 
       {{! If we don't have prose, it's likely the whole folder doesn't exist either }}
       {{#if docs.selected.hasProse}}
-        <ExternalLink
-          href={{editPath docs.currentPath}}
-          class="hover:underline"
-        >
+        <ExternalLink href={{editPath docs.currentPath}}>
           Edit this page
         </ExternalLink>
       {{/if}}
 
     </footer>
+
+    <style>
+      .tutorial__prose-footer {
+        display: grid;
+        gap: 1rem;
+        padding: 0.5rem;
+        background-color: #eee;
+        font-size: 0.875rem;
+        line-height: 1.25rem;
+        filter: drop-shadow(0 25px 25px rgb(0 0 0 / 15%));
+      }
+      .tutorial__prose-footer__actions {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+      }
+    </style>
   {{/let}}
 </template>;

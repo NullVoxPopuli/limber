@@ -5,16 +5,13 @@ export const LoadingError: TOC<{
     error?: string;
   };
 }> = <template>
-  <div
-    data-test-loading-error
-    class="left-4 top-4 rounded border-red-700 bg-red-100 p-4 text-black drop-shadow-md absolute max-w-[40vw] border"
-  >
+  <div data-test-loading-error class="limber__editor__error">
     {{!
       We need this log to get the stack trace, otherwise we have no easy to
       see what happen that caused the StateMachine to error
     }}
     {{! eslint-disable-next-line ember/template-no-log }}
     {{log @error}}
-    <pre class="whitespace-pre-wrap">{{@error}}</pre>
+    <pre>{{@error}}</pre>
   </div>
 </template>;

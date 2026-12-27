@@ -26,7 +26,7 @@ export const Output: TOC<{
   };
 }> = <template>
   <Compiler as |context|>
-    <div class="prose p-4 relative max-w-full" data-test-compiled-output>
+    <div class="prose limber__output" data-test-compiled-output>
       {{!
             The copy menu exists here for two reasons:
              - we need to statically reference this component so that it doesn't get tree-shaken away
@@ -60,6 +60,12 @@ export const Output: TOC<{
   </Compiler>
 
   <style>
+    .prose.limber__output {
+      position: relative;
+      max-width: 100%;
+      padding: 1rem;
+    }
+
     .output__compiler__duration {
       position: absolute;
       top: 0.75rem;

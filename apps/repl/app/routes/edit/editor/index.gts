@@ -36,7 +36,7 @@ export class Editor extends Component {
       @onLayoutChange={{this.editor.persistFilesSize}}
       style={{htmlSafe (concat "--limber-scrollbar-width: " this.editor.scrollbarWidth "px;")}}
     >
-      <Panel class="limber__editor overflow-hidden overflow-y-auto">
+      <Panel class="limber__editor">
         <div class="limber__editor__tab-help">press <Key>esc</Key> to <Key>tab</Key> out</div>
         <div
           class="limber__editor__codemirror"

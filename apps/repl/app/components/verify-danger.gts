@@ -139,7 +139,10 @@ export class VerifyDanger extends Component<{ Blocks: { default: [] } }> {
       {{yield}}
     {{else}}
 
-      <div class="prose p-8 relative grid max-w-full" style="justify-items: center">
+      <div
+        class="prose"
+        style="position: relative; display: grid; justify-items: center; max-width: 100%; padding: 2rem;"
+      >
         <p>Would you like to run the code?</p>
         <Button @variant="primary" @onClick={{allowCodeExecution}}>
           Yes, trust and run this code

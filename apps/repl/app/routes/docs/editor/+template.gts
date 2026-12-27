@@ -214,7 +214,7 @@ const Overview = <template>
       <ExternalLink href="https://guides.emberjs.com/release/components/template-tag-format/">here,
         on the official docs</ExternalLink>
       and via
-      <ExternalLink class="m-0" href="https://tutorial.glimdown.com/">
+      <ExternalLink href="https://tutorial.glimdown.com/">
         the interactive tutorial
       </ExternalLink>
       (which was built using this REPL).

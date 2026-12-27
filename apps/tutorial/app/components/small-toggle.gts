@@ -13,7 +13,7 @@ export const SmallScreenToggle: TOC<{ Element: HTMLButtonElement }> = <template>
 
     <Button
       {{on "click" docs.toggleProse}}
-      class="drop-shadow-md"
+      class="tutorial__toggle"
       ...attributes
     >
       {{#if docs.isViewingProse}}

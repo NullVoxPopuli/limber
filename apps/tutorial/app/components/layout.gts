@@ -1,3 +1,5 @@
+import './layout.css';
+
 import { service } from 'ember-primitives/helpers/service';
 
 import { Editor } from './editor.gts';
@@ -16,22 +18,16 @@ function removeAppShell() {
 
       {{(removeAppShell)}}
 
-      <main
-        class="md:grid-cols-[minmax(min-content,_50%)_1fr] lg:grid-cols-[640px_1fr] grid h-[100dvh] max-h-[100dvh] w-full"
-        data-container
-      >
-        <section
-          class="text-black drop-shadow md:translate-x-0 z-10 flex max-h-[100dvh] max-w-[100dvw] flex-col justify-between border-r border-r-[#ccc] bg-[#eee] transition-transform"
-          data-words
-        >
-          <div class="grid grid-rows-[min-content_1fr]">
+      <main class="tutorial__layout" data-container>
+        <section class="tutorial__words" data-words>
+          <div class="tutorial__words__content">
             <Nav />
             <Prose />
           </div>
           <Footer />
         </section>
-        <Editor class="inset-0 md:static fixed z-0" />
-        <SmallScreenToggle class="bottom-4 right-4 md:hidden fixed z-20" />
+        <Editor class="tutorial__editor" />
+        <SmallScreenToggle />
       </main>
     {{/if}}
   {{/let}}

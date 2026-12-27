@@ -97,7 +97,7 @@ export const Layout: TOC<{
           <Panel
             @size={{initialEditorPercent (qp "editor") horizontallySplit}}
             data-test-editor-panel
-            class="limber__editor-panel relative grid min-h-[38px] min-w-[38px] overflow-hidden"
+            class="limber__editor-panel"
           >
             <Save />
             <Controls
@@ -113,17 +113,13 @@ export const Layout: TOC<{
           </Panel>
 
           {{#if (isResizable state)}}
-            <Handle
-              aria-label="Resize the editor"
-              class="bg-horizon-lavender leading-4 text-white shadow flex items-end justify-end focus:ring-4 focus:outline-none focus-visible:outline-none"
-              style="text-shadow: 1px 1px 1px black"
-            >
+            <Handle aria-label="Resize the editor" class="limber__layout__handle">
               {{if horizontallySplit "⬍" "⬌"}}
             </Handle>
           {{/if}}
 
-          <Panel class="limber__output-panel drop-shadow-inner relative grid overflow-hidden">
-            <div class="relative flex overflow-auto bg-[var(--limber-surface)]" data-test-output>
+          <Panel class="limber__output-panel">
+            <div class="limber__output-panel__content" data-test-output>
 
               {{yield to="output"}}
 

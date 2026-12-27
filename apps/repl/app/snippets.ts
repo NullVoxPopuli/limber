@@ -38,7 +38,7 @@ if you're interested in a tutorial, check out
 
 export const DEFAULT_SNIPPET = `# Welcome!
 
-<p class="hidden sm:block">
+<p>
   Select demos from the menu in the header or write your own custom content and share it with others! ❤️
 </p>
 

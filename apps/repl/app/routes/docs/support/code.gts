@@ -69,7 +69,7 @@ export const snippet = {
 } as const;
 
 export const Tutorial = <template>
-  <ExternalLink class="m-0" href="https://tutorial.glimdown.com/">
+  <ExternalLink href="https://tutorial.glimdown.com/">
     The Tutorial
   </ExternalLink>
 </template>;

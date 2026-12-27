@@ -1,0 +1,31 @@
+.limber__link {
+  display: grid;
+  align-items: center;
+  grid-auto-flow: column;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--horizon-border);
+  border-radius: 0.25rem;
+  color: white;
+  background-color: var(--code-bg);
+  box-shadow:
+    0 1px 3px 0 rgb(0 0 0 / 10%),
+    0 1px 2px -1px rgb(0 0 0 / 10%);
+
+  &:hover {
+    text-decoration-line: underline;
+  }
+
+  &:focus {
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    box-shadow:
+      0 0 0 3px rgb(59 130 246 / 50%),
+      0 1px 3px 0 rgb(0 0 0 / 10%),
+      0 1px 2px -1px rgb(0 0 0 / 10%);
+  }
+
+  &[data-disabled] {
+    opacity: 0.3;
+  }
+}

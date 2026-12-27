@@ -86,6 +86,38 @@
   height: 100%;
 }
 
+.limber__editor__loader {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  align-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  background: rgb(31 41 55 / 40%);
+  font-size: 1.875rem;
+  font-weight: 600;
+  line-height: 2.25rem;
+}
+
+.limber__editor__error {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  max-width: 40vw;
+  padding: 1rem;
+  border: 1px solid rgb(185 28 28);
+  border-radius: 0.25rem;
+  color: black;
+  background: rgb(254 226 226);
+  filter: drop-shadow(0 4px 3px rgb(0 0 0 / 7%)) drop-shadow(0 2px 2px rgb(0 0 0 / 6%));
+
+  pre {
+    white-space: pre-wrap;
+  }
+}
+
 /**
  * The placeholder copies the box model of CodeMirror (gutters, padding, font, wrapping),
  * so the text does not move when the real editor replaces it.
@@ -96,6 +128,7 @@
   margin: -1px;
   width: calc(100% + 2px);
   height: calc(100% + 2px);
+  color: white;
   font-size: 16px;
   line-height: 24px;
 }

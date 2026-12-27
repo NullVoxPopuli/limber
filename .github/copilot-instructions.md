@@ -17,7 +17,7 @@ The project enables users to write, test, and share Ember/Glimmer code directly 
 - **Languages**: TypeScript 5.9.3, JavaScript (ES2022+)
 - **Testing**: Vitest (node), Testem (browser), QUnit
 - **Linting**: ESLint (flat config, with the template rules of eslint-plugin-ember), Prettier
-- **Styling**: TailwindCSS
+- **Styling**: Plain CSS, next to the component that uses it. The shared reset and typography are in `packages/app-support/styles`
 - **Syntax Parsing**: CodeMirror v6, Lezer parsers
 
 ## Repository Structure
@@ -51,7 +51,7 @@ limber/
 ```bash
 pnpm i                     # Install all dependencies (required first step)
 pnpm build                 # Build all apps and packages (uses Turbo caching)
-pnpm start                 # Start all dev servers (REPL + Tutorial + styles)
+pnpm start                 # Start all dev servers (REPL + Tutorial)
 pnpm lint                  # Run all linters (JS, HBS, Prettier, types)
 pnpm lint:fix              # Auto-fix lint issues where possible
 pnpm test                  # Run all tests (node + browser)
@@ -62,7 +62,6 @@ pnpm test                  # Run all tests (node + browser)
 ```bash
 pnpm --filter=limber start        # Start REPL dev server (port 4201)
 pnpm --filter=tutorial start      # Start tutorial dev server (port 4200)
-pnpm --filter=limber-styles start # Watch and compile TailwindCSS
 ```
 
 ### Testing Commands
@@ -145,13 +144,12 @@ pnpm add -w <dependency>                          # Add to workspace root
 
 The easiest way to work on the project:
 ```bash
-pnpm start  # Starts REPL (4201), Tutorial (4200), and style watcher
+pnpm start  # Starts REPL (4201) and Tutorial (4200)
 ```
 
-This runs three processes concurrently:
+This runs two processes concurrently:
 - Tutorial app on http://localhost:4200
 - REPL app on http://localhost:4201
-- TailwindCSS watcher for live style updates
 
 ### Debugging Build Issues
 

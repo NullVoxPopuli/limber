@@ -1,0 +1,122 @@
+/**
+ * Only the resets that the apps, or the code people run in them, rely on.
+ *
+ * Based on the preflight of Tailwind CSS (MIT License, Copyright (c) Tailwind Labs, Inc.)
+ */
+
+/**
+ * With the style and the color set here, a border only needs a border-width.
+ */
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  border: 0 solid #e5e7eb;
+}
+
+html,
+:host {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  tab-size: 4;
+  font-family: system-ui, Helvetica, Arial, sans-serif;
+}
+
+/* nvp.ui sets this too, but its styles load after the app shell shows. */
+body {
+  margin: 0;
+}
+
+hr {
+  color: inherit;
+  border-top-width: 1px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/* Two generic families, because browsers shrink the text of a lone "monospace". */
+code,
+kbd,
+samp,
+pre {
+  font-family: ui-monospace, monospace, monospace;
+  font-size: 1em;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  background-color: transparent;
+}
+
+:where(button:not(:disabled), [role="button"]) {
+  cursor: pointer;
+}
+
+::placeholder {
+  color: #9ca3af;
+}
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre,
+fieldset {
+  margin: 0;
+}
+
+fieldset,
+legend {
+  padding: 0;
+}
+
+img,
+svg,
+video,
+canvas,
+iframe {
+  display: block;
+  vertical-align: middle;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
