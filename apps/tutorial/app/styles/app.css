@@ -30,6 +30,21 @@ iframe {
   height: 100dvh !important;
 }
 
+/**
+ * nvp.ui adds padding to main, which pushes the footer off the bottom of the page.
+ */
+main[data-container] {
+  padding: 0;
+}
+
+/**
+ * The words are light in every color scheme, and so are their form controls.
+ * The editor next to them still follows the system.
+ */
+section[data-words] {
+  color-scheme: light;
+}
+
 section[data-words] [data-prose] pre {
   overflow-x: auto;
 }
