@@ -179,10 +179,9 @@ export default defineConfig({
             test: /highlighting\/shiki\.ts$|node_modules\/(shiki|@shikijs\/(core|engine-javascript|langs|themes|vscode-textmate)|oniguruma-[a-z-]+|regex|regex-[a-z-]+)\//,
             priority: 21,
           },
-          // index.html and index.ssg.html both link app.css, so the module is shared by
-          // two entries. Without a group of its own, the share-count groups merge it into a
-          // chunk with the stylesheets of the whole app, and index.html then links all of
-          // them as blocking, which delays the paint of the app shell.
+          // boot.ts imports app.css first, because the styles of the components override it.
+          // Without a group of its own, app.css shares a chunk with those styles,
+          // and that chunk loads after the ones it has to come before.
           {
             name: 'app-css',
             test: /app\/styles\/app\.css/,
