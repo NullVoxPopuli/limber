@@ -24,7 +24,47 @@ Remove everything that the problem does not need. Render the actual result next 
 | `mermaid`     | A Mermaid diagram                                                                             |
 | `md`          | GitHub-flavored markdown. A code fence such as ` ```gjs live ` renders in place               |
 
-For example, this is a complete `gjs` document:
+Each of these is a complete document.
+
+`jsx|react`:
+
+```jsx
+import { useState } from 'react';
+
+function Demo() {
+  const [count, setCount] = useState(0);
+
+  return <button onClick={() => setCount(count + 1)}>{count}</button>;
+}
+
+export default <Demo />;
+```
+
+`svelte`:
+
+```svelte
+<script>
+  let count = $state(0);
+</script>
+
+<button onclick={() => count++}>{count}</button>
+```
+
+`vue`:
+
+```vue
+<script setup>
+import { ref } from 'vue';
+
+const count = ref(0);
+</script>
+
+<template>
+  <button @click="count++">{{ count }}</button>
+</template>
+```
+
+`gjs`:
 
 ```gjs
 import { tracked } from '@glimmer/tracking';
@@ -42,7 +82,7 @@ export default class Demo extends Component {
 }
 ```
 
-Imports of npm packages work without an install step, and get the latest version.
+Imports of npm packages work without an install step, and get the latest version. The frameworks have a default version, which `deps` can change (see below).
 
 ## 2. Build the link
 
@@ -77,9 +117,9 @@ The query parameters:
 - `c`: the document, compressed with lz-string's `compressToEncodedURIComponent`.
 - `t`: the document as URL-encoded plain text, instead of `c`. Use it when you cannot run lz-string. Never write a `c` value by hand.
 - `f`: other files, as compressed JSON of file name to text. The document imports them as `./name.ext`.
-- `deps`: pinned npm versions, separated by commas, such as `deps=ember-source@6.10.0,ember-modifier@4.2.0`. Pin the versions that the bug report names. `ember-source` must be 6.10 or newer.
+- `deps`: pinned npm versions, separated by commas, such as `deps=react@18.3.1` or `deps=ember-source@6.10.0,ember-modifier@4.2.0`. It works for the frameworks and for any package that the document imports. The Dependencies drawer in the editor shows and changes the same pins.
 
-Limber sets the versions of React, Vue, and Svelte, and `deps` does not change them. If the bug needs another version of one of these, Limber cannot reproduce it.
+Pin the versions that the bug report names. Limber can run React 18 and newer, Svelte 5, Vue 3, and `ember-source` 6.10 and newer. For an older version, say that Limber cannot reproduce it.
 
 ## 3. Check the link before you share it
 
