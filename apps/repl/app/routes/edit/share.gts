@@ -4,9 +4,9 @@ import Component from '@glimmer/component';
 import { tracked } from '@glimmer/tracking';
 import { service } from '@ember/service';
 
-import Lightbulb from '@material-symbols/svg-600/outlined/lightbulb.svg';
 import ShareIcon from '@material-symbols/svg-600/outlined/share.svg';
 import { Button } from 'nvp.ui/button';
+import { Callout } from 'nvp.ui/callout';
 import { Dialog } from 'nvp.ui/dialog';
 import { KeyCombo } from 'nvp.ui/keys';
 
@@ -66,9 +66,10 @@ class ShareForm extends Component {
           <Button @variant="primary" type="submit">Create</Button>
         {{/unless}}
       </div>
-      <Tip>
+      <Callout @variant="tip">
         <KeyCombo @keys={{Array "Ctrl" "S"}} @mac={{Array "Command" "S"}} />
-        will copy a shortened URL to your clipboard.</Tip>
+        will copy a shortened URL to your clipboard.
+      </Callout>
     </form>
   </template>
 
@@ -154,14 +155,4 @@ const ReadonlyField: TOC<{
       {{/if}}
     </span>
   </span>
-</template>;
-
-const Tip: TOC<{
-  Blocks: {
-    default: [];
-  };
-}> = <template>
-  <div class="preem__tip"><Icon @svg={{Lightbulb}} class="preem__tip__bulb" /><p
-      class="preem__tip__text"
-    >{{yield}}</p></div>
 </template>;

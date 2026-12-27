@@ -6,11 +6,10 @@ import { cached } from '@glimmer/tracking';
 import { trackedArray, trackedSet } from '@ember/reactive/collections';
 import { service } from '@ember/service';
 
-import Close from '@material-symbols/svg-600/outlined/close.svg';
 import Delete from '@material-symbols/svg-600/outlined/delete.svg';
 import Package2 from '@material-symbols/svg-600/outlined/package_2.svg';
-import { Drawer } from 'ember-primitives/components/drawer';
 import { Button } from 'nvp.ui/button';
+import { Drawer } from 'nvp.ui/drawer';
 import { ExternalLink } from 'nvp.ui/external-link';
 
 import { Icon } from '#components/icon.gts';
@@ -33,10 +32,30 @@ export const Dependencies = <template>
       <Icon @svg={{Package2}} />
     </Button>
 
-    <d.Drawer class="dependencies-drawer" aria-label="Dependencies">
-      {{#if d.isOpen}}
-        <DependenciesBody @onClose={{d.close}} />
-      {{/if}}
+    <d.Drawer
+      @title="Dependencies"
+      @placement="left"
+      @closeLabel="Close the dependencies drawer"
+      class="dependencies-drawer"
+    >
+      <:default>
+        {{#if d.isOpen}}
+          <DependenciesBody @onClose={{d.close}} />
+        {{/if}}
+      </:default>
+
+      <:footer as |f|>
+        {{#if d.isOpen}}
+          <Button @onClick={{f.close}}>Cancel</Button>
+          {{! The form is in the body of the drawer, so the button names it. }}
+          <Button
+            @variant="primary"
+            type="submit"
+            form="dependencies-form"
+            data-test-apply-dependencies
+          >Apply</Button>
+        {{/if}}
+      </:footer>
     </d.Drawer>
   </Drawer>
 </template>;
@@ -72,89 +91,75 @@ class DependenciesBody extends Component<{ onClose: () => void }> {
     return frame ?? this.status.compiler.dependencies;
   }
 
-  <template>
-    <header><h2>package.json</h2>
-      <Button @variant="bare" @onClick={{@onClose}} aria-label="close the dependencies drawer">
-        <Icon @svg={{Close}} />
-      </Button>
-    </header>
-    <DependenciesForm @loaded={{this.loaded}} @onClose={{@onClose}} />
-  </template>
+  <template><DependenciesForm @loaded={{this.loaded}} @onClose={{@onClose}} /></template>
 }
 
 class DependenciesForm extends Component<{ loaded: Loaded; onClose: () => void }> {
   <template>
-    <form {{on "submit" this.handleSubmit}}>
-      <main>
-        <p>
-          Pin the npm version of a package that the document imports. The comment shows the version
-          that runs now. See
-          <ExternalLink href="/docs/editor#imports">version specifiers</ExternalLink>.
-        </p>
+    <form id="dependencies-form" class="dependencies-form" {{on "submit" this.handleSubmit}}>
+      <p>
+        Pin the npm version of a package that the document imports. The comment shows the version
+        that runs now. See
+        <ExternalLink href="/docs/editor#imports">version specifiers</ExternalLink>.
+      </p>
 
-        <div class="package-json">
-          <div class="line">{</div>
-          <div class="line nested read-only">"name": "repl-document",</div>
-          <div class="line nested">"dependencies": {</div>
-          <div class="entries">
-            {{#each this.rows key="key" as |row index|}}
-              <div class="entry-row" {{on "input" (fn this.keep row)}}>
-                <span class="line"><span class="key"><span class="punct">"</span><input
-                      name="name"
-                      aria-label="Package name"
-                      placeholder="dompurify"
-                      value={{row.name}}
-                      autocomplete="off"
-                      spellcheck="false"
-                      data-test-dependency-name
-                    /><span class="punct">"</span></span><span class="punct">:</span><span
-                    class="value"
-                  ><span class="punct">"</span><input
-                      name="version"
-                      aria-label="Version"
-                      placeholder={{if (this.isBundled row.name) "bundled" "latest"}}
-                      value={{row.version}}
-                      autocomplete="off"
-                      spellcheck="false"
-                      data-test-dependency-version
-                    /><span class="punct">"{{if (this.isLast index) "" ","}}</span></span></span>
-                <span class="comment">
-                  {{#if (this.loadedVersion row.name)}}
-                    <span class="slashes">//</span>
-                  {{/if}}
-                  {{#if (this.loadedVersion row.name)}}
-                    <span class="pointer">↑</span>
-                  {{/if}}
-                  <span class="note" data-test-dependency-loaded>{{this.loadedVersion
-                      row.name
-                    }}</span>
-                </span>
-                <button
-                  type="button"
-                  class="remove"
-                  aria-label="Remove"
-                  data-test-remove-dependency
-                  {{on "click" (fn this.remove row)}}
-                >
-                  <Icon @svg={{Delete}} />
-                </button>
-              </div>
-            {{/each}}
-            <div class="line add-line">
-              <button type="button" class="add" data-test-add-dependency {{on "click" this.add}}>
-                + Add package
+      <div class="package-json">
+        <div class="line">{</div>
+        <div class="line nested read-only">"name": "repl-document",</div>
+        <div class="line nested">"dependencies": {</div>
+        <div class="entries">
+          {{#each this.rows key="key" as |row index|}}
+            <div class="entry-row" {{on "input" (fn this.keep row)}}>
+              <span class="line"><span class="key"><span class="punct">"</span><input
+                    name="name"
+                    aria-label="Package name"
+                    placeholder="dompurify"
+                    value={{row.name}}
+                    autocomplete="off"
+                    spellcheck="false"
+                    data-test-dependency-name
+                  /><span class="punct">"</span></span><span class="punct">:</span><span
+                  class="value"
+                ><span class="punct">"</span><input
+                    name="version"
+                    aria-label="Version"
+                    placeholder={{if (this.isBundled row.name) "bundled" "latest"}}
+                    value={{row.version}}
+                    autocomplete="off"
+                    spellcheck="false"
+                    data-test-dependency-version
+                  /><span class="punct">"{{if (this.isLast index) "" ","}}</span></span></span>
+              <span class="comment">
+                {{#if (this.loadedVersion row.name)}}
+                  <span class="slashes">//</span>
+                {{/if}}
+                {{#if (this.loadedVersion row.name)}}
+                  <span class="pointer">↑</span>
+                {{/if}}
+                <span class="note" data-test-dependency-loaded>{{this.loadedVersion
+                    row.name
+                  }}</span>
+              </span>
+              <button
+                type="button"
+                class="remove"
+                aria-label="Remove"
+                data-test-remove-dependency
+                {{on "click" (fn this.remove row)}}
+              >
+                <Icon @svg={{Delete}} />
               </button>
             </div>
+          {{/each}}
+          <div class="line add-line">
+            <button type="button" class="add" data-test-add-dependency {{on "click" this.add}}>
+              + Add package
+            </button>
           </div>
-          <div class="line nested">}</div>
-          <div class="line">}</div>
         </div>
-      </main>
-
-      <footer>
-        <Button @onClick={{@onClose}}>Cancel</Button>
-        <Button @variant="primary" type="submit" data-test-apply-dependencies>Apply</Button>
-      </footer>
+        <div class="line nested">}</div>
+        <div class="line">}</div>
+      </div>
     </form>
   </template>
 

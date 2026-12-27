@@ -1,84 +1,19 @@
-dialog.dependencies-drawer {
-  --tw-ring-color: var(--ember-brand);
-
-  position: fixed;
-  inset: 0 auto 0 0;
-  margin: 0;
-  padding: 0;
-  width: min(36rem, 100dvw);
-  max-width: 100dvw;
-  height: 100dvh;
-  max-height: 100dvh;
-  border: none;
-  border-right: 1px solid light-dark(#333, #6c6f93);
-  background: var(--limber-surface);
-  color: var(--limber-text);
-  overflow: auto;
-
-  transition:
-    display 0.15s allow-discrete,
-    overlay 0.15s allow-discrete;
-  animation: dependencies-drawer-close 0.15s forwards;
-
-  &[open] {
-    display: flex;
-    flex-direction: column;
-    animation: dependencies-drawer-open 0.2s cubic-bezier(0.4, 0, 0.2, 1) forwards;
-  }
-
-  &::backdrop {
-    backdrop-filter: blur(1px);
-    background: color-mix(in srgb, #020617 40%, transparent);
-  }
-
-  &:focus-visible,
-  &:focus {
-    outline: none;
-  }
-
-  form {
-    flex: 1;
-    display: grid;
-    grid-template-rows: 1fr auto;
-  }
-
-  header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem;
-    border-bottom: 1px solid light-dark(#333, #6c6f93);
-
-    h2 {
-      margin: 0 !important;
-      font-family: "Source Code Pro", ui-monospace, monospace;
-      font-size: 1.25rem;
-    }
-  }
-
-  main {
-    display: grid;
-    align-content: start;
-    gap: 1rem;
-    padding: 1rem;
-  }
-
-  footer {
-    display: flex;
-    justify-content: end;
-    gap: 1rem;
-    padding: 1rem;
-    border-top: 1px solid light-dark(#333, #6c6f93);
-  }
+.dependencies-drawer {
+  --drawer-width: 36rem;
 
   .package-json button:focus-visible,
   input:focus-visible {
-    outline: 2px solid var(--tw-ring-color);
+    outline: 2px solid var(--ember-brand);
     outline-offset: 1px;
   }
 }
 
-dialog.dependencies-drawer .package-json {
+.dependencies-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.dependencies-drawer .package-json {
   font-family: "Source Code Pro", ui-monospace, monospace;
   font-size: 0.875rem;
   line-height: 1.75;
@@ -239,23 +174,5 @@ dialog.dependencies-drawer .package-json {
     &:hover {
       color: #e5e7eb;
     }
-  }
-}
-
-@keyframes dependencies-drawer-open {
-  from {
-    transform: translateX(-100%);
-  }
-  to {
-    transform: translateX(0);
-  }
-}
-
-@keyframes dependencies-drawer-close {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-100%);
   }
 }
