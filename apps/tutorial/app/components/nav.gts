@@ -9,7 +9,7 @@ import { Icon } from './icon.gts';
 import { Selection } from './selection.gts';
 
 export const Nav = <template>
-  <nav class="gap-2 p-2 shadow grid grid-cols-[min-content_1fr_min-content]">
+  <nav class="tutorial__nav">
     {{#let (service "selected") as |selected|}}
       <Link href={{selected.previous}} @isDisabled={{not selected.previous}}>
         <Icon @svg={{ChevronLeft}} />
@@ -22,4 +22,16 @@ export const Nav = <template>
       </Link>
     {{/let}}
   </nav>
+
+  <style>
+    .tutorial__nav {
+      display: grid;
+      grid-template-columns: min-content 1fr min-content;
+      gap: 0.5rem;
+      padding: 0.5rem;
+      box-shadow:
+        0 1px 3px 0 rgb(0 0 0 / 10%),
+        0 1px 2px -1px rgb(0 0 0 / 10%);
+    }
+  </style>
 </template>;

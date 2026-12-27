@@ -26,7 +26,7 @@ class OpenOutput extends Component {
   <template>
     <div style="position: absolute; top: 3rem; right: 1rem; color: rgb(80,80,80);">
       <ExternalLink href={{this.href}} title="Open output" style="padding: 0.5rem;">
-        <span class="sr-only">Open output</span>
+        <span class="nvp__sr-only">Open output</span>
       </ExternalLink>
     </div>
   </template>
@@ -35,10 +35,7 @@ class OpenOutput extends Component {
 <template>
   <Guest />
 
-  {{! The nvp.ui styles give main a padding. The editor fills the screen, so p-0. }}
-  <main
-    class="p-0 grid h-screen max-h-screen grid-flow-col {{if (notInIframe) 'grid-rows-editor'}} "
-  >
+  <main class="limber__edit {{if (notInIframe) 'limber__edit--with-header'}}">
     {{#if (notInIframe)}}
       <Header />
     {{/if}}
@@ -49,7 +46,7 @@ class OpenOutput extends Component {
       </:editor>
 
       <:output>
-        <div class="h-full w-full">
+        <div style="width: 100%; height: 100%;">
           {{#let (serviceHelper "editor") as |editor|}}
             {{#if editor.rendersInFrame}}
               {{! The frame has its own VerifyDanger. }}
@@ -65,4 +62,19 @@ class OpenOutput extends Component {
       </:output>
     </Layout>
   </main>
+
+  <style>
+    /* The nvp.ui styles give main a padding. The editor fills the screen. */
+    main.limber__edit {
+      display: grid;
+      grid-auto-flow: column;
+      height: 100vh;
+      max-height: 100vh;
+      padding: 0;
+    }
+
+    .limber__edit--with-header {
+      grid-template-rows: min-content 1fr;
+    }
+  </style>
 </template>

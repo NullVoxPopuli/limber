@@ -45,7 +45,7 @@ export const Placeholder: TOC<{
         <span>Click to Edit</span>
       </button>
     {{/if}}
-    <div class="limber__editor-placeholder text-white" ...attributes>
+    <div class="limber__editor-placeholder" ...attributes>
       {{! Takes the space of the line number and fold gutters of CodeMirror. }}
       <div class="limber__editor-placeholder__gutter" aria-hidden="true">
         <span>{{widestLineNumber context.text}}</span>

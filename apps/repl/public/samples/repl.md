@@ -36,14 +36,14 @@ export default class ExampleREPL extends Component {
   }
 
   <template>
-    <div class='grid gap-4 border p-4'>
-      <div class='flex justify-between'>
+    <div style='display: grid; gap: 1rem; padding: 1rem; border: 1px solid'>
+      <div>
         <label for='code'>Type your glimmer javascript here</label>
       </div>
 
       <textarea
         {{on 'input' this.setCode}}
-        id='code' class='border p-2' rows="6">{{this.code}}</textarea>
+        id='code' style='padding: 0.5rem; border: 1px solid' rows="6">{{this.code}}</textarea>
     </div>
 
     {{#let (Compiled this.code "gjs") as |state|}}
@@ -57,7 +57,7 @@ export default class ExampleREPL extends Component {
       {{/if}}
 
       {{#if state.component}}
-        <div class='border p-4'><state.component /></div>
+        <div style='padding: 1rem; border: 1px solid'><state.component /></div>
       {{/if}}
 
     {{/let}}

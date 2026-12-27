@@ -1,0 +1,82 @@
+.limber__button,
+.limber__round-button {
+  --button-shadow: 0 0 transparent;
+
+  display: grid;
+  grid-auto-flow: column;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: var(--button-shadow);
+
+  &:focus {
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    box-shadow:
+      0 0 0 3px var(--button-ring),
+      var(--button-shadow);
+  }
+
+  &:disabled {
+    opacity: 0.3;
+  }
+}
+
+.limber__button {
+  --button-ring: rgb(59 130 246 / 50%);
+  --button-shadow:
+    0 1px 3px 0 rgb(0 0 0 / 10%), 0 1px 2px -1px rgb(0 0 0 / 10%);
+
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--horizon-border);
+  border-radius: 0.25rem;
+  color: white;
+  background-color: var(--code-bg);
+
+  &:hover {
+    --button-shadow: 0 1px 2px 0 rgb(0 0 0 / 5%);
+
+    background-color: var(--code-highlight-bg);
+  }
+
+  &[data-variant="primary"],
+  &[data-variant="secondary"] {
+    color: black;
+    font-weight: 700;
+  }
+
+  &[data-variant="primary"] {
+    background-color: var(--horizon-blue);
+  }
+
+  &[data-variant="secondary"] {
+    background-color: var(--horizon-yellow);
+  }
+}
+
+.limber__round-button {
+  --button-ring: var(--ember-brand);
+
+  aspect-ratio: 1 / 1;
+  padding: 0.5rem;
+  border-radius: 9999px;
+  color: black;
+  background-color: white;
+  font-size: 1.5rem;
+  line-height: 2rem;
+
+  &:hover {
+    background-color: var(--ember-faint-gray);
+  }
+}
+
+.limber__round-button.limber__fab {
+  border-width: 2px;
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+  filter: drop-shadow(0 25px 25px rgb(0 0 0 / 15%));
+
+  &:hover {
+    filter: drop-shadow(0 20px 13px rgb(0 0 0 / 3%))
+      drop-shadow(0 8px 5px rgb(0 0 0 / 8%));
+  }
+}

@@ -27,8 +27,8 @@ export class DemoSelect extends Component {
   <template>
     <Menu as |m|>
       <m.Trigger data-test-demo-select>
-        <span class="md:inline-block hidden">Select demo</span>
-        <span class="md:hidden inline-block">Demo</span>
+        <span class="limber__demo-select__long">Select demo</span>
+        <span class="limber__demo-select__short">Demo</span>
       </m.Trigger>
 
       <m.Content as |Items|>
@@ -42,6 +42,22 @@ export class DemoSelect extends Component {
         {{/each}}
       </m.Content>
     </Menu>
+
+    <style>
+      .limber__demo-select__long {
+        display: none;
+      }
+
+      @media (min-width: 768px) {
+        .limber__demo-select__long {
+          display: inline-block;
+        }
+
+        .limber__demo-select__short {
+          display: none;
+        }
+      }
+    </style>
   </template>
 }
 

@@ -63,21 +63,17 @@ export default class DocsService extends Service {
   };
 
   #hideProse = () => {
-    const words = document.querySelector('section[data-words]');
-
-    if (words) {
-      words.classList.add('-translate-x-full');
-    }
+    document
+      .querySelector('section[data-words]')
+      ?.toggleAttribute('data-hidden', true);
 
     this.isViewingProse = false;
   };
 
   #showProse = () => {
-    const words = document.querySelector('section[data-words]');
-
-    if (words) {
-      words.classList.remove('-translate-x-full');
-    }
+    document
+      .querySelector('section[data-words]')
+      ?.toggleAttribute('data-hidden', false);
 
     this.isViewingProse = true;
   };

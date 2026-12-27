@@ -115,7 +115,7 @@ export class PinnedOutput extends Component {
   <template>
     <iframe
       title="Output"
-      class="h-full w-full border-0"
+      style="width: 100%; height: 100%; border: 0;"
       data-test-pinned-output
       {{this.frame this.document}}
     ></iframe>

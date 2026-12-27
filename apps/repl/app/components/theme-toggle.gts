@@ -20,7 +20,7 @@ export const ThemeToggle: TOC<{ Element: HTMLDivElement }> = <template>
   >
     <s.Control name="color-scheme" data-test-theme-toggle />
     <s.Label title="Toggle dark mode">
-      <span class="sr-only">Dark mode</span>
+      <span class="nvp__sr-only">Dark mode</span>
       <Icon @svg={{if (isDark) DarkMode LightMode}} />
     </s.Label>
   </Switch>

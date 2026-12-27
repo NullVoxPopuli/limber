@@ -14,8 +14,7 @@ export class ShowMe extends Component {
   <template>
     <Button
       @variant="primary"
-      class="overflow-hidden text-left whitespace-nowrap transition-all"
-      style="transition-duration: 50ms"
+      class="tutorial__answer-toggle"
       {{on "click" this.docs.showMe}}
       {{on "mouseenter" this.hoverShowText}}
       {{on "mouseleave" this.hideShowText}}

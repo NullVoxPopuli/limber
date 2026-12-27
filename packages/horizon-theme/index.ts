@@ -14,7 +14,7 @@ export const ui = {
   /**
    * I wanted a slightly darker background, so instead
    * of using the Horizon default background, this is
-   * now bg-gray-800 from the default tailwind theme
+   * now gray-800 of the Tailwind palette
    */
   background: '#27272a',
   backgroundAlt: '#252f41',

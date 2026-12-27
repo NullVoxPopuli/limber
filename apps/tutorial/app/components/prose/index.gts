@@ -23,6 +23,18 @@ export const Prose: TOC<{ Element: HTMLDivElement }> = <template>
         position: sticky;
         bottom: -32px;
       }
+      .tutorial__prose {
+        display: grid;
+        gap: 1rem;
+        width: 100%;
+        overflow: auto;
+
+        .prose {
+          /* The background is light in every color scheme. */
+          color-scheme: light;
+          padding: 1rem;
+        }
+      }
       .call-to-play {
         filter: drop-shadow(0px 2px 2px rgba(0, 0, 0, 0.5));
         border: 3px dashed var(--horizon-lavender);
@@ -41,12 +53,12 @@ export const Prose: TOC<{ Element: HTMLDivElement }> = <template>
       }
     </style>
     <StickyFooter
-      class="gap-4 grid w-fit w-full overflow-auto"
+      class="tutorial__prose"
       ...attributes
       {{resetScroll docs.selected.prose}}
     >
       <:content>
-        <div data-prose class="prose p-4">
+        <div data-prose class="prose">
           {{#if docs.selected.prose}}
             <docs.selected.prose />
           {{else}}

@@ -18,7 +18,7 @@ const NameInput = <template>
   <label>
     Name
     <input
-      class="border border-gray-900"
+      style="border: 1px solid"
       value="there"
       {{on "input" @onInput}}
     />

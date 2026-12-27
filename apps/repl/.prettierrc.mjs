@@ -1,6 +1,5 @@
 export default {
-  plugins: ['prettier-plugin-ember-template-tag', 'prettier-plugin-tailwindcss'],
-  tailwindStylesheet: './app/styles/app.css',
+  plugins: ['prettier-plugin-ember-template-tag'],
   printWidth: 100,
   overrides: [
     {

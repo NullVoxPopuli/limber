@@ -18,7 +18,7 @@ import { Toolbar } from 'nvp.ui/toolbar';
 import { Icon } from '#components/icon.gts';
 
 import { AutoRender } from './auto-render.gts';
-import { Button, buttonClasses } from './button.gts';
+import { Button } from './button.gts';
 import currentURL from './current-url.ts';
 import { FormatDocument } from './format-document.gts';
 
@@ -51,9 +51,7 @@ export const Controls: TOC<{
         data-is-minimized="{{@isMinimized}}"
         data-controls={{if @splitHorizontally "row" "column"}}
         style={{htmlSafe (concat "right: " editor.scrollbarWidth "px;")}}
-        class="limber__controls right-0 top-0 absolute z-[1]
-          {{if @isMinimized 'bg-ember-black h-full content-start'}}
-          "
+        class="limber__controls"
         as |t|
       >
         <Button
@@ -107,7 +105,7 @@ export const Controls: TOC<{
               href={{withQP "shadowdom" (if shadow "off" "on")}}
               data-test-shadow-dom
               data-on={{shadow}}
-              class={{buttonClasses}}
+              class="limber__control"
             >
               {{#if shadow}}
                 <Icon @svg={{RadioButtonChecked}} />
@@ -125,13 +123,13 @@ export const Controls: TOC<{
             href={{(currentURL)}}
             rel="noreferrer noopener"
             target="_blank"
-            class={{buttonClasses}}
+            class="limber__control"
           >
             <Icon @svg={{OpenInNew}} />
             <t.Label>Edit in a new tab</t.Label>
           </a>
         {{/if}}
-        <t.LabelsToggle class={{buttonClasses}} />
+        <t.LabelsToggle class="limber__control" />
       </Toolbar>
     {{/let}}
   {{/if}}

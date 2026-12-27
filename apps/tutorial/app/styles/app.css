@@ -1,6 +1,5 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "@nullvoxpopuli/limber-styles/reset.css";
+@import "nvp.ui/prose.css";
 
 /**
  * The tutorial is light in every color scheme, so it keeps the light colors of nvp.ui.
@@ -51,4 +50,25 @@ section[data-words] [data-prose] pre {
 
 section[data-words] [data-prose] {
   contain: inline-size;
+}
+
+.tutorial__answer-toggle {
+  overflow: hidden;
+  text-align: left;
+  white-space: nowrap;
+  transition: all 50ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/**
+ * Hides text on the screen, but screen readers still read it.
+ */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }

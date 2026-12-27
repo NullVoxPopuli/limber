@@ -36,8 +36,7 @@ const handleSubmit = ( event) => {
     {{on 'input' handleInput}}
     {{on 'submit' handleSubmit}}
     {{on 'focusout' log}}
-    class="grid gap-2"
-    style="max-width: 300px"
+    style="display: grid; gap: 0.5rem; max-width: 300px"
   >
     <label> First Name
       <input name='firstName'>

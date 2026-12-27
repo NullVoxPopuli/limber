@@ -9,7 +9,7 @@ const isEmpty = (x) => !x || x?.length === 0;
 const urlFor = (id) => `https://swapi.tech/api/people/${id}`;
 
 const PersonInfo = <template>
-  <fieldset class="border px-4">
+  <fieldset style="padding: 0 1rem; border: 1px solid">
     <legend>{{@person.url}}</legend>
     <pre><code>{{JSON.stringify @person null "   "}}</code></pre>
   </fieldset>

@@ -57,7 +57,7 @@ module('Output > Demos', function (hooks) {
         this.owner.register(
           'template:edit',
           <template>
-            <fieldset class="border">
+            <fieldset>
               <legend>Limber::Output</legend>
               <Output />
             </fieldset>

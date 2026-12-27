@@ -3,7 +3,7 @@ import Header from '../edit/header.gts';
 import type { TOC } from '@ember/component/template-only';
 
 <template>
-  <main class="grid-rows-editor grid h-screen max-h-screen grid-flow-col">
+  <main class="error-page">
     <Header />
 
     <div class="error-content">
@@ -29,6 +29,14 @@ import type { TOC } from '@ember/component/template-only';
   </main>
 
   <style>
+    .error-page {
+      display: grid;
+      grid-auto-flow: column;
+      grid-template-rows: min-content 1fr;
+      height: 100vh;
+      max-height: 100vh;
+    }
+
     .error-content {
       padding: 40px;
       display: flex;
