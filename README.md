@@ -79,14 +79,21 @@ Cross-Browser testing provided by <a href='http://browserstack.com' target='_bla
                 </a>
             </td>
             <td align="center">
+                <a href="https://github.com/claude">
+                    <img src="https://avatars.githubusercontent.com/u/81847?v=4" width="100;" alt="claude"/>
+                    <br />
+                    <sub><b>Claude</b></sub>
+                </a>
+            </td>
+		</tr>
+		<tr>
+            <td align="center">
                 <a href="https://github.com/johnpatrickanders">
                     <img src="https://avatars.githubusercontent.com/u/66134557?v=4" width="100;" alt="johnpatrickanders"/>
                     <br />
                     <sub><b>John Anders</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/mrloop">
                     <img src="https://avatars.githubusercontent.com/u/12345?v=4" width="100;" alt="mrloop"/>
@@ -122,6 +129,8 @@ Cross-Browser testing provided by <a href='http://browserstack.com' target='_bla
                     <sub><b>Jared Galanis</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/kiwiupover">
                     <img src="https://avatars.githubusercontent.com/u/647691?v=4" width="100;" alt="kiwiupover"/>
@@ -129,8 +138,6 @@ Cross-Browser testing provided by <a href='http://browserstack.com' target='_bla
                     <sub><b>Dave Laird</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/bitxplora">
                     <img src="https://avatars.githubusercontent.com/u/12277485?v=4" width="100;" alt="bitxplora"/>
@@ -166,6 +173,8 @@ Cross-Browser testing provided by <a href='http://browserstack.com' target='_bla
                     <sub><b>Sebastien Stettler</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/therealchiko">
                     <img src="https://avatars.githubusercontent.com/u/1927685?v=4" width="100;" alt="therealchiko"/>
@@ -173,8 +182,6 @@ Cross-Browser testing provided by <a href='http://browserstack.com' target='_bla
                     <sub><b>Chiko</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/johanrd">
                     <img src="https://avatars.githubusercontent.com/u/4601554?v=4" width="100;" alt="johanrd"/>
