@@ -1,6 +1,7 @@
 {
   "extends": "@ember/app-tsconfig",
   "compilerOptions": {
+    "experimentalDecorators": false,
     "paths": {
       "tutorial/tests/*": ["./tests/*"],
       "tutorial/*": ["./app/*"],

@@ -76,9 +76,9 @@ export function normalizePath(path: string) {
 }
 
 export default class EditorService extends Service {
-  @service declare router: RouterService;
+  @service accessor router!: RouterService;
 
-  @tracked scrollbarWidth = 0;
+  @tracked accessor scrollbarWidth = 0;
 
   #fileURIComponent: FileURIComponent | undefined;
   get fileURIComponent() {
@@ -110,7 +110,7 @@ export default class EditorService extends Service {
    * The file in the editor, as a path next to the entry.
    * Undefined for the entry.
    */
-  @tracked activePath: string | undefined;
+  @tracked accessor activePath: string | undefined;
 
   /**
    * The files next to the entry, as path → text.
@@ -119,7 +119,7 @@ export default class EditorService extends Service {
     return this.fileURIComponent.files;
   }
 
-  @tracked _filesOpen = readFilesOpen();
+  @tracked accessor _filesOpen = readFilesOpen();
 
   /**
    * Until someone uses the toggle, the file list shows when there is more than one file.
@@ -290,7 +290,7 @@ export default class EditorService extends Service {
    * A getter on the router would compile again on each keystroke,
    * because every edit writes the URL.
    */
-  @tracked pausedFile: RenderInput | undefined;
+  @tracked accessor pausedFile: RenderInput | undefined;
 
   constructor(owner: Owner) {
     super(owner);
@@ -341,7 +341,7 @@ export default class EditorService extends Service {
   /**
    * What the last output frame loaded, see PinnedOutput.
    */
-  @tracked frameDependencies: ReadonlyMap<string, string | undefined> | undefined;
+  @tracked accessor frameDependencies: ReadonlyMap<string, string | undefined> | undefined;
 
   get nohighlight() {
     return (this.router.currentRoute?.queryParams ?? {}).nohighlight;

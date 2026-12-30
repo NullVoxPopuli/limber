@@ -28,14 +28,6 @@ export default {
       },
     ],
     [
-      'module:decorator-transforms',
-      {
-        runtime: {
-          import: import.meta.resolve('decorator-transforms/runtime-esm'),
-        },
-      },
-    ],
-    [
       '@babel/plugin-transform-runtime',
       {
         absoluteRuntime: import.meta.dirname,

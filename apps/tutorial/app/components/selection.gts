@@ -12,8 +12,8 @@ import type RouterService from '@ember/routing/router-service';
 import type DocsService from 'tutorial/services/docs';
 
 export class Selection extends Component {
-  @service declare docs: DocsService;
-  @service declare router: RouterService;
+  @service accessor docs!: DocsService;
+  @service accessor router!: RouterService;
 
   get humanSelected() {
     const path = this.docs.currentPath;

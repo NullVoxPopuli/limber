@@ -18,11 +18,11 @@ import { Placeholder } from './placeholder.gts';
 import type EditorService from '#app/services/editor.ts';
 
 export class Editor extends Component {
-  @service declare editor: EditorService;
+  @service accessor editor!: EditorService;
 
-  @tracked isLoading = false;
-  @tracked isDone = false;
-  @tracked error = null;
+  @tracked accessor isLoading = false;
+  @tracked accessor isDone = false;
+  @tracked accessor error = null;
 
   handleStateChange = (state: { isLoading: boolean; isDone: boolean; error: unknown }) => {
     // What could go wrong? ;)

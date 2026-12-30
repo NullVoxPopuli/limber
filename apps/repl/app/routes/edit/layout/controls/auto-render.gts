@@ -14,8 +14,8 @@ import type RouterService from '@ember/routing/router-service';
 import type EditorService from 'limber/services/editor';
 
 export class AutoRender extends Component {
-  @service declare editor: EditorService;
-  @service declare router: RouterService;
+  @service accessor editor!: EditorService;
+  @service accessor router!: RouterService;
 
   toggle = () => {
     const url = new URL(this.router.currentURL ?? '/edit', location.origin);

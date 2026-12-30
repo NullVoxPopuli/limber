@@ -12,7 +12,7 @@ import { Status } from '#edit/layout/status.gts';
 import type RouterService from '@ember/routing/router-service';
 
 class EditThis extends Component {
-  @service declare router: RouterService;
+  @service accessor router!: RouterService;
 
   get href() {
     return this.router.currentURL?.replace('/output?', '/edit?');

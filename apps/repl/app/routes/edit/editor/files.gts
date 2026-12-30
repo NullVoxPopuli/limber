@@ -14,7 +14,7 @@ import type EditorService from '#app/services/editor.ts';
  * The button that shows and hides this list is with the other editor controls.
  */
 export class Files extends Component {
-  @service declare editor: EditorService;
+  @service accessor editor!: EditorService;
 
   get files() {
     const entry = { path: this.editor.entryName, pinned: true };

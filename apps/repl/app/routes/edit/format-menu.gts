@@ -62,8 +62,8 @@ const IconItem: TOC<{
 </template>;
 
 export class FormatMenu extends Component<{ Element: HTMLButtonElement }> {
-  @service declare router: RouterService;
-  @service declare editor: EditorService;
+  @service accessor router!: RouterService;
+  @service accessor editor!: EditorService;
 
   switch = (format: FormatQP): Promise<void> => switchFormat(this.editor, format);
 

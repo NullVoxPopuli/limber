@@ -8,10 +8,10 @@ import type Selected from './selected';
 import type RouterService from '@ember/routing/router-service';
 
 export default class DocsService extends Service {
-  @service declare router: RouterService;
-  @service declare selected: Selected;
+  @service accessor router!: RouterService;
+  @service accessor selected!: Selected;
 
-  @tracked isViewingProse = true;
+  @tracked accessor isViewingProse = true;
 
   get docs() {
     return docsManager(this);

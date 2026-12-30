@@ -19,7 +19,7 @@ export default class Compiler extends Component<Signature> {
     {{/let}}
   </template>
 
-  @service declare editor: EditorService;
+  @service accessor editor!: EditorService;
 
   get formatQP() {
     return this.editor.renderInput.format;

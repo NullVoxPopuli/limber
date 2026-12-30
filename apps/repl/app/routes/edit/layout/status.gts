@@ -19,7 +19,7 @@ const FADE_MS = 1_000;
  * and screen readers read each change.
  */
 export class Status extends Component {
-  @service declare status: StatusService;
+  @service accessor status!: StatusService;
 
   get variant() {
     return this.status.error ? 'error' : 'info';

@@ -72,12 +72,12 @@ interface Row {
 type Loaded = ReadonlyMap<string, string | undefined>;
 
 class DependenciesBody extends Component<{ onClose: () => void }> {
-  @service declare editor: EditorService;
+  @service accessor editor!: EditorService;
   /**
    * Not `getCompiler`: the header is part of the prerendered pages,
    * and importing ember-repl here would put it in that build.
    */
-  @service declare status: StatusService;
+  @service accessor status!: StatusService;
 
   /**
    * What the output loaded: from this page's compiler,
@@ -163,8 +163,8 @@ class DependenciesForm extends Component<{ loaded: Loaded; onClose: () => void }
     </form>
   </template>
 
-  @service declare editor: EditorService;
-  @service declare router: RouterService;
+  @service accessor editor!: EditorService;
+  @service accessor router!: RouterService;
 
   get #loaded() {
     return this.args.loaded;

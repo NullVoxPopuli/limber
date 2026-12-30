@@ -10,7 +10,7 @@ import type RouterService from '@ember/routing/router-service';
  * - /ember
  */
 export default class IndexRoute extends Route {
-  @service declare router: RouterService;
+  @service accessor router!: RouterService;
 
   async beforeModel() {
     this.router.transitionTo('edit');
