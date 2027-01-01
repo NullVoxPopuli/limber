@@ -12,8 +12,8 @@ import type RouterService from '@ember/routing/router-service';
 import type { Page } from 'kolay';
 
 class DocFile {
-  @service declare router: RouterService;
-  @service declare docs: DocsService;
+  @service accessor router!: RouterService;
+  @service accessor docs!: DocsService;
 
   #fileName: string;
 
@@ -31,7 +31,7 @@ class DocFile {
    * When the path changes, the previous request will
    * be cancelled if it was still pending.
    *******************************************************************/
-  @use request = RemoteData<string>(() => this.url);
+  @use accessor request = RemoteData<string>(() => this.url);
 
   /*********************************************************************
    * This is a pattern to help reduce flashes of content during
@@ -41,12 +41,12 @@ class DocFile {
    *
    ********************************************************************/
 
-  @use content = keepLatest({
+  @use accessor content = keepLatest({
     value: () => this.request.value,
     when: () => this.request.isLoading,
   });
 
-  @use status = keepLatest({
+  @use accessor status = keepLatest({
     value: () => this.request.status,
     when: () => this.request.isLoading,
   });
@@ -61,16 +61,16 @@ class DocFile {
 }
 
 export default class Selected extends Service {
-  @service declare router: RouterService;
-  @service declare docs: DocsService;
+  @service accessor router!: RouterService;
+  @service accessor docs!: DocsService;
 
-  @link proseFile = new DocFile('prose.md');
-  @link prompt = new DocFile('prompt.gjs');
-  @link answer = new DocFile('answer.gjs');
+  @link accessor proseFile = new DocFile('prose.md');
+  @link accessor prompt = new DocFile('prompt.gjs');
+  @link accessor answer = new DocFile('answer.gjs');
 
-  @use proseCompiled = MarkdownToHTML(() => this.proseFile.content);
+  @use accessor proseCompiled = MarkdownToHTML(() => this.proseFile.content);
 
-  @use prose = keepLatest({
+  @use accessor prose = keepLatest({
     value: () => this.proseCompiled.component,
     when: () => !this.proseCompiled.isReady,
   });

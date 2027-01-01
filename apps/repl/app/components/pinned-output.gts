@@ -28,7 +28,7 @@ type Document = FrameDocument & { versions: Versions };
  * because a page cannot change its import map after load.
  */
 export class PinnedOutput extends Component {
-  @service declare editor: EditorService;
+  @service accessor editor!: EditorService;
 
   #connection: Connection<GuestMethods> | undefined;
   #emberSource: string | undefined;

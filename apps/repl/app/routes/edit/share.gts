@@ -73,10 +73,10 @@ class ShareForm extends Component {
     </form>
   </template>
 
-  @service declare router: RouterService;
+  @service accessor router!: RouterService;
 
-  @tracked shortUrl: string | undefined;
-  @tracked error: string | undefined;
+  @tracked accessor shortUrl: string | undefined;
+  @tracked accessor error: string | undefined;
 
   toClipboard = async () => {
     let url = location.origin + this.router.currentURL;

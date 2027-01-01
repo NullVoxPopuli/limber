@@ -8,7 +8,7 @@ interface Signature {
 }
 
 export default class CurrentURL extends Helper<Signature> {
-  @service declare router: RouterService;
+  @service accessor router!: RouterService;
 
   compute() {
     return this.router.currentURL;

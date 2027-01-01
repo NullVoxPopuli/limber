@@ -37,8 +37,8 @@ type Signature = {
  * This modifier is a class-based modifier _solely_ for getting easier access to services
  */
 class CodeMirror extends Modifier<Signature> {
-  @service declare editor: EditorService;
-  @service declare router: RouterService;
+  @service accessor editor!: EditorService;
+  @service accessor router!: RouterService;
 
   #load?: () => void;
 

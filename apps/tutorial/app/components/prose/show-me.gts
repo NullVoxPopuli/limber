@@ -28,9 +28,9 @@ export class ShowMe extends Component {
     </Button>
   </template>
 
-  @service declare docs: DocsService;
+  @service accessor docs!: DocsService;
 
-  @tracked hideText = true;
+  @tracked accessor hideText = true;
   hoverShowText = () => (this.hideText = false);
   hideShowText = () => (this.hideText = true);
 }

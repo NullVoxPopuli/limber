@@ -21,7 +21,7 @@ export default class StatusService extends Service {
    * Each compile reports new message objects,
    * so a dismissed error stays hidden only until the next one.
    */
-  @tracked dismissed: ErrorMessage | undefined;
+  @tracked accessor dismissed: ErrorMessage | undefined;
 
   @cached
   get error() {

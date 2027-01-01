@@ -22,5 +22,5 @@ export class UnShowMe extends Component {
     </Button>
   </template>
 
-  @service declare docs: DocsService;
+  @service accessor docs!: DocsService;
 }

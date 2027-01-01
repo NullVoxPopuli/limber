@@ -123,7 +123,7 @@ function checkDanger(format: Format, text?: string | null): string[] | readonly 
 }
 
 export class VerifyDanger extends Component<{ Blocks: { default: [] } }> {
-  @service declare editor: EditorService;
+  @service accessor editor!: EditorService;
 
   @cached
   get dangerReasons() {

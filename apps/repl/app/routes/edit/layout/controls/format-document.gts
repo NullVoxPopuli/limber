@@ -17,13 +17,13 @@ import { canFormat, formatDocument } from './formatting.ts';
 import type EditorService from 'limber/services/editor';
 
 export class FormatDocument extends Component {
-  @service declare editor: EditorService;
+  @service accessor editor!: EditorService;
 
   /**
    * The most recent formatting run.
    * getPromiseState derives the loading state from it.
    */
-  @tracked request: Promise<void> | undefined;
+  @tracked accessor request: Promise<void> | undefined;
 
   get canFormat() {
     return canFormat(this.editor.format);

@@ -86,7 +86,7 @@ export async function shortenUrl(url: string) {
  * We do this here instead if a route, because the routing system can't be trusted :(
  */
 export class FileURIComponent {
-  @service declare router: RouterService;
+  @service accessor router!: RouterService;
 
   #currentURL = () => {
     // On initial load,
@@ -109,8 +109,8 @@ export class FileURIComponent {
 
   #initialFile: ReturnType<typeof fileFromParams> | undefined;
 
-  @tracked _text: undefined | null | string;
-  @tracked _files: undefined | Record<string, string>;
+  @tracked accessor _text: undefined | null | string;
+  @tracked accessor _files: undefined | Record<string, string>;
 
   /**
    * Used so we no-op when qps match

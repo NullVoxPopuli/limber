@@ -16,7 +16,7 @@ export const SHOW_TIME = 2000;
  * The Banner hides it again after `SHOW_TIME`.
  */
 export class CopiedMessage {
-  @tracked isShowing = false;
+  @tracked accessor isShowing = false;
 
   #timer: ReturnType<typeof setTimeout> | undefined;
 
@@ -38,7 +38,7 @@ export const CopiedBanner = <template>
 export default class Save extends Component {
   <template><CopiedBanner @message={{this.message}} /></template>
 
-  @service declare editor: EditorService;
+  @service accessor editor!: EditorService;
 
   message = new CopiedMessage();
 

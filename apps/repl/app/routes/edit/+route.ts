@@ -28,8 +28,8 @@ import type EditorService from 'limber/services/editor';
  * 5. Limber can now render that document
  */
 export default class EditRoute extends Route {
-  @service declare router: RouterService;
-  @service declare editor: EditorService;
+  @service accessor router!: RouterService;
+  @service accessor editor!: EditorService;
 
   /**
    * My preferred way to deal with qps would be to redirect old params
